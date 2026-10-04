@@ -8,6 +8,6 @@
 
 Monitor · Detect · Assist · Protect
 
-[Home](Home) · [CI/CD](07-CI-CD-Architecture) · [Security](../blob/main/SECURITY.md) · [Repository](../)
+<sub>Engineering Documentation · Active Development</sub>
 
 </div>
