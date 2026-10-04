@@ -2,10 +2,12 @@
 
 <div align="center">
 
-**SWAAS — Smart Wearable Assistance & Alert System**
+### 🛡️ SWAAS
 
-Monitor. Detect. Assist. Protect.
+**Smart Wearable Assistance & Alert System**
 
-[Home](Home) · [CI/CD Architecture](07-CI-CD-Architecture) · [Security](https://github.com/SWAGAT10241/Smart-Wearable/blob/main/SECURITY.md) · [Repository](https://github.com/SWAGAT10241/Smart-Wearable)
+Monitor · Detect · Assist · Protect
+
+[Home](Home) · [CI/CD](07-CI-CD-Architecture) · [Security](../blob/main/SECURITY.md) · [Repository](../)
 
 </div>
