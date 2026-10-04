@@ -2,53 +2,28 @@
 
 **Smart Wearable Assistance & Alert System**
 
----
-
-## 🏠 Start Here
-
-- [[Home]]
+> Monitor · Detect · Assist · Protect
 
 ---
 
-## 📐 Architecture
+### 🏠 Start
 
-- [[01 - Project Overview]]
-- [[02 - System Architecture]]
-- [[03 - Hardware Architecture]]
-- [[04 - Backend Architecture]]
-- [[05 - API Architecture]]
-- [[06 - Security Architecture]]
+- [Home](Home)
 
----
+### ⚙️ Current Focus
 
-## ⚙️ Engineering
+- [CI/CD Architecture](07-CI-CD-Architecture)
 
-- [[07 - CI-CD Architecture]]
-- [[08 - Testing Strategy]]
-- [[09 - Deployment Architecture]]
-- [[10 - Environment Strategy]]
+### 🔐 Security
+
+- [Security Policy](https://github.com/SWAGAT10241/Smart-Wearable/blob/main/SECURITY.md)
 
 ---
 
-## 📡 Platform
-
-- [[11 - Device Management]]
-- [[12 - Telemetry Pipeline]]
-- [[13 - Emergency & SOS]]
-
----
-
-## 🧑‍💻 Development
-
-- [[14 - Development Guide]]
-
----
-
-## 🔗 Repository
+### 🔗 Repository
 
 [Smart-Wearable](https://github.com/SWAGAT10241/Smart-Wearable)
 
 ---
 
-**SWAAS**
-*Monitor. Detect. Assist. Protect.*
+<sub>SWAAS Engineering Documentation</sub>
