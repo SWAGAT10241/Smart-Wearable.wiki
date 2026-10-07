@@ -1,140 +1,142 @@
-# API Architecture 
+# 05 - API Architecture
 
-## Base URL
+## API Design
 
-Local development:
+SWAAS exposes REST APIs through Express.
 
-```text
-http://localhost:3000
-```
-
-API prefix:
+The API is organized by domain rather than by individual database models.
 
 ```text
-/api
+/api/auth
+/api/devices
+/api/device
+/api/vitals
+/api/environment
+/api/location
+/api/falls
 ```
 
-## Authentication
+---
 
-Protected endpoints use:
+## Request Flow
+
+Every protected API follows the general pattern:
+
+```text
+HTTP Request
+     ↓
+Rate Limiting
+     ↓
+Authentication
+     ↓
+Authorization
+     ↓
+Validation
+     ↓
+Business Logic
+     ↓
+Database
+     ↓
+Response
+```
+
+---
+
+## Authentication APIs
+
+The authentication subsystem supports operations such as:
+
+```text
+Registration
+Login
+Current-user retrieval
+Profile completion
+Google authentication
+```
+
+Protected requests require:
 
 ```http
 Authorization: Bearer <JWT>
 ```
 
-## Authentication API
+---
 
-| Method | Endpoint | Purpose |
-|---|---|---|
-| POST | `/api/auth/register` | Register user |
-| POST | `/api/auth/login` | Login |
-| GET | `/api/auth/me` | Get authenticated user |
-| GET | `/api/auth/google` | Start Google OAuth |
-| GET | `/api/auth/google/callback` | OAuth callback |
-| PATCH | `/api/auth/complete-profile` | Complete profile |
+## Device APIs
 
-## Device API
+Device APIs provide functionality for:
 
-| Method | Endpoint | Purpose |
-|---|---|---|
-| POST | `/api/devices/register` | Register/claim device |
-| GET | `/api/devices` | List user's devices |
-| GET | `/api/device/:deviceId` | Get device |
-| PATCH | `/api/devices/:deviceId` | Rename device |
-| PATCH | `/api/devices/:deviceId/status` | Change device status |
-| DELETE | `/api/devices/:deviceId` | Unpair device |
-| GET | `/api/devices/admin/all` | Admin device management |
+- Device registration.
+- Device association.
+- Device listing.
+- Device unpairing.
+- Device renaming.
+- Device status management.
+- Administrative device management.
 
-## Telemetry API
+---
 
-```http
-POST /api/device/readings
-```
+## Telemetry APIs
 
-Used by the wearable/device telemetry pipeline.
+Telemetry is separated by data domain.
 
-A packet may contain:
+Examples:
 
 ```text
-deviceId
-timestamp
-heartRate
-spo2
-temperature
-humidity
-pressure
-latitude
-longitude
-altitude
-satellites
-accelerometer
-gyroscope
-fall information
+/api/vitals
+/api/environment
+/api/location
+/api/falls
+/api/device/readings
 ```
 
-## Vitals API
+This separation makes individual telemetry domains independently testable and maintainable.
+
+---
+
+## HTTP Status Semantics
+
+The API follows conventional HTTP semantics.
 
 ```text
-GET /api/vitals/latest
-GET /api/vitals/history
-GET /api/vitals/stats
+200  Successful request
+201  Resource created
+400  Invalid request
+401  Authentication required/invalid
+403  Authenticated but not authorized
+404  Resource not found
+409  Resource conflict
+429  Rate limit exceeded
+500  Internal server error
 ```
 
-## Environment API
+---
+
+## Security Requirements
+
+Clients must never rely on frontend route visibility as authorization.
+
+For example:
 
 ```text
-GET /api/environment/latest
-GET /api/environment/history
-GET /api/environment/stats
+Frontend hides admin button
+        ≠
+Backend authorization
 ```
 
-## Location API
+The backend must independently enforce permissions.
 
-```text
-GET /api/location/latest
-GET /api/location/history
-```
+---
 
-## Fall API
+## API Evolution
 
-```text
-GET   /api/falls
-GET   /api/falls/latest
-PATCH /api/falls/:id
-```
+API contracts should be changed deliberately.
 
-## WebSocket
+Breaking changes should include:
 
-Realtime monitoring uses:
-
-```text
-ws://localhost:3000/live
-```
-
-Production deployments should use secure WebSockets:
-
-```text
-wss://<backend-domain>/live
-```
-
-## Health check
-
-```http
-GET /
-```
-
-Expected response:
-
-```json
-{
-  "status": "TrailGuard backend running"
-}
-```
-
-## API design principles
-
-- Authentication is enforced server-side.
-- Device ownership is checked server-side.
-- Administrative endpoints require explicit authorization.
-- API routes should remain independent from frontend implementation details.
-- Breaking API changes should be documented before frontend integration.
+- Updated documentation.
+- Updated tests.
+- Frontend updates.
+- Device/firmware compatibility considerations.
+- Migration planning where necessary.
+- Versioning when required.
