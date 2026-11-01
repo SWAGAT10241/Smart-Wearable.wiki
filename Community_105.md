@@ -1,35 +1,34 @@
 # Community 105
 
-> 8 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **deviceRegistrationRoutes.js** (8 connections) — `backend/routes/deviceRegistrationRoutes.js`
-- **rateLimiter.test.js** (6 connections) — `backend/tests/rateLimiter.test.js`
-- **createLimiter()** (5 connections) — `backend/middleware/rateLimiter.js`
-- **userPairingLimiter()** (2 connections) — `backend/routes/deviceRegistrationRoutes.js`
-- **rateLimit** (2 connections) — `backend/middleware/rateLimiter.js`
-- **express** (1 connections) — `backend/routes/deviceRegistrationRoutes.js`
-- **express** (1 connections) — `backend/tests/rateLimiter.test.js`
-- **request** (1 connections) — `backend/tests/rateLimiter.test.js`
+- **VitalsReading.js** (7 connections) — `backend/models/VitalsReading.js`
+- **vitalsService.js** (6 connections) — `backend/services/vitalsService.js`
+- **getHistory()** (2 connections) — `backend/services/vitalsService.js`
+- **getLatest()** (2 connections) — `backend/services/vitalsService.js`
+- **getStats()** (2 connections) — `backend/services/vitalsService.js`
+- **mongoose** (1 connections) — `backend/models/VitalsReading.js`
+- **vitalsReadingSchema** (1 connections) — `backend/models/VitalsReading.js`
 
 ## Relationships
 
-- [Community 37](Community_37) (4 shared connections)
-- [Community 24](Community_24) (4 shared connections)
-- [Community 11](Community_11) (1 shared connections)
-- [Community 48](Community_48) (1 shared connections)
+- [Community 11](Community_11) (5 shared connections)
+- [Community 10](Community_10) (1 shared connections)
+- [Community 64](Community_64) (1 shared connections)
+- [Community 102](Community_102) (1 shared connections)
+- [Community 130](Community_130) (1 shared connections)
 
 ## Source Files
 
-- `backend/middleware/rateLimiter.js`
-- `backend/routes/deviceRegistrationRoutes.js`
-- `backend/tests/rateLimiter.test.js`
+- `backend/models/VitalsReading.js`
+- `backend/services/vitalsService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 17 (94%)
-- INFERRED: 1 (6%)
+- EXTRACTED: 12 (80%)
+- INFERRED: 3 (20%)
 - AMBIGUOUS: 0 (0%)
 
 ---

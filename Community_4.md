@@ -32,9 +32,9 @@
 
 ## Relationships
 
-- [Community 59](Community_59) (3 shared connections)
 - [Community 39](Community_39) (2 shared connections)
-- [Community 10](Community_10) (1 shared connections)
+- [Community 59](Community_59) (2 shared connections)
+- [Community 10](Community_10) (2 shared connections)
 - [Community 48](Community_48) (1 shared connections)
 
 ## Source Files

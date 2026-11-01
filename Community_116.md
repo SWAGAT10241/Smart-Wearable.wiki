@@ -22,10 +22,10 @@
 
 ## Relationships
 
-- [Community 9](Community_9) (22 shared connections)
-- [Community 69](Community_69) (12 shared connections)
+- [Community 69](Community_69) (22 shared connections)
+- [Community 9](Community_9) (9 shared connections)
+- [Community 16](Community_16) (5 shared connections)
 - [Community 78](Community_78) (5 shared connections)
-- [Community 16](Community_16) (2 shared connections)
 
 ## Source Files
 

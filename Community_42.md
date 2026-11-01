@@ -24,11 +24,11 @@
 
 ## Relationships
 
-- [Community 59](Community_59) (3 shared connections)
-- [Community 10](Community_10) (2 shared connections)
+- [Community 10](Community_10) (4 shared connections)
 - [Community 11](Community_11) (2 shared connections)
 - [Community 44](Community_44) (1 shared connections)
 - [Community 37](Community_37) (1 shared connections)
+- [Community 59](Community_59) (1 shared connections)
 - [Community 43](Community_43) (1 shared connections)
 - [Community 64](Community_64) (1 shared connections)
 - [Community 23](Community_23) (1 shared connections)

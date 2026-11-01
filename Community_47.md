@@ -1,12 +1,12 @@
 # Community 47
 
-> 28 nodes
+> 27 nodes
 
 ## Key Concepts
 
-- **with** (6 connections) — `.github/workflows/wiki-sync.yml`
 - **steps** (6 connections) — `.github/workflows/wiki-sync.yml`
 - **wiki-sync.yml** (5 connections) — `.github/workflows/wiki-sync.yml`
+- **with** (5 connections) — `.github/workflows/wiki-sync.yml`
 - **sync-wiki** (4 connections) — `.github/workflows/wiki-sync.yml`
 - **concurrency** (3 connections) — `.github/workflows/wiki-sync.yml`
 - **on** (3 connections) — `.github/workflows/wiki-sync.yml`
@@ -29,7 +29,7 @@
 - **runs-on** (1 connections) — `.github/workflows/wiki-sync.yml`
 - **fetch-depth** (1 connections) — `.github/workflows/wiki-sync.yml`
 - **node-version** (1 connections) — `.github/workflows/wiki-sync.yml`
-- *... and 3 more nodes in this community*
+- *... and 2 more nodes in this community*
 
 ## Relationships
 
@@ -41,7 +41,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
+- EXTRACTED: 26 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

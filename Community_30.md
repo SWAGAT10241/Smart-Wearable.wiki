@@ -1,12 +1,13 @@
 # Community 30
 
-> 20 nodes
+> 21 nodes
 
 ## Key Concepts
 
 - **4. Mandatory Architectural Invariants (Zero-Tolerance Rules)** (8 connections) — `AGENTS.md`
 - **SWAAS / TrailGuard — Unified AI Agent Directives & Architecture** (8 connections) — `AGENTS.md`
 - **3. The 6 Specialized AI Agent Personas** (7 connections) — `AGENTS.md`
+- **Invariant 1: Local-First Privacy (No Continuous Cloud Telemetry)** (3 connections) — `AGENTS.md`
 - **2. Naming Conventions & Code Style Standards** (2 connections) — `AGENTS.md`
 - **1. System Mission & 4-Tier Architecture** (1 connections) — `AGENTS.md`
 - **5. Role-Based Access Control (RBAC) Matrix** (1 connections) — `AGENTS.md`
@@ -29,6 +30,7 @@
 
 - [Community 11](Community_11) (1 shared connections)
 - [Community 69](Community_69) (1 shared connections)
+- [Community 21](Community_21) (1 shared connections)
 - [Community 87](Community_87) (1 shared connections)
 
 ## Source Files
@@ -37,8 +39,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 21 (95%)
-- INFERRED: 1 (5%)
+- EXTRACTED: 21 (88%)
+- INFERRED: 3 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -24,7 +24,7 @@
 ## Relationships
 
 - [Community 43](Community_43) (9 shared connections)
-- [Community 59](Community_59) (2 shared connections)
+- [Community 10](Community_10) (2 shared connections)
 - [Community 80](Community_80) (2 shared connections)
 - [Community 7](Community_7) (1 shared connections)
 

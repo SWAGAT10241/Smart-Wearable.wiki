@@ -1,6 +1,6 @@
 # Community 11
 
-> 40 nodes
+> 35 nodes
 
 ## Key Concepts
 
@@ -11,10 +11,9 @@
 - **recordAudit()** (9 connections) — `backend/services/emergencySessionService.js`
 - **deviceRegistrationController.js** (8 connections) — `backend/controllers/deviceRegistrationController.js`
 - **environmentService.js** (6 connections) — `backend/services/environmentService.js`
-- **vitalsService.js** (6 connections) — `backend/services/vitalsService.js`
 - **getHistoricalData()** (5 connections) — `backend/services/emergencySessionService.js`
-- **locationService.js** (5 connections) — `backend/services/locationService.js`
 - **assignOrJoinResponder()** (4 connections) — `backend/services/emergencySessionService.js`
+- **errorHandler.js** (4 connections) — `backend/middleware/errorHandler.js`
 - **createSession()** (3 connections) — `backend/services/emergencySessionService.js`
 - **getSessionById()** (3 connections) — `backend/services/emergencySessionService.js`
 - **updateSessionLocation()** (3 connections) — `backend/services/emergencySessionService.js`
@@ -29,37 +28,37 @@
 - **getHistory()** (2 connections) — `backend/services/environmentService.js`
 - **getLatest()** (2 connections) — `backend/services/environmentService.js`
 - **getStats()** (2 connections) — `backend/services/environmentService.js`
-- *... and 15 more nodes in this community*
+- **completePairingChallenge** (2 connections) — `backend/controllers/deviceRegistrationController.js`
+- *... and 10 more nodes in this community*
 
 ## Relationships
 
-- [Community 64](Community_64) (9 shared connections)
-- [Community 59](Community_59) (6 shared connections)
-- [Community 106](Community_106) (5 shared connections)
+- [Community 106](Community_106) (6 shared connections)
+- [Community 102](Community_102) (6 shared connections)
+- [Community 59](Community_59) (5 shared connections)
+- [Community 105](Community_105) (5 shared connections)
+- [Community 10](Community_10) (4 shared connections)
 - [Community 88](Community_88) (3 shared connections)
 - [Community 44](Community_44) (3 shared connections)
-- [Community 40](Community_40) (3 shared connections)
-- [Community 10](Community_10) (3 shared connections)
+- [Community 64](Community_64) (2 shared connections)
+- [Community 40](Community_40) (2 shared connections)
 - [Community 42](Community_42) (2 shared connections)
 - [Community 30](Community_30) (1 shared connections)
 - [Community 65](Community_65) (1 shared connections)
-- [Community 105](Community_105) (1 shared connections)
-- [Community 58](Community_58) (1 shared connections)
 
 ## Source Files
 
 - `backend/controllers/deviceRegistrationController.js`
+- `backend/middleware/errorHandler.js`
 - `backend/services/deviceService.js`
 - `backend/services/emergencySessionService.js`
 - `backend/services/environmentService.js`
-- `backend/services/locationService.js`
-- `backend/services/vitalsService.js`
 - `backend/utils/appError.js`
 
 ## Audit Trail
 
-- EXTRACTED: 84 (74%)
-- INFERRED: 30 (26%)
+- EXTRACTED: 83 (77%)
+- INFERRED: 25 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---

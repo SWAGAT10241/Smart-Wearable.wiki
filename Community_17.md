@@ -1,10 +1,11 @@
 # Community 17
 
-> 26 nodes
+> 29 nodes
 
 ## Key Concepts
 
 - **README.md** (40 connections) — `README.md`
+- **Production Build** (3 connections) — `README.md`
 - **Getting Started** (2 connections) — `README.md`
 - **1. Clone the Repository** (1 connections) — `README.md`
 - **2. Start MongoDB** (1 connections) — `README.md`
@@ -14,6 +15,7 @@
 - **6. Start the Frontend** (1 connections) — `README.md`
 - **7. Run the ESP32 Simulator** (1 connections) — `README.md`
 - **API Overview** (1 connections) — `README.md`
+- **Backend** (1 connections) — `README.md`
 - **Contributing** (1 connections) — `README.md`
 - **Data Flow** (1 connections) — `README.md`
 - **Database** (1 connections) — `README.md`
@@ -22,14 +24,12 @@
 - **Device Authentication** (1 connections) — `README.md`
 - **Device Management** (1 connections) — `README.md`
 - **Emergency SMS with Twilio** (1 connections) — `README.md`
+- **Frontend** (1 connections) — `README.md`
 - **Frontend Application** (1 connections) — `README.md`
 - **Future Development** (1 connections) — `README.md`
 - **Hardware Development** (1 connections) — `README.md`
 - **License** (1 connections) — `README.md`
-- **Prerequisites** (1 connections) — `README.md`
-- **Project Structure** (1 connections) — `README.md`
-- **TrailGuard at a Glance** (1 connections) — `README.md`
-- *... and 1 more nodes in this community*
+- *... and 4 more nodes in this community*
 
 ## Relationships
 
@@ -37,14 +37,14 @@
 - [Community 131](Community_131) (1 shared connections)
 - [Community 81](Community_81) (1 shared connections)
 - [Community 133](Community_133) (1 shared connections)
-- [Community 132](Community_132) (1 shared connections)
 - [Community 119](Community_119) (1 shared connections)
 - [Community 117](Community_117) (1 shared connections)
 - [Community 118](Community_118) (1 shared connections)
 - [Community 134](Community_134) (1 shared connections)
 - [Community 68](Community_68) (1 shared connections)
 - [Community 100](Community_100) (1 shared connections)
-- [Community 75](Community_75) (1 shared connections)
+- [Community 76](Community_76) (1 shared connections)
+- [Community 55](Community_55) (1 shared connections)
 
 ## Source Files
 
@@ -52,7 +52,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 41 (100%)
+- EXTRACTED: 43 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

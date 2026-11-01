@@ -33,10 +33,11 @@
 
 ## Relationships
 
-- [Community 9](Community_9) (3 shared connections)
-- [Community 16](Community_16) (3 shared connections)
+- [Community 78](Community_78) (4 shared connections)
+- [Community 9](Community_9) (2 shared connections)
 - [Community 57](Community_57) (2 shared connections)
-- [Community 21](Community_21) (2 shared connections)
+- [Community 21](Community_21) (1 shared connections)
+- [Community 69](Community_69) (1 shared connections)
 
 ## Source Files
 

@@ -8,8 +8,8 @@
 - **AGENTS.md** (5 connections) — `AGENTS.md`
 - **SECURITY_AUDIT.md** (5 connections) — `SECURITY_AUDIT.md`
 - **CODEBASE_ORGANIZATION.md** (3 connections) — `docs/architecture/CODEBASE_ORGANIZATION.md`
+- **day-3-device-and-api-architecture.md** (3 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **day-5-websocket-and-emergency-communication.md** (3 connections) — `docs/architecture/day-5-websocket-and-emergency-communication.md`
-- **day-6-privacy-security-authorization.md** (3 connections) — `docs/architecture/day-6-privacy-security-authorization.md`
 - **SECURITY.md** (2 connections) — `SECURITY.md`
 
 ## Relationships
@@ -17,11 +17,11 @@
 - [Community 17](Community_17) (4 shared connections)
 - [Community 30](Community_30) (1 shared connections)
 - [Community 20](Community_20) (1 shared connections)
-- [Community 75](Community_75) (1 shared connections)
 - [Community 76](Community_76) (1 shared connections)
-- [Community 65](Community_65) (1 shared connections)
-- [Community 66](Community_66) (1 shared connections)
 - [Community 55](Community_55) (1 shared connections)
+- [Community 65](Community_65) (1 shared connections)
+- [Community 75](Community_75) (1 shared connections)
+- [Community 66](Community_66) (1 shared connections)
 - [Community 36](Community_36) (1 shared connections)
 - [Community 1](Community_1) (1 shared connections)
 
@@ -32,8 +32,8 @@
 - `SECURITY.md`
 - `SECURITY_AUDIT.md`
 - `docs/architecture/CODEBASE_ORGANIZATION.md`
+- `docs/architecture/day-3-device-and-api-architecture.md`
 - `docs/architecture/day-5-websocket-and-emergency-communication.md`
-- `docs/architecture/day-6-privacy-security-authorization.md`
 
 ## Audit Trail
 

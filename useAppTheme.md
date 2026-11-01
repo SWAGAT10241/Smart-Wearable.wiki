@@ -2,7 +2,7 @@
 
 > God node · 33 connections · `mobile/src/theme/theme.js`
 
-**Community:** [Community 9](Community_9)
+**Community:** [Community 69](Community_69)
 
 ## Connections by Relation
 

@@ -4,17 +4,17 @@
 
 ## Key Concepts
 
-- **5. Local-first storage and privacy** (3 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Local database and retention** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Normal and emergency data boundary** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Running the Backend** (3 connections) — `backend/README.md`
+- **Development** (1 connections) — `backend/README.md`
+- **Production-style start** (1 connections) — `backend/README.md`
 
 ## Relationships
 
-- [Community 75](Community_75) (1 shared connections)
+- [Community 25](Community_25) (1 shared connections)
 
 ## Source Files
 
-- `docs/architecture/day-3-device-and-api-architecture.md`
+- `backend/README.md`
 
 ## Audit Trail
 

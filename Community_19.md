@@ -1,6 +1,6 @@
 # Community 19
 
-> 24 nodes
+> 22 nodes
 
 ## Key Concepts
 
@@ -12,7 +12,6 @@
 - **isProfileComplete()** (8 connections) — `frontend/src/lib/profileCompletion.js`
 - **ProtectedRoute.jsx** (7 connections) — `frontend/src/components/ProtectedRoute.jsx`
 - **OAuthSuccess()** (6 connections) — `frontend/src/pages/OAuthSuccess.jsx`
-- **ThemeContext.jsx** (6 connections) — `frontend/src/context/ThemeContext.jsx`
 - **ProtectedRoute()** (5 connections) — `frontend/src/components/ProtectedRoute.jsx`
 - **saveToken()** (5 connections) — `frontend/src/lib/apiClient.js`
 - **frontend/src/lib/profileCompletion.js** (5 connections) — `frontend/src/lib/profileCompletion.js`
@@ -26,19 +25,17 @@
 - **.getDerivedStateFromError()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
 - **.handleReset()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
 - **.render()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
-- **ThemeContext** (1 connections) — `frontend/src/context/ThemeContext.jsx`
 - **frontend_src_index** (1 connections)
 
 ## Relationships
 
-- [Community 13](Community_13) (27 shared connections)
-- [Community 45](Community_45) (9 shared connections)
+- [Community 13](Community_13) (24 shared connections)
+- [Community 45](Community_45) (12 shared connections)
 - [Community 34](Community_34) (6 shared connections)
-- [Community 9](Community_9) (4 shared connections)
+- [Community 18](Community_18) (4 shared connections)
 - [Community 0](Community_0) (3 shared connections)
-- [Community 18](Community_18) (3 shared connections)
+- [Community 16](Community_16) (3 shared connections)
 - [Community 3](Community_3) (3 shared connections)
-- [Community 149](Community_149) (1 shared connections)
 
 ## Source Files
 
@@ -55,7 +52,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 97 (99%)
+- EXTRACTED: 93 (99%)
 - INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 

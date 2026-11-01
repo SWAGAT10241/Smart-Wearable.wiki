@@ -22,15 +22,14 @@
 
 ## Relationships
 
-- [Community 37](Community_37) (11 shared connections)
+- [Community 37](Community_37) (15 shared connections)
 - [Community 71](Community_71) (5 shared connections)
-- [Community 105](Community_105) (4 shared connections)
-- [Community 46](Community_46) (3 shared connections)
+- [Community 123](Community_123) (3 shared connections)
 - [Community 7](Community_7) (2 shared connections)
 - [Community 40](Community_40) (2 shared connections)
 - [Community 39](Community_39) (2 shared connections)
 - [Community 70](Community_70) (1 shared connections)
-- [Community 35](Community_35) (1 shared connections)
+- [Community 106](Community_106) (1 shared connections)
 - [Community 120](Community_120) (1 shared connections)
 - [Community 130](Community_130) (1 shared connections)
 
