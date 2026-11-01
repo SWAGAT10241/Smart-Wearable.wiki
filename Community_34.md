@@ -25,13 +25,14 @@
 
 ## Relationships
 
-- [Community 18](Community_18) (7 shared connections)
-- [Community 13](Community_13) (7 shared connections)
+- [Community 18](Community_18) (6 shared connections)
+- [Community 13](Community_13) (6 shared connections)
 - [Community 19](Community_19) (6 shared connections)
 - [Community 45](Community_45) (5 shared connections)
 - [Community 0](Community_0) (3 shared connections)
 - [Community 8](Community_8) (3 shared connections)
-- [Community 16](Community_16) (2 shared connections)
+- [Community 9](Community_9) (2 shared connections)
+- [Community 35](Community_35) (2 shared connections)
 
 ## Source Files
 

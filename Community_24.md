@@ -1,53 +1,46 @@
 # Community 24
 
-> 15 nodes
+> 12 nodes
 
 ## Key Concepts
 
-- **express** (14 connections) — `backend/package.json`
-- **authMiddleware.js** (13 connections) — `backend/middleware/authMiddleware.js`
-- **routes/index.js** (13 connections) — `backend/routes/index.js`
-- **environmentRoutes.js** (7 connections) — `backend/routes/environmentRoutes.js`
-- **fallRoutes.js** (7 connections) — `backend/routes/fallRoutes.js`
-- **locationRoutes.js** (7 connections) — `backend/routes/locationRoutes.js`
-- **vitalsRoutes.js** (7 connections) — `backend/routes/vitalsRoutes.js`
-- **queryLimiter** (5 connections) — `backend/middleware/rateLimiter.js`
-- **express@^5.3.0** (2 connections) — `backend/package.json`
-- **jwt** (1 connections) — `backend/middleware/authMiddleware.js`
-- **express** (1 connections) — `backend/routes/environmentRoutes.js`
-- **express** (1 connections) — `backend/routes/fallRoutes.js`
-- **express** (1 connections) — `backend/routes/index.js`
-- **express** (1 connections) — `backend/routes/locationRoutes.js`
-- **express** (1 connections) — `backend/routes/vitalsRoutes.js`
+- **webSocketTicketService.js** (13 connections) — `backend/services/webSocketTicketService.js`
+- **WebSocketTicket.js** (7 connections) — `backend/models/WebSocketTicket.js`
+- **webSocketTicketService.test.js** (5 connections) — `backend/tests/webSocketTicketService.test.js`
+- **consumeTicket()** (2 connections) — `backend/services/webSocketTicketService.js`
+- **Journey 3: Emergency Session Lifecycle & Real-Time Streaming** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
+- **createTicket()** (1 connections) — `backend/services/webSocketTicketService.js`
+- **mongoose** (1 connections) — `mongoose`
+- **crypto** (1 connections) — `backend/models/WebSocketTicket.js`
+- **mongoose** (1 connections) — `backend/models/WebSocketTicket.js`
+- **webSocketTicketSchema** (1 connections) — `backend/models/WebSocketTicket.js`
+- **crypto** (1 connections) — `backend/services/webSocketTicketService.js`
+- **mongoose** (1 connections) — `backend/tests/webSocketTicketService.test.js`
 
 ## Relationships
 
-- [Community 37](Community_37) (15 shared connections)
-- [Community 71](Community_71) (5 shared connections)
-- [Community 123](Community_123) (3 shared connections)
-- [Community 7](Community_7) (2 shared connections)
-- [Community 40](Community_40) (2 shared connections)
-- [Community 39](Community_39) (2 shared connections)
-- [Community 70](Community_70) (1 shared connections)
-- [Community 106](Community_106) (1 shared connections)
-- [Community 120](Community_120) (1 shared connections)
-- [Community 130](Community_130) (1 shared connections)
+- [Community 10](Community_10) (2 shared connections)
+- [Community 41](Community_41) (2 shared connections)
+- [Community 106](Community_106) (2 shared connections)
+- [Community 46](Community_46) (1 shared connections)
+- [Community 58](Community_58) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 15](Community_15) (1 shared connections)
+- [Community 48](Community_48) (1 shared connections)
+- [Community 44](Community_44) (1 shared connections)
 
 ## Source Files
 
-- `backend/middleware/authMiddleware.js`
-- `backend/middleware/rateLimiter.js`
-- `backend/package.json`
-- `backend/routes/environmentRoutes.js`
-- `backend/routes/fallRoutes.js`
-- `backend/routes/index.js`
-- `backend/routes/locationRoutes.js`
-- `backend/routes/vitalsRoutes.js`
+- `backend/models/WebSocketTicket.js`
+- `backend/services/webSocketTicketService.js`
+- `backend/tests/webSocketTicketService.test.js`
+- `docs/architecture/day-7-integration-testing-and-documentation.md`
+- `mongoose`
 
 ## Audit Trail
 
-- EXTRACTED: 56 (98%)
-- INFERRED: 1 (2%)
+- EXTRACTED: 21 (88%)
+- INFERRED: 3 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

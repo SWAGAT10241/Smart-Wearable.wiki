@@ -1,6 +1,6 @@
 # mongoose
 
-> God node · 23 connections · `backend/package.json`
+> God node · 24 connections · `backend/package.json`
 
 **Community:** [Community 10](Community_10)
 
@@ -19,6 +19,7 @@
 - devicePairingService.js `EXTRACTED`
 - provision-device.js `EXTRACTED`
 - User.js `EXTRACTED`
+- authService.js `EXTRACTED`
 - Device.js `EXTRACTED`
 - EmergencySession.js `EXTRACTED`
 - AuditLog.js `EXTRACTED`
@@ -32,8 +33,7 @@
 - DeviceAuthNonce.js `EXTRACTED`
 - webSocketTicketService.test.js `EXTRACTED`
 - db.js `EXTRACTED`
-- DevicePairing.js `EXTRACTED`
-- *…and 1 more `imports_from` connection(s) not listed (lowest-degree first to go)*
+- *…and 2 more `imports_from` connection(s) not listed (lowest-degree first to go)*
 
 ---
 

@@ -6,7 +6,7 @@
 
 - **Day 4 — Risk & Emergency Models** (5 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
 - **3. Data Models Specification** (4 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **day-4-risk-and-emergency-models.md** (3 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **day-4-risk-and-emergency-models.md** (2 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
 - **1. Objective and Invariants** (2 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
 - **2. Risk Engine Architecture** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
 - **3.1 `EmergencySession` (`backend/models/EmergencySession.js`)** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
@@ -18,7 +18,6 @@
 ## Relationships
 
 - [Community 87](Community_87) (1 shared connections)
-- [Community 17](Community_17) (1 shared connections)
 
 ## Source Files
 
@@ -26,7 +25,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

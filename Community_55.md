@@ -1,11 +1,10 @@
 # Community 55
 
-> 13 nodes
+> 12 nodes
 
 ## Key Concepts
 
 - **Day 6 — Privacy, Security, Authorization & Audit Logging** (7 connections) — `docs/architecture/day-6-privacy-security-authorization.md`
-- **day-6-privacy-security-authorization.md** (3 connections) — `docs/architecture/day-6-privacy-security-authorization.md`
 - **3. Data Protection Specification** (3 connections) — `docs/architecture/day-6-privacy-security-authorization.md`
 - **1. Objective and Invariants** (2 connections) — `docs/architecture/day-6-privacy-security-authorization.md`
 - **4. Structured Redacted Logging** (2 connections) — `docs/architecture/day-6-privacy-security-authorization.md`
@@ -21,7 +20,6 @@
 ## Relationships
 
 - [Community 87](Community_87) (1 shared connections)
-- [Community 17](Community_17) (1 shared connections)
 
 ## Source Files
 
@@ -29,7 +27,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 14 (100%)
+- EXTRACTED: 12 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

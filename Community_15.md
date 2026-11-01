@@ -34,11 +34,11 @@
 ## Relationships
 
 - [Community 39](Community_39) (2 shared connections)
-- [Community 10](Community_10) (2 shared connections)
-- [Community 11](Community_11) (1 shared connections)
-- [Community 46](Community_46) (1 shared connections)
-- [Community 48](Community_48) (1 shared connections)
-- [Community 70](Community_70) (1 shared connections)
+- [Community 48](Community_48) (2 shared connections)
+- [Community 25](Community_25) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
+- [Community 10](Community_10) (1 shared connections)
 
 ## Source Files
 

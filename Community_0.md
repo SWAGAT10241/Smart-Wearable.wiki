@@ -1,6 +1,6 @@
 # Community 0
 
-> 82 nodes
+> 81 nodes
 
 ## Key Concepts
 
@@ -29,17 +29,17 @@
 - **serializeAuthorizationReceipt()** (6 connections) — `frontend/src/lib/devicePairing.js`
 - **reject()** (6 connections) — `frontend/src/lib/telemetryProtocol.js`
 - **telemetryBleClient.test.js** (6 connections) — `frontend/test/telemetryBleClient.test.js`
-- *... and 57 more nodes in this community*
+- *... and 56 more nodes in this community*
 
 ## Relationships
 
-- [Community 45](Community_45) (9 shared connections)
-- [Community 13](Community_13) (4 shared connections)
+- [Community 45](Community_45) (8 shared connections)
+- [Community 13](Community_13) (6 shared connections)
 - [Community 3](Community_3) (4 shared connections)
 - [Community 19](Community_19) (3 shared connections)
 - [Community 34](Community_34) (3 shared connections)
-- [Community 16](Community_16) (3 shared connections)
-- [Community 95](Community_95) (1 shared connections)
+- [Community 9](Community_9) (3 shared connections)
+- [Community 8](Community_8) (1 shared connections)
 - [Community 21](Community_21) (1 shared connections)
 
 ## Source Files
@@ -63,7 +63,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 211 (99%)
+- EXTRACTED: 210 (99%)
 - INFERRED: 3 (1%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,25 +1,22 @@
 # Community 67
 
-> 12 nodes
+> 9 nodes
 
 ## Key Concepts
 
-- **📱 TrailGuard Mobile** (11 connections) — `mobile/README.md`
-- **🛠️ Development & CI/CD Workflow** (2 connections) — `mobile/README.md`
+- **📱 TrailGuard Mobile Companion** (6 connections) — `mobile/README.md`
+- **🚀 Getting Started** (3 connections) — `mobile/README.md`
 - **mobile/README.md** (1 connections) — `mobile/README.md`
-- **🛡️ API Client** (1 connections) — `mobile/README.md`
-- **🔑 Authentication** (1 connections) — `mobile/README.md`
-- **📌 Current Status** (1 connections) — `mobile/README.md`
+- **1. Install Dependencies** (1 connections) — `mobile/README.md`
+- **2. Start Expo Development Server** (1 connections) — `mobile/README.md`
+- **⚡ Core Architecture** (1 connections) — `mobile/README.md`
 - **🔐 Environment Configuration** (1 connections) — `mobile/README.md`
-- **🔒 Git & Security** (1 connections) — `mobile/README.md`
-- **🧪 Health Check** (1 connections) — `mobile/README.md`
-- **📂 Project Structure** (1 connections) — `mobile/README.md`
-- **📱 Running the App** (1 connections) — `mobile/README.md`
-- **🚀 Tech Stack** (1 connections) — `mobile/README.md`
+- **📂 Subsystem Structure** (1 connections) — `mobile/README.md`
+- **🧪 Verification & CI Checks** (1 connections) — `mobile/README.md`
 
 ## Relationships
 
-- [Community 43](Community_43) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
@@ -27,8 +24,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 11 (92%)
-- INFERRED: 1 (8%)
+- EXTRACTED: 8 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

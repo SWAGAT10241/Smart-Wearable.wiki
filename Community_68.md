@@ -1,32 +1,24 @@
 # Community 68
 
-> 11 nodes
+> 3 nodes
 
 ## Key Concepts
 
-- **Key Features** (8 connections) — `README.md`
-- **🔐 Authentication & User Accounts** (4 connections) — `README.md`
-- **🌡️ Environmental Monitoring** (1 connections) — `README.md`
-- **🚨 Fall Detection** (1 connections) — `README.md`
-- **Google Authentication** (1 connections) — `README.md`
-- **📍 GPS Location Tracking** (1 connections) — `README.md`
-- **❤️ Health Monitoring** (1 connections) — `README.md`
-- **Local Authentication** (1 connections) — `README.md`
-- **📡 Real-Time Monitoring** (1 connections) — `README.md`
-- **🆘 SOS & Emergency Workflow** (1 connections) — `README.md`
-- **User Profile** (1 connections) — `README.md`
+- **8. Backend models and indexes** (3 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Required, optional, and validation rules** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Uniqueness constraints** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Relationships
 
-- [Community 17](Community_17) (1 shared connections)
+- [Community 75](Community_75) (1 shared connections)
 
 ## Source Files
 
-- `README.md`
+- `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 3 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

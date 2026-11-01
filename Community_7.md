@@ -8,8 +8,7 @@
 - **dependencies** (17 connections) — `backend/package.json`
 - **passport** (5 connections) — `backend/package.json`
 - **passport.js** (4 connections) — `backend/config/passport.js`
-- **qrcode** (4 connections) — `backend/package.json`
-- **twilio** (4 connections) — `backend/package.json`
+- **devDependencies** (3 connections) — `backend/package.json`
 - **bcrypt** (3 connections) — `backend/package.json`
 - **connect-mongo** (3 connections) — `backend/package.json`
 - **cors** (3 connections) — `backend/package.json`
@@ -29,22 +28,19 @@
 - **mongoose@^9.11.4** (2 connections) — `backend/package.json`
 - **passport@^0.7.0** (2 connections) — `backend/package.json`
 - **passport-google-oauth20@^2.0.0** (2 connections) — `backend/package.json`
+- **qrcode@^1.5.4** (2 connections) — `backend/package.json`
 - *... and 13 more nodes in this community*
 
 ## Relationships
 
-- [Community 39](Community_39) (5 shared connections)
-- [Community 48](Community_48) (3 shared connections)
+- [Community 39](Community_39) (6 shared connections)
+- [Community 37](Community_37) (4 shared connections)
+- [Community 48](Community_48) (4 shared connections)
 - [Community 106](Community_106) (2 shared connections)
-- [Community 24](Community_24) (2 shared connections)
-- [Community 70](Community_70) (2 shared connections)
 - [Community 10](Community_10) (2 shared connections)
+- [Community 41](Community_41) (2 shared connections)
 - [Community 64](Community_64) (2 shared connections)
 - [Community 89](Community_89) (1 shared connections)
-- [Community 37](Community_37) (1 shared connections)
-- [Community 123](Community_123) (1 shared connections)
-- [Community 43](Community_43) (1 shared connections)
-- [Community 41](Community_41) (1 shared connections)
 
 ## Source Files
 
@@ -53,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 75 (100%)
+- EXTRACTED: 73 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

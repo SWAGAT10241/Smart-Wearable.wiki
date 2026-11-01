@@ -1,39 +1,42 @@
 # Community 35
 
-> 12 nodes
+> 10 nodes
 
 ## Key Concepts
 
-- **AuthContext.js** (19 connections) — `mobile/src/context/AuthContext.js`
-- **AuthProvider()** (11 connections) — `mobile/src/context/AuthContext.js`
-- **getToken()** (6 connections) — `mobile/src/lib/storage.js`
-- **clearToken()** (5 connections) — `mobile/src/lib/storage.js`
-- **saveToken()** (5 connections) — `mobile/src/lib/storage.js`
-- **initialize()** (3 connections) — `mobile/src/context/AuthContext.js`
-- **login()** (2 connections) — `mobile/src/context/AuthContext.js`
-- **logout()** (2 connections) — `mobile/src/context/AuthContext.js`
-- **register()** (2 connections) — `mobile/src/context/AuthContext.js`
-- **authApi** (2 connections) — `mobile/src/lib/apiClient.js`
-- **completeProfile()** (1 connections) — `mobile/src/context/AuthContext.js`
-- **AuthContext** (1 connections) — `mobile/src/context/AuthContext.js`
+- **react-icons** (10 connections) — `frontend/package.json`
+- **ProfileMenu.jsx** (7 connections) — `frontend/src/components/app/ProfileMenu.jsx`
+- **AuthLayout.jsx** (7 connections) — `frontend/src/components/auth/AuthLayout.jsx`
+- **DashboardHeader.jsx** (6 connections) — `frontend/src/components/dashboard/DashboardHeader.jsx`
+- **DashboardHeader()** (5 connections) — `frontend/src/components/dashboard/DashboardHeader.jsx`
+- **ProfileMenu()** (4 connections) — `frontend/src/components/app/ProfileMenu.jsx`
+- **NotificationBell.jsx** (4 connections) — `frontend/src/components/app/NotificationBell.jsx`
+- **NotificationBell()** (3 connections) — `frontend/src/components/app/NotificationBell.jsx`
+- **frontend_src_assets_images_login_background** (2 connections)
+- **FEATURES** (1 connections) — `frontend/src/components/auth/AuthLayout.jsx`
 
 ## Relationships
 
-- [Community 21](Community_21) (9 shared connections)
-- [Community 78](Community_78) (8 shared connections)
-- [Community 16](Community_16) (2 shared connections)
-- [Community 69](Community_69) (2 shared connections)
+- [Community 13](Community_13) (7 shared connections)
+- [Community 18](Community_18) (5 shared connections)
+- [Community 3](Community_3) (3 shared connections)
+- [Community 9](Community_9) (2 shared connections)
+- [Community 34](Community_34) (2 shared connections)
+- [Community 19](Community_19) (1 shared connections)
+- [Community 45](Community_45) (1 shared connections)
 
 ## Source Files
 
-- `mobile/src/context/AuthContext.js`
-- `mobile/src/lib/apiClient.js`
-- `mobile/src/lib/storage.js`
+- `frontend/package.json`
+- `frontend/src/components/app/NotificationBell.jsx`
+- `frontend/src/components/app/ProfileMenu.jsx`
+- `frontend/src/components/auth/AuthLayout.jsx`
+- `frontend/src/components/dashboard/DashboardHeader.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 36 (90%)
-- INFERRED: 4 (10%)
+- EXTRACTED: 35 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,42 +1,28 @@
 # Community 54
 
-> 13 nodes
+> 6 nodes
 
 ## Key Concepts
 
-- **socketManager.js** (22 connections) — `backend/realtime/socketManager.js`
-- **broadcast()** (4 connections) — `backend/realtime/socketManager.js`
-- **initWebSocket()** (4 connections) — `backend/realtime/socketManager.js`
-- **broadcastTelemetry()** (3 connections) — `backend/realtime/socketManager.js`
-- **authorizeSessionSubscription()** (2 connections) — `backend/realtime/socketManager.js`
-- **broadcastEmergencyEvent()** (2 connections) — `backend/realtime/socketManager.js`
-- **rejectUpgrade()** (2 connections) — `backend/realtime/socketManager.js`
-- **sanitizeMessage()** (2 connections) — `backend/realtime/socketManager.js`
-- **clients** (2 connections) — `backend/realtime/socketManager.js`
-- **http** (1 connections) — `http`
-- **EVENT_FIELDS** (1 connections) — `backend/realtime/socketManager.js`
-- **jwt** (1 connections) — `backend/realtime/socketManager.js`
-- **{ WebSocketServer }** (1 connections) — `backend/realtime/socketManager.js`
+- **10. Architecture diagrams** (6 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **API authentication and authorization flow** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **BLE communication and reconnection sequence** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Emergency session lifecycle sequence** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Local-first storage and normal-mode boundary** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **User → Device ownership entity diagram** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Relationships
 
-- [Community 39](Community_39) (5 shared connections)
-- [Community 70](Community_70) (3 shared connections)
-- [Community 7](Community_7) (1 shared connections)
-- [Community 90](Community_90) (1 shared connections)
-- [Community 46](Community_46) (1 shared connections)
-- [Community 10](Community_10) (1 shared connections)
-- [Community 11](Community_11) (1 shared connections)
+- [Community 75](Community_75) (1 shared connections)
 
 ## Source Files
 
-- `backend/realtime/socketManager.js`
-- `http`
+- `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Audit Trail
 
-- EXTRACTED: 24 (80%)
-- INFERRED: 6 (20%)
+- EXTRACTED: 6 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

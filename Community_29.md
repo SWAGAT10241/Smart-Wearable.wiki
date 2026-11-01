@@ -1,14 +1,13 @@
 # Community 29
 
-> 28 nodes
+> 24 nodes
 
 ## Key Concepts
 
-- **expo** (11 connections) — `mobile/app.json`
+- **expo** (10 connections) — `mobile/app.json`
 - **infoPlist** (6 connections) — `mobile/app.json`
 - **android** (4 connections) — `mobile/app.json`
 - **ios** (4 connections) — `mobile/app.json`
-- **splash** (4 connections) — `mobile/app.json`
 - **adaptiveIcon** (3 connections) — `mobile/app.json`
 - **backgroundColor** (1 connections) — `mobile/app.json`
 - **foregroundImage** (1 connections) — `mobile/app.json`
@@ -29,7 +28,6 @@
 - **bundleIdentifier** (1 connections) — `mobile/app.json`
 - **supportsTablet** (1 connections) — `mobile/app.json`
 - **app.json** (1 connections) — `mobile/app.json`
-- *... and 3 more nodes in this community*
 
 ## Relationships
 
@@ -41,7 +39,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
+- EXTRACTED: 23 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -2,7 +2,7 @@
 
 > God node · 19 connections · `mobile/src/context/AuthContext.js`
 
-**Community:** [Community 78](Community_78)
+**Community:** [Community 16](Community_16)
 
 ## Connections by Relation
 

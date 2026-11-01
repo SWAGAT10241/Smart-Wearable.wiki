@@ -1,33 +1,26 @@
 # Community 60
 
-> 12 nodes
+> 5 nodes
 
 ## Key Concepts
 
-- **Security** (12 connections) — `backend/README.md`
-- **Authentication Rate Limiting** (1 connections) — `backend/README.md`
-- **CORS** (1 connections) — `backend/README.md`
-- **Device Request Rate Limiting** (1 connections) — `backend/README.md`
-- **Emergency Data Access** (1 connections) — `backend/README.md`
-- **Helmet** (1 connections) — `backend/README.md`
-- **JWT Authentication** (1 connections) — `backend/README.md`
-- **Live WebSocket Security** (1 connections) — `backend/README.md`
-- **Ownership Enforcement** (1 connections) — `backend/README.md`
-- **Password Hashing** (1 connections) — `backend/README.md`
-- **Request Size** (1 connections) — `backend/README.md`
-- **Structured Logging** (1 connections) — `backend/README.md`
+- **7. REST API contract** (5 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Conventions and authentication** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Initial endpoints** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Request validation and examples** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Response and error format** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Relationships
 
-- [Community 25](Community_25) (1 shared connections)
+- [Community 75](Community_75) (1 shared connections)
 
 ## Source Files
 
-- `backend/README.md`
+- `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (100%)
+- EXTRACTED: 5 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
