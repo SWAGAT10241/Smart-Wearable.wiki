@@ -1,6 +1,6 @@
 # Community 34
 
-> 18 nodes
+> 19 nodes
 
 ## Key Concepts
 
@@ -19,20 +19,21 @@
 - **LoadingSpinner.jsx** (2 connections) — `frontend/src/components/common/LoadingSpinner.jsx`
 - **HISTORY_RANGES** (2 connections) — `frontend/src/hooks/useTelemetryHistory.js`
 - **devicesApi** (2 connections) — `frontend/src/lib/apiClient.js`
+- **frontend_src_assets_images_login_background** (2 connections)
 - **NAV_ITEMS** (1 connections) — `frontend/src/components/Sidebar.jsx`
 - **DeviceContext** (1 connections) — `frontend/src/context/DeviceContext.jsx`
 - **IMPORTANT:** (1 connections) — `frontend/src/context/DeviceContext.jsx`
 
 ## Relationships
 
+- [Community 13](Community_13) (7 shared connections)
 - [Community 18](Community_18) (6 shared connections)
-- [Community 13](Community_13) (6 shared connections)
 - [Community 19](Community_19) (6 shared connections)
 - [Community 45](Community_45) (5 shared connections)
 - [Community 0](Community_0) (3 shared connections)
 - [Community 8](Community_8) (3 shared connections)
 - [Community 9](Community_9) (2 shared connections)
-- [Community 35](Community_35) (2 shared connections)
+- [Community 35](Community_35) (1 shared connections)
 
 ## Source Files
 
@@ -46,7 +47,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 64 (100%)
+- EXTRACTED: 65 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

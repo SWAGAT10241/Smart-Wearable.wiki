@@ -34,7 +34,7 @@
 
 - [Community 39](Community_39) (2 shared connections)
 - [Community 59](Community_59) (2 shared connections)
-- [Community 41](Community_41) (1 shared connections)
+- [Community 42](Community_42) (1 shared connections)
 - [Community 10](Community_10) (1 shared connections)
 - [Community 48](Community_48) (1 shared connections)
 

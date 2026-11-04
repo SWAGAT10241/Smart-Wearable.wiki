@@ -10,10 +10,10 @@
 - **AuthProvider()** (6 connections) — `frontend/src/context/AuthContext.jsx`
 - **ApiError** (4 connections) — `frontend/src/utils/errors.js`
 - **getToken()** (4 connections) — `frontend/src/lib/apiClient.js`
+- **authApi** (4 connections) — `frontend/src/lib/apiClient.js`
 - **fallsApi** (4 connections) — `frontend/src/lib/apiClient.js`
 - **clearToken()** (3 connections) — `frontend/src/lib/apiClient.js`
 - **request()** (3 connections) — `frontend/src/lib/apiClient.js`
-- **devicePairingApi** (3 connections) — `frontend/src/lib/apiClient.js`
 - **environmentApi** (3 connections) — `frontend/src/lib/apiClient.js`
 - **locationApi** (3 connections) — `frontend/src/lib/apiClient.js`
 - **vitalsApi** (3 connections) — `frontend/src/lib/apiClient.js`
@@ -23,11 +23,11 @@
 
 ## Relationships
 
-- [Community 13](Community_13) (12 shared connections)
-- [Community 19](Community_19) (9 shared connections)
-- [Community 0](Community_0) (8 shared connections)
+- [Community 13](Community_13) (11 shared connections)
+- [Community 19](Community_19) (10 shared connections)
+- [Community 0](Community_0) (7 shared connections)
 - [Community 34](Community_34) (5 shared connections)
-- [Community 8](Community_8) (5 shared connections)
+- [Community 73](Community_73) (5 shared connections)
 - [Community 9](Community_9) (2 shared connections)
 - [Community 35](Community_35) (1 shared connections)
 - [Community 18](Community_18) (1 shared connections)

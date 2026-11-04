@@ -1,41 +1,51 @@
 # Community 25
 
-> 11 nodes
+> 17 nodes
 
 ## Key Concepts
 
-- **emergencySessionService.js** (26 connections) — `backend/services/emergencySessionService.js`
-- **recordAudit()** (9 connections) — `backend/services/emergencySessionService.js`
-- **assignOrJoinResponder()** (4 connections) — `backend/services/emergencySessionService.js`
-- **createSession()** (3 connections) — `backend/services/emergencySessionService.js`
-- **getSessionById()** (3 connections) — `backend/services/emergencySessionService.js`
-- **updateSessionLocation()** (3 connections) — `backend/services/emergencySessionService.js`
-- **updateSessionRisk()** (3 connections) — `backend/services/emergencySessionService.js`
-- **updateSessionStatus()** (3 connections) — `backend/services/emergencySessionService.js`
-- **getSessionAudit()** (2 connections) — `backend/services/emergencySessionService.js`
-- **getActiveSessions()** (1 connections) — `backend/services/emergencySessionService.js`
-- **crypto** (1 connections) — `backend/services/emergencySessionService.js`
+- **rateLimiter.js** (20 connections) — `backend/middleware/rateLimiter.js`
+- **deviceRoutes.js** (10 connections) — `backend/routes/deviceRoutes.js`
+- **deviceManagementRoutes.js** (9 connections) — `backend/routes/deviceManagementRoutes.js`
+- **deviceRegistrationRoutes.js** (8 connections) — `backend/routes/deviceRegistrationRoutes.js`
+- **rateLimiter.test.js** (6 connections) — `backend/tests/rateLimiter.test.js`
+- **createLimiter()** (5 connections) — `backend/middleware/rateLimiter.js`
+- **deviceLimiter** (3 connections) — `backend/middleware/rateLimiter.js`
+- **userPairingLimiter()** (2 connections) — `backend/routes/deviceRegistrationRoutes.js`
+- **adminLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
+- **apiLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
+- **rateLimit** (2 connections) — `backend/middleware/rateLimiter.js`
+- **telemetryLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
+- **express** (1 connections) — `backend/routes/deviceManagementRoutes.js`
+- **express** (1 connections) — `backend/routes/deviceRegistrationRoutes.js`
+- **express** (1 connections) — `backend/routes/deviceRoutes.js`
+- **express** (1 connections) — `backend/tests/rateLimiter.test.js`
+- **request** (1 connections) — `backend/tests/rateLimiter.test.js`
 
 ## Relationships
 
-- [Community 11](Community_11) (9 shared connections)
-- [Community 10](Community_10) (8 shared connections)
-- [Community 44](Community_44) (3 shared connections)
-- [Community 58](Community_58) (1 shared connections)
-- [Community 41](Community_41) (1 shared connections)
-- [Community 39](Community_39) (1 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 106](Community_106) (1 shared connections)
-- [Community 15](Community_15) (1 shared connections)
+- [Community 37](Community_37) (17 shared connections)
+- [Community 40](Community_40) (3 shared connections)
+- [Community 39](Community_39) (2 shared connections)
+- [Community 7](Community_7) (1 shared connections)
+- [Community 77](Community_77) (1 shared connections)
+- [Community 71](Community_71) (1 shared connections)
+- [Community 11](Community_11) (1 shared connections)
+- [Community 42](Community_42) (1 shared connections)
+- [Community 48](Community_48) (1 shared connections)
 
 ## Source Files
 
-- `backend/services/emergencySessionService.js`
+- `backend/middleware/rateLimiter.js`
+- `backend/routes/deviceManagementRoutes.js`
+- `backend/routes/deviceRegistrationRoutes.js`
+- `backend/routes/deviceRoutes.js`
+- `backend/tests/rateLimiter.test.js`
 
 ## Audit Trail
 
-- EXTRACTED: 32 (76%)
-- INFERRED: 10 (24%)
+- EXTRACTED: 51 (98%)
+- INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

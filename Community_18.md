@@ -33,10 +33,10 @@
 ## Relationships
 
 - [Community 34](Community_34) (6 shared connections)
-- [Community 8](Community_8) (6 shared connections)
+- [Community 19](Community_19) (5 shared connections)
 - [Community 35](Community_35) (5 shared connections)
-- [Community 19](Community_19) (3 shared connections)
-- [Community 13](Community_13) (2 shared connections)
+- [Community 8](Community_8) (3 shared connections)
+- [Community 73](Community_73) (3 shared connections)
 - [Community 3](Community_3) (2 shared connections)
 - [Community 9](Community_9) (2 shared connections)
 - [Community 45](Community_45) (1 shared connections)

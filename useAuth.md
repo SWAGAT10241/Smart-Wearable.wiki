@@ -1,35 +1,35 @@
 # useAuth()
 
-> God node · 19 connections · `frontend/src/context/AuthContext.jsx`
+> God node · 19 connections · `mobile/src/context/AuthContext.js`
 
-**Community:** [Community 13](Community_13)
+**Community:** [Community 16](Community_16)
 
 ## Connections by Relation
 
 ### calls
-- [Dashboard()](Dashboard) `EXTRACTED`
-- Settings() `EXTRACTED`
-- Login() `EXTRACTED`
-- Register() `EXTRACTED`
-- FallAlertModal() `EXTRACTED`
-- CompleteProfile() `EXTRACTED`
-- OAuthSuccess() `EXTRACTED`
-- ProtectedRoute() `EXTRACTED`
-- ProfileMenu() `EXTRACTED`
+- SettingsScreen() `EXTRACTED`
+- HistoryScreen() `EXTRACTED`
+- RegisterScreen() `EXTRACTED`
+- AppNavigator() `EXTRACTED`
+- LiveMapScreen() `EXTRACTED`
+- LoginScreen() `EXTRACTED`
+- AppContent() `EXTRACTED`
+- useDashboardData() `EXTRACTED`
+- CompleteProfileScreen() `EXTRACTED`
 
 ### contains
-- AuthContext.jsx `EXTRACTED`
+- AuthContext.js `EXTRACTED`
 
 ### imports
-- Dashboard.jsx `EXTRACTED`
-- Settings.jsx `EXTRACTED`
-- Login.jsx `EXTRACTED`
-- Register.jsx `EXTRACTED`
-- CompleteProfile.jsx `EXTRACTED`
-- FallAlertModal.jsx `EXTRACTED`
-- OAuthSuccess.jsx `EXTRACTED`
-- ProfileMenu.jsx `EXTRACTED`
-- ProtectedRoute.jsx `EXTRACTED`
+- AppNavigator.js `EXTRACTED`
+- HistoryScreen.js `EXTRACTED`
+- SettingsScreen.js `EXTRACTED`
+- LiveMapScreen.js `EXTRACTED`
+- App.js `EXTRACTED`
+- LoginScreen.js `EXTRACTED`
+- RegisterScreen.js `EXTRACTED`
+- CompleteProfileScreen.js `EXTRACTED`
+- mobile/src/hooks/useDashboardData.js `EXTRACTED`
 
 ---
 

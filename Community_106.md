@@ -1,6 +1,6 @@
 # Community 106
 
-> 12 nodes
+> 14 nodes
 
 ## Key Concepts
 
@@ -9,8 +9,10 @@
 - **loginUser()** (3 connections) — `backend/services/authService.js`
 - **registerUser()** (3 connections) — `backend/services/authService.js`
 - **signToken()** (3 connections) — `backend/services/authService.js`
+- **bcrypt** (3 connections) — `backend/package.json`
 - **completeUserProfile()** (2 connections) — `backend/services/authService.js`
 - **getUserProfile()** (2 connections) — `backend/services/authService.js`
+- **bcrypt@^6.0.0** (2 connections) — `backend/package.json`
 - **bcrypt** (1 connections) — `backend/models/User.js`
 - **mongoose** (1 connections) — `backend/models/User.js`
 - **userSchema** (1 connections) — `backend/models/User.js`
@@ -19,26 +21,25 @@
 
 ## Relationships
 
-- [Community 11](Community_11) (5 shared connections)
-- [Community 10](Community_10) (3 shared connections)
-- [Community 7](Community_7) (2 shared connections)
-- [Community 24](Community_24) (2 shared connections)
+- [Community 11](Community_11) (6 shared connections)
+- [Community 7](Community_7) (3 shared connections)
+- [Community 24](Community_24) (3 shared connections)
+- [Community 10](Community_10) (2 shared connections)
+- [Community 64](Community_64) (2 shared connections)
 - [Community 37](Community_37) (1 shared connections)
 - [Community 71](Community_71) (1 shared connections)
-- [Community 25](Community_25) (1 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 46](Community_46) (1 shared connections)
-- [Community 48](Community_48) (1 shared connections)
+- [Community 77](Community_77) (1 shared connections)
 
 ## Source Files
 
 - `backend/models/User.js`
+- `backend/package.json`
 - `backend/services/authService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 26 (84%)
-- INFERRED: 5 (16%)
+- EXTRACTED: 29 (85%)
+- INFERRED: 5 (15%)
 - AMBIGUOUS: 0 (0%)
 
 ---

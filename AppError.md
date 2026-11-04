@@ -1,6 +1,6 @@
 # AppError
 
-> God node · 37 connections · `backend/utils/appError.js`
+> God node · 39 connections · `backend/utils/appError.js`
 
 **Community:** [Community 11](Community_11)
 
@@ -27,7 +27,7 @@
 - completeUserProfile() `EXTRACTED`
 - getUserProfile() `EXTRACTED`
 - getDeviceById() `EXTRACTED`
-- *…and 13 more `calls` connection(s) not listed (lowest-degree first to go)*
+- *…and 15 more `calls` connection(s) not listed (lowest-degree first to go)*
 
 ### contains
 - appError.js `EXTRACTED`

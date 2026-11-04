@@ -29,7 +29,7 @@
 ## Relationships
 
 - [Community 71](Community_71) (1 shared connections)
-- [Community 41](Community_41) (1 shared connections)
+- [Community 42](Community_42) (1 shared connections)
 - [Community 75](Community_75) (1 shared connections)
 
 ## Source Files
