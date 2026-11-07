@@ -9,15 +9,15 @@
 ### calls
 - DashboardScreen() `EXTRACTED`
 - SettingsScreen() `EXTRACTED`
-- AppHeader() `EXTRACTED`
 - HistoryScreen() `EXTRACTED`
+- AppHeader() `EXTRACTED`
 - RegisterScreen() `EXTRACTED`
-- AlertCard() `EXTRACTED`
-- SectionCard() `EXTRACTED`
 - LiveMapScreen() `EXTRACTED`
 - LoginScreen() `EXTRACTED`
 - ActivityCard() `EXTRACTED`
+- AlertCard() `EXTRACTED`
 - DeviceCard() `EXTRACTED`
+- SectionCard() `EXTRACTED`
 - AlertsScreen() `EXTRACTED`
 - BottomTabBar() `EXTRACTED`
 - FallAlertModal() `EXTRACTED`

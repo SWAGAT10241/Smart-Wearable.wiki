@@ -21,10 +21,10 @@
 ## Relationships
 
 - [Community 45](Community_45) (5 shared connections)
-- [Community 18](Community_18) (3 shared connections)
+- [Community 34](Community_34) (3 shared connections)
 - [Community 8](Community_8) (3 shared connections)
 - [Community 13](Community_13) (2 shared connections)
-- [Community 9](Community_9) (2 shared connections)
+- [Community 69](Community_69) (2 shared connections)
 - [Community 0](Community_0) (1 shared connections)
 
 ## Source Files

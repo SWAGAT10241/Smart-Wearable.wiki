@@ -31,8 +31,8 @@
 
 ## Relationships
 
-- [Community 9](Community_9) (23 shared connections)
-- [Community 69](Community_69) (13 shared connections)
+- [Community 9](Community_9) (20 shared connections)
+- [Community 69](Community_69) (16 shared connections)
 - [Community 21](Community_21) (10 shared connections)
 - [Community 78](Community_78) (8 shared connections)
 - [Community 57](Community_57) (5 shared connections)

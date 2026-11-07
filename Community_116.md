@@ -8,8 +8,8 @@
 - **ActivityCard.js** (12 connections) — `mobile/src/components/ActivityCard.js`
 - **DeviceCard.js** (10 connections) — `mobile/src/components/DeviceCard.js`
 - **ActivityCard()** (7 connections) — `mobile/src/components/ActivityCard.js`
+- **MountainIcon()** (7 connections) — `mobile/src/components/Icons.js`
 - **DeviceCard()** (6 connections) — `mobile/src/components/DeviceCard.js`
-- **MountainIcon()** (5 connections) — `mobile/src/components/Icons.js`
 - **BatteryIcon()** (3 connections) — `mobile/src/components/Icons.js`
 - **BootIcon()** (3 connections) — `mobile/src/components/Icons.js`
 - **ClockIcon()** (3 connections) — `mobile/src/components/Icons.js`
@@ -22,8 +22,8 @@
 
 ## Relationships
 
-- [Community 9](Community_9) (22 shared connections)
-- [Community 69](Community_69) (12 shared connections)
+- [Community 9](Community_9) (19 shared connections)
+- [Community 69](Community_69) (17 shared connections)
 - [Community 78](Community_78) (5 shared connections)
 - [Community 16](Community_16) (2 shared connections)
 
@@ -35,7 +35,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 68 (100%)
+- EXTRACTED: 70 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

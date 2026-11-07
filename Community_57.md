@@ -21,10 +21,10 @@
 
 ## Relationships
 
-- [Community 9](Community_9) (9 shared connections)
+- [Community 9](Community_9) (7 shared connections)
 - [Community 16](Community_16) (5 shared connections)
+- [Community 69](Community_69) (4 shared connections)
 - [Community 5](Community_5) (2 shared connections)
-- [Community 69](Community_69) (2 shared connections)
 - [Community 78](Community_78) (2 shared connections)
 - [Community 21](Community_21) (1 shared connections)
 

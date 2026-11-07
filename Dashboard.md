@@ -2,7 +2,7 @@
 
 > God node · 17 connections · `frontend/src/pages/Dashboard.jsx`
 
-**Community:** [Community 18](Community_18)
+**Community:** [Community 34](Community_34)
 
 ## Connections by Relation
 

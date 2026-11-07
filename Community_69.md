@@ -1,17 +1,19 @@
 # Community 69
 
-> 27 nodes
+> 30 nodes
 
 ## Key Concepts
 
-- **DashboardScreen.js** (29 connections) — `mobile/src/screens/DashboardScreen.js`
+- **ref_react** (55 connections)
+- **DashboardScreen.js** (27 connections) — `mobile/src/screens/DashboardScreen.js`
 - **HistoryScreen.js** (27 connections) — `mobile/src/screens/HistoryScreen.js`
 - **DashboardScreen()** (17 connections) — `mobile/src/screens/DashboardScreen.js`
 - **HistoryScreen()** (15 connections) — `mobile/src/screens/HistoryScreen.js`
 - **useDevices()** (11 connections) — `mobile/src/context/DeviceContext.js`
 - **SectionCard.js** (9 connections) — `mobile/src/components/SectionCard.js`
 - **mobile/src/hooks/useDashboardData.js** (9 connections) — `mobile/src/hooks/useDashboardData.js`
-- **SectionCard()** (8 connections) — `mobile/src/components/SectionCard.js`
+- **StatCard.js** (7 connections) — `mobile/src/components/StatCard.js`
+- **SectionCard()** (6 connections) — `mobile/src/components/SectionCard.js`
 - **useDashboardData()** (6 connections) — `mobile/src/hooks/useDashboardData.js`
 - **useHistoryData()** (6 connections) — `mobile/src/hooks/useHistoryData.js`
 - **DropletIcon()** (5 connections) — `mobile/src/components/Icons.js`
@@ -27,19 +29,22 @@
 - **Invariant 1: Local-First Privacy (No Continuous Cloud Telemetry)** (3 connections) — `AGENTS.md`
 - **formatDuration()** (1 connections) — `mobile/src/utils/formatters.js`
 - **formatUpdatedText()** (1 connections) — `mobile/src/utils/formatters.js`
-- **styles** (1 connections) — `mobile/src/components/SectionCard.js`
-- **styles** (1 connections) — `mobile/src/screens/DashboardScreen.js`
-- *... and 2 more nodes in this community*
+- *... and 5 more nodes in this community*
 
 ## Relationships
 
 - [Community 9](Community_9) (32 shared connections)
-- [Community 16](Community_16) (13 shared connections)
-- [Community 116](Community_116) (12 shared connections)
-- [Community 21](Community_21) (12 shared connections)
-- [Community 78](Community_78) (2 shared connections)
-- [Community 57](Community_57) (2 shared connections)
-- [Community 43](Community_43) (1 shared connections)
+- [Community 116](Community_116) (17 shared connections)
+- [Community 21](Community_21) (17 shared connections)
+- [Community 16](Community_16) (16 shared connections)
+- [Community 13](Community_13) (7 shared connections)
+- [Community 8](Community_8) (6 shared connections)
+- [Community 78](Community_78) (4 shared connections)
+- [Community 57](Community_57) (4 shared connections)
+- [Community 19](Community_19) (4 shared connections)
+- [Community 0](Community_0) (3 shared connections)
+- [Community 34](Community_34) (3 shared connections)
+- [Community 35](Community_35) (2 shared connections)
 
 ## Source Files
 
@@ -56,8 +61,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 130 (98%)
-- INFERRED: 2 (2%)
+- EXTRACTED: 183 (99%)
+- INFERRED: 2 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---
