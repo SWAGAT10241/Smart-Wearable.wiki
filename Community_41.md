@@ -1,41 +1,41 @@
 # Community 41
 
-> 16 nodes
+> 12 nodes
 
 ## Key Concepts
 
-- **deviceProvisioning.test.js** (20 connections) — `backend/tests/deviceProvisioning.test.js`
-- **generate-device-authority-keys.js** (10 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **ref_fs** (4 connections)
-- **ref_path** (4 connections)
-- **generateAuthorityKeys()** (3 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **parseArguments()** (2 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **writeExclusive()** (2 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **crypto** (1 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **fs** (1 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **path** (1 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **crypto** (1 connections) — `backend/tests/deviceProvisioning.test.js`
-- **fs** (1 connections) — `backend/tests/deviceProvisioning.test.js`
-- **mockDeviceCreate** (1 connections) — `backend/tests/deviceProvisioning.test.js`
-- **mockDeviceFindOneAndUpdate** (1 connections) — `backend/tests/deviceProvisioning.test.js`
-- **QRCode** (1 connections) — `backend/tests/deviceProvisioning.test.js`
-- **ref_os** (1 connections)
+- **authController.js** (10 connections) — `backend/controllers/authController.js`
+- **authRoutes.js** (10 connections) — `backend/routes/authRoutes.js`
+- **authLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
+- **handleGoogleCallback()** (1 connections) — `backend/controllers/authController.js`
+- **completeProfile** (1 connections) — `backend/controllers/authController.js`
+- **generateWsTicket** (1 connections) — `backend/controllers/authController.js`
+- **getMe** (1 connections) — `backend/controllers/authController.js`
+- **login** (1 connections) — `backend/controllers/authController.js`
+- **register** (1 connections) — `backend/controllers/authController.js`
+- **express** (1 connections) — `backend/routes/authRoutes.js`
+- **passport** (1 connections) — `backend/routes/authRoutes.js`
+- **router** (1 connections) — `backend/routes/authRoutes.js`
 
 ## Relationships
 
-- [Community 46](Community_46) (10 shared connections)
-- [Community 42](Community_42) (2 shared connections)
-- [Community 82](Community_82) (2 shared connections)
+- [Community 37](Community_37) (3 shared connections)
+- [Community 25](Community_25) (2 shared connections)
+- [Community 106](Community_106) (1 shared connections)
+- [Community 40](Community_40) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
+- [Community 7](Community_7) (1 shared connections)
 
 ## Source Files
 
-- `backend/scripts/generate-device-authority-keys.js`
-- `backend/tests/deviceProvisioning.test.js`
+- `backend/controllers/authController.js`
+- `backend/middleware/rateLimiter.js`
+- `backend/routes/authRoutes.js`
 
 ## Audit Trail
 
-- EXTRACTED: 32 (94%)
-- INFERRED: 2 (6%)
+- EXTRACTED: 19 (95%)
+- INFERRED: 1 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

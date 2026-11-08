@@ -1,52 +1,50 @@
 # Community 13
 
-> 30 nodes
+> 25 nodes
 
 ## Key Concepts
 
 - **Settings.jsx** (27 connections) — `frontend/src/pages/Settings.jsx`
-- **useAuth()** (19 connections) — `frontend/src/context/AuthContext.jsx`
-- **Login.jsx** (19 connections) — `frontend/src/pages/Login.jsx`
-- **Register.jsx** (17 connections) — `frontend/src/pages/Register.jsx`
+- **useAuth()** (21 connections) — `frontend/src/context/AuthContext.jsx`
+- **Register.jsx** (14 connections) — `frontend/src/pages/Register.jsx`
 - **Button()** (13 connections) — `frontend/src/components/auth/Button.jsx`
-- **Settings()** (13 connections) — `frontend/src/pages/Settings.jsx`
+- **Settings()** (12 connections) — `frontend/src/pages/Settings.jsx`
 - **CompleteProfile.jsx** (12 connections) — `frontend/src/pages/CompleteProfile.jsx`
-- **Field()** (11 connections) — `frontend/src/components/auth/Field.jsx`
 - **FallAlertModal.jsx** (11 connections) — `frontend/src/components/FallAlertModal.jsx`
-- **Login()** (9 connections) — `frontend/src/pages/Login.jsx`
+- **Field()** (9 connections) — `frontend/src/components/auth/Field.jsx`
 - **Register()** (9 connections) — `frontend/src/pages/Register.jsx`
 - **Field.jsx** (8 connections) — `frontend/src/components/auth/Field.jsx`
-- **PhoneField()** (7 connections) — `frontend/src/components/auth/PhoneField.jsx`
-- **FallAlertModal()** (7 connections) — `frontend/src/components/FallAlertModal.jsx`
 - **useLiveData()** (7 connections) — `frontend/src/context/LiveDataContext.jsx`
-- **CompleteProfile()** (7 connections) — `frontend/src/pages/CompleteProfile.jsx`
-- **AuthLayout.jsx** (7 connections) — `frontend/src/components/auth/AuthLayout.jsx`
 - **Button.jsx** (7 connections) — `frontend/src/components/auth/Button.jsx`
 - **DeviceCard.jsx** (7 connections) — `frontend/src/components/devices/DeviceCard.jsx`
-- **AuthCard()** (5 connections) — `frontend/src/components/auth/AuthCard.jsx`
-- **AuthLayout()** (5 connections) — `frontend/src/components/auth/AuthLayout.jsx`
+- **PhoneField()** (6 connections) — `frontend/src/components/auth/PhoneField.jsx`
+- **CompleteProfile()** (6 connections) — `frontend/src/pages/CompleteProfile.jsx`
 - **DeviceCard()** (5 connections) — `frontend/src/components/devices/DeviceCard.jsx`
+- **FallAlertModal()** (5 connections) — `frontend/src/components/FallAlertModal.jsx`
 - **PhoneField.jsx** (5 connections) — `frontend/src/components/auth/PhoneField.jsx`
+- **AuthCard()** (3 connections) — `frontend/src/components/auth/AuthCard.jsx`
 - **useTheme()** (3 connections) — `frontend/src/context/ThemeContext.jsx`
 - **AuthCard.jsx** (3 connections) — `frontend/src/components/auth/AuthCard.jsx`
-- *... and 5 more nodes in this community*
+- **InfoRow()** (2 connections) — `frontend/src/components/common/InfoRow.jsx`
+- **InfoRow.jsx** (2 connections) — `frontend/src/components/common/InfoRow.jsx`
+- **handleStatus()** (1 connections) — `frontend/src/components/FallAlertModal.jsx`
+- **EMPTY** (1 connections) — `frontend/src/pages/Register.jsx`
 
 ## Relationships
 
-- [Community 19](Community_19) (27 shared connections)
-- [Community 45](Community_45) (12 shared connections)
-- [Community 34](Community_34) (9 shared connections)
-- [Community 69](Community_69) (7 shared connections)
+- [Community 19](Community_19) (34 shared connections)
 - [Community 0](Community_0) (6 shared connections)
+- [Community 34](Community_34) (6 shared connections)
+- [Community 69](Community_69) (6 shared connections)
 - [Community 35](Community_35) (5 shared connections)
-- [Community 73](Community_73) (2 shared connections)
-- [Community 3](Community_3) (2 shared connections)
+- [Community 73](Community_73) (5 shared connections)
+- [Community 18](Community_18) (2 shared connections)
+- [Community 3](Community_3) (1 shared connections)
 
 ## Source Files
 
 - `frontend/src/components/FallAlertModal.jsx`
 - `frontend/src/components/auth/AuthCard.jsx`
-- `frontend/src/components/auth/AuthLayout.jsx`
 - `frontend/src/components/auth/Button.jsx`
 - `frontend/src/components/auth/Field.jsx`
 - `frontend/src/components/auth/PhoneField.jsx`
@@ -56,13 +54,12 @@
 - `frontend/src/context/LiveDataContext.jsx`
 - `frontend/src/context/ThemeContext.jsx`
 - `frontend/src/pages/CompleteProfile.jsx`
-- `frontend/src/pages/Login.jsx`
 - `frontend/src/pages/Register.jsx`
 - `frontend/src/pages/Settings.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 160 (100%)
+- EXTRACTED: 132 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,6 +1,6 @@
 # Community 59
 
-> 17 nodes
+> 20 nodes
 
 ## Key Concepts
 
@@ -10,6 +10,7 @@
 - **completePairingChallenge()** (5 connections) — `backend/services/devicePairingService.js`
 - **assertDeviceAuthorizationConfigured()** (4 connections) — `backend/services/deviceAuthorizationReceiptService.js`
 - **createPairingChallenge()** (4 connections) — `backend/services/devicePairingService.js`
+- **DevicePairing.js** (4 connections) — `backend/models/DevicePairing.js`
 - **canonicalReceiptPayload()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
 - **getAuthorityPrivateKey()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
 - **verifyDeviceAuthorizationReceipt()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
@@ -17,6 +18,8 @@
 - **safeHashEquals()** (3 connections) — `backend/services/devicePairingService.js`
 - **pairingMessage()** (2 connections) — `backend/services/devicePairingService.js`
 - **hash()** (1 connections) — `backend/services/devicePairingService.js`
+- **devicePairingSchema** (1 connections) — `backend/models/DevicePairing.js`
+- **mongoose** (1 connections) — `backend/models/DevicePairing.js`
 - **crypto** (1 connections) — `backend/services/deviceAuthorizationReceiptService.js`
 - **crypto** (1 connections) — `backend/services/devicePairingService.js`
 - **mongoose** (1 connections) — `backend/services/devicePairingService.js`
@@ -26,19 +29,20 @@
 
 - [Community 11](Community_11) (5 shared connections)
 - [Community 4](Community_4) (2 shared connections)
-- [Community 42](Community_42) (2 shared connections)
 - [Community 10](Community_10) (2 shared connections)
-- [Community 80](Community_80) (1 shared connections)
+- [Community 38](Community_38) (2 shared connections)
+- [Community 42](Community_42) (1 shared connections)
 
 ## Source Files
 
+- `backend/models/DevicePairing.js`
 - `backend/services/deviceAuthorizationReceiptService.js`
 - `backend/services/devicePairingService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 31 (78%)
-- INFERRED: 9 (22%)
+- EXTRACTED: 34 (79%)
+- INFERRED: 9 (21%)
 - AMBIGUOUS: 0 (0%)
 
 ---

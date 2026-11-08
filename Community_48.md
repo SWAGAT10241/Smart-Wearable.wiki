@@ -20,7 +20,8 @@
 ## Relationships
 
 - [Community 7](Community_7) (3 shared connections)
-- [Community 39](Community_39) (2 shared connections)
+- [Community 46](Community_46) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
 - [Community 77](Community_77) (1 shared connections)
 - [Community 31](Community_31) (1 shared connections)
 - [Community 15](Community_15) (1 shared connections)

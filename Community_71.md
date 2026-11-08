@@ -9,16 +9,15 @@
 - **authorizePermission()** (4 connections) — `backend/middleware/authorizeRole.js`
 - **emergencyRoutes()** (4 connections) — `backend/routes/emergencyRoutes.js`
 - **hasPermission()** (3 connections) — `backend/config/permissions.js`
-- **createApiRouter()** (3 connections) — `backend/routes/index.js`
 - **permissions.js** (3 connections) — `backend/config/permissions.js`
 - **protect()** (2 connections) — `backend/middleware/authMiddleware.js`
+- **createApiRouter()** (2 connections) — `backend/routes/index.js`
 - **ROLE_PERMISSIONS** (1 connections) — `backend/config/permissions.js`
 - **express** (1 connections) — `backend/routes/emergencyRoutes.js`
 
 ## Relationships
 
 - [Community 37](Community_37) (5 shared connections)
-- [Community 39](Community_39) (1 shared connections)
 - [Community 106](Community_106) (1 shared connections)
 - [Community 25](Community_25) (1 shared connections)
 - [Community 23](Community_23) (1 shared connections)
@@ -34,8 +33,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 20 (87%)
-- INFERRED: 3 (13%)
+- EXTRACTED: 19 (86%)
+- INFERRED: 3 (14%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,49 +1,40 @@
 # Community 45
 
-> 18 nodes
+> 12 nodes
 
 ## Key Concepts
 
-- **frontend/src/lib/apiClient.js** (27 connections) — `frontend/src/lib/apiClient.js`
-- **AuthContext.jsx** (19 connections) — `frontend/src/context/AuthContext.jsx`
-- **useTelemetryHistory.js** (9 connections) — `frontend/src/hooks/useTelemetryHistory.js`
-- **AuthProvider()** (6 connections) — `frontend/src/context/AuthContext.jsx`
-- **saveToken()** (5 connections) — `frontend/src/lib/apiClient.js`
-- **ApiError** (4 connections) — `frontend/src/utils/errors.js`
-- **getToken()** (4 connections) — `frontend/src/lib/apiClient.js`
-- **authApi** (4 connections) — `frontend/src/lib/apiClient.js`
-- **fallsApi** (4 connections) — `frontend/src/lib/apiClient.js`
-- **clearToken()** (3 connections) — `frontend/src/lib/apiClient.js`
-- **request()** (3 connections) — `frontend/src/lib/apiClient.js`
-- **environmentApi** (3 connections) — `frontend/src/lib/apiClient.js`
-- **locationApi** (3 connections) — `frontend/src/lib/apiClient.js`
-- **vitalsApi** (3 connections) — `frontend/src/lib/apiClient.js`
-- **HISTORY_RANGES** (2 connections) — `frontend/src/hooks/useTelemetryHistory.js`
-- **frontend/src/utils/errors.js** (2 connections) — `frontend/src/utils/errors.js`
-- **.constructor()** (1 connections) — `frontend/src/utils/errors.js`
-- **AuthContext** (1 connections) — `frontend/src/context/AuthContext.jsx`
+- **StatCard.jsx** (14 connections) — `frontend/src/components/StatCard.jsx`
+- **StatCard()** (5 connections) — `frontend/src/components/StatCard.jsx`
+- **QuickStatsGrid()** (4 connections) — `frontend/src/components/dashboard/QuickStatsGrid.jsx`
+- **QuickStatsGrid.jsx** (4 connections) — `frontend/src/components/dashboard/QuickStatsGrid.jsx`
+- **MiniStats()** (3 connections) — `frontend/src/components/common/MiniStats.jsx`
+- **MiniStats.jsx** (3 connections) — `frontend/src/components/common/MiniStats.jsx`
+- **STATUS_COLORS** (1 connections) — `frontend/src/components/StatCard.jsx`
+- **STYLES** (1 connections) — `frontend/src/components/StatCard.jsx`
+- **frontend_src_components_charts_index_bartrace** (1 connections)
+- **frontend_src_components_charts_index_gaugebar** (1 connections)
+- **frontend_src_components_charts_index_linetrace** (1 connections)
+- **frontend_src_components_charts_index_temperaturegauge** (1 connections)
 
 ## Relationships
 
-- [Community 13](Community_13) (12 shared connections)
-- [Community 19](Community_19) (8 shared connections)
-- [Community 0](Community_0) (7 shared connections)
-- [Community 34](Community_34) (6 shared connections)
-- [Community 73](Community_73) (5 shared connections)
+- [Community 18](Community_18) (3 shared connections)
+- [Community 73](Community_73) (2 shared connections)
 - [Community 69](Community_69) (2 shared connections)
-- [Community 35](Community_35) (1 shared connections)
+- [Community 19](Community_19) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
 
 ## Source Files
 
-- `frontend/src/context/AuthContext.jsx`
-- `frontend/src/hooks/useTelemetryHistory.js`
-- `frontend/src/lib/apiClient.js`
-- `frontend/src/utils/errors.js`
+- `frontend/src/components/StatCard.jsx`
+- `frontend/src/components/common/MiniStats.jsx`
+- `frontend/src/components/dashboard/QuickStatsGrid.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 68 (94%)
-- INFERRED: 4 (6%)
+- EXTRACTED: 24 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

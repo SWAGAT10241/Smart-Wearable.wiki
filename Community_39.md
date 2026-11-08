@@ -1,52 +1,47 @@
 # Community 39
 
-> 17 nodes
+> 14 nodes
 
 ## Key Concepts
 
 - **app.js** (28 connections) — `backend/app.js`
-- **server.js** (9 connections) — `backend/server.js`
-- **app** (6 connections) — `backend/app.js`
-- **db.js** (4 connections) — `backend/config/db.js`
 - **notFoundHandler.js** (2 connections) — `backend/middleware/notFoundHandler.js`
 - **origin()** (1 connections) — `backend/app.js`
-- **connectDB()** (1 connections) — `backend/config/db.js`
 - **notFoundHandler()** (1 connections) — `backend/middleware/notFoundHandler.js`
 - **cors** (1 connections) — `backend/app.js`
 - **express** (1 connections) — `backend/app.js`
 - **helmet** (1 connections) — `backend/app.js`
 - **mongoose** (1 connections) — `backend/app.js`
 - **passport** (1 connections) — `backend/app.js`
-- **mongoose** (1 connections) — `backend/config/db.js`
-- **http** (1 connections) — `backend/server.js`
-- **server** (1 connections) — `backend/server.js`
-- **ref_http** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_middleware_ratelimiter_apilimiter** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_middleware_ratelimiter_authlimiter** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_realtime_socketmanager_broadcast** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_realtime_socketmanager_clients** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_routes_index_createapirouter** (1 connections)
 
 ## Relationships
 
-- [Community 70](Community_70) (5 shared connections)
-- [Community 37](Community_37) (3 shared connections)
 - [Community 7](Community_7) (3 shared connections)
-- [Community 25](Community_25) (2 shared connections)
-- [Community 10](Community_10) (2 shared connections)
-- [Community 77](Community_77) (2 shared connections)
-- [Community 48](Community_48) (2 shared connections)
-- [Community 31](Community_31) (2 shared connections)
-- [Community 15](Community_15) (2 shared connections)
-- [Community 4](Community_4) (2 shared connections)
-- [Community 71](Community_71) (1 shared connections)
-- [Community 90](Community_90) (1 shared connections)
+- [Community 37](Community_37) (2 shared connections)
+- [Community 46](Community_46) (2 shared connections)
+- [Community 70](Community_70) (1 shared connections)
+- [Community 11](Community_11) (1 shared connections)
+- [Community 25](Community_25) (1 shared connections)
+- [Community 10](Community_10) (1 shared connections)
+- [Community 77](Community_77) (1 shared connections)
+- [Community 48](Community_48) (1 shared connections)
+- [Community 31](Community_31) (1 shared connections)
+- [Community 15](Community_15) (1 shared connections)
+- [Community 4](Community_4) (1 shared connections)
 
 ## Source Files
 
 - `backend/app.js`
-- `backend/config/db.js`
 - `backend/middleware/notFoundHandler.js`
-- `backend/server.js`
 
 ## Audit Trail
 
-- EXTRACTED: 44 (100%)
+- EXTRACTED: 29 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

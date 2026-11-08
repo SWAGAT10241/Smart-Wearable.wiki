@@ -13,9 +13,9 @@
 - **deviceLimiter** (3 connections) — `backend/middleware/rateLimiter.js`
 - **userPairingLimiter()** (2 connections) — `backend/routes/deviceRegistrationRoutes.js`
 - **adminLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
-- **apiLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
 - **rateLimit** (2 connections) — `backend/middleware/rateLimiter.js`
 - **telemetryLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
+- **apiLimiter** (1 connections) — `backend/middleware/rateLimiter.js`
 - **express** (1 connections) — `backend/routes/deviceManagementRoutes.js`
 - **express** (1 connections) — `backend/routes/deviceRegistrationRoutes.js`
 - **express** (1 connections) — `backend/routes/deviceRoutes.js`
@@ -24,9 +24,10 @@
 
 ## Relationships
 
-- [Community 37](Community_37) (17 shared connections)
+- [Community 37](Community_37) (15 shared connections)
 - [Community 40](Community_40) (3 shared connections)
-- [Community 39](Community_39) (2 shared connections)
+- [Community 41](Community_41) (2 shared connections)
+- [Community 39](Community_39) (1 shared connections)
 - [Community 7](Community_7) (1 shared connections)
 - [Community 77](Community_77) (1 shared connections)
 - [Community 71](Community_71) (1 shared connections)
@@ -44,7 +45,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 51 (98%)
+- EXTRACTED: 50 (98%)
 - INFERRED: 1 (2%)
 - AMBIGUOUS: 0 (0%)
 

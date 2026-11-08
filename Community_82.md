@@ -1,31 +1,34 @@
 # Community 82
 
-> 9 nodes
+> 8 nodes
 
 ## Key Concepts
 
-- **check-syntax.js** (10 connections) — `mobile/scripts/check-syntax.js`
-- **checkDir()** (3 connections) — `mobile/scripts/check-syntax.js`
-- **checkSymbols** (1 connections) — `mobile/scripts/check-syntax.js`
-- **{ execSync }** (1 connections) — `mobile/scripts/check-syntax.js`
-- **fs** (1 connections) — `mobile/scripts/check-syntax.js`
-- **path** (1 connections) — `mobile/scripts/check-syntax.js`
-- **rootDir** (1 connections) — `mobile/scripts/check-syntax.js`
-- **total** (1 connections) — `mobile/scripts/check-syntax.js`
-- **ref_child_process** (1 connections)
+- **fallService.js** (8 connections) — `backend/services/fallService.js`
+- **FallEvent.js** (7 connections) — `backend/models/FallEvent.js`
+- **getLatestFall()** (2 connections) — `backend/services/fallService.js`
+- **getUserFalls()** (2 connections) — `backend/services/fallService.js`
+- **updateFallStatus()** (2 connections) — `backend/services/fallService.js`
+- **fallEventSchema** (1 connections) — `backend/models/FallEvent.js`
+- **mongoose** (1 connections) — `backend/models/FallEvent.js`
+- **mongoose** (1 connections) — `backend/services/fallService.js`
 
 ## Relationships
 
-- [Community 41](Community_41) (2 shared connections)
+- [Community 11](Community_11) (5 shared connections)
+- [Community 10](Community_10) (3 shared connections)
+- [Community 64](Community_64) (1 shared connections)
+- [Community 40](Community_40) (1 shared connections)
 
 ## Source Files
 
-- `mobile/scripts/check-syntax.js`
+- `backend/models/FallEvent.js`
+- `backend/services/fallService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 14 (82%)
+- INFERRED: 3 (18%)
 - AMBIGUOUS: 0 (0%)
 
 ---

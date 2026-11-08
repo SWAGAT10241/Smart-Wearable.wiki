@@ -1,27 +1,30 @@
 # Community 109
 
-> 3 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **locationController.js** (5 connections) — `backend/controllers/locationController.js`
-- **getHistory** (1 connections) — `backend/controllers/locationController.js`
-- **getLatest** (1 connections) — `backend/controllers/locationController.js`
+- **SWAAS / TrailGuard Security Audit & Vulnerability Assessment** (6 connections) — `SECURITY_AUDIT.md`
+- **1. Executive Summary** (2 connections) — `SECURITY_AUDIT.md`
+- **3. Comprehensive Vulnerability Matrix** (2 connections) — `SECURITY_AUDIT.md`
+- **2. Findings Summary by Severity** (1 connections) — `SECURITY_AUDIT.md`
+- **4. Key Verified Security Controls (Positive Findings)** (1 connections) — `SECURITY_AUDIT.md`
+- **5. Verification Commands** (1 connections) — `SECURITY_AUDIT.md`
+- **Tier-by-Tier Security Posture Overview** (1 connections) — `SECURITY_AUDIT.md`
 
 ## Relationships
 
-- [Community 11](Community_11) (1 shared connections)
-- [Community 40](Community_40) (1 shared connections)
-- [Community 37](Community_37) (1 shared connections)
+- [Community 1](Community_1) (1 shared connections)
+- [Community 87](Community_87) (1 shared connections)
 
 ## Source Files
 
-- `backend/controllers/locationController.js`
+- `SECURITY_AUDIT.md`
 
 ## Audit Trail
 
-- EXTRACTED: 5 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 7 (88%)
+- INFERRED: 1 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---
