@@ -1,40 +1,35 @@
 # Community 45
 
-> 12 nodes
+> 8 nodes
 
 ## Key Concepts
 
-- **StatCard.jsx** (14 connections) — `frontend/src/components/StatCard.jsx`
-- **StatCard()** (5 connections) — `frontend/src/components/StatCard.jsx`
-- **QuickStatsGrid()** (4 connections) — `frontend/src/components/dashboard/QuickStatsGrid.jsx`
-- **QuickStatsGrid.jsx** (4 connections) — `frontend/src/components/dashboard/QuickStatsGrid.jsx`
-- **MiniStats()** (3 connections) — `frontend/src/components/common/MiniStats.jsx`
-- **MiniStats.jsx** (3 connections) — `frontend/src/components/common/MiniStats.jsx`
-- **STATUS_COLORS** (1 connections) — `frontend/src/components/StatCard.jsx`
-- **STYLES** (1 connections) — `frontend/src/components/StatCard.jsx`
-- **frontend_src_components_charts_index_bartrace** (1 connections)
-- **frontend_src_components_charts_index_gaugebar** (1 connections)
-- **frontend_src_components_charts_index_linetrace** (1 connections)
-- **frontend_src_components_charts_index_temperaturegauge** (1 connections)
+- **deviceRegistrationRoutes.js** (8 connections) — `backend/routes/deviceRegistrationRoutes.js`
+- **rateLimiter.test.js** (6 connections) — `backend/tests/rateLimiter.test.js`
+- **createLimiter()** (5 connections) — `backend/middleware/rateLimiter.js`
+- **userPairingLimiter()** (2 connections) — `backend/routes/deviceRegistrationRoutes.js`
+- **rateLimit** (2 connections) — `backend/middleware/rateLimiter.js`
+- **express** (1 connections) — `backend/routes/deviceRegistrationRoutes.js`
+- **express** (1 connections) — `backend/tests/rateLimiter.test.js`
+- **request** (1 connections) — `backend/tests/rateLimiter.test.js`
 
 ## Relationships
 
-- [Community 18](Community_18) (3 shared connections)
-- [Community 73](Community_73) (2 shared connections)
-- [Community 69](Community_69) (2 shared connections)
-- [Community 19](Community_19) (1 shared connections)
-- [Community 8](Community_8) (1 shared connections)
+- [Community 25](Community_25) (4 shared connections)
+- [Community 37](Community_37) (4 shared connections)
+- [Community 110](Community_110) (1 shared connections)
+- [Community 42](Community_42) (1 shared connections)
 
 ## Source Files
 
-- `frontend/src/components/StatCard.jsx`
-- `frontend/src/components/common/MiniStats.jsx`
-- `frontend/src/components/dashboard/QuickStatsGrid.jsx`
+- `backend/middleware/rateLimiter.js`
+- `backend/routes/deviceRegistrationRoutes.js`
+- `backend/tests/rateLimiter.test.js`
 
 ## Audit Trail
 
-- EXTRACTED: 24 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 17 (94%)
+- INFERRED: 1 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

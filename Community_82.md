@@ -15,10 +15,11 @@
 
 ## Relationships
 
-- [Community 11](Community_11) (5 shared connections)
+- [Community 11](Community_11) (4 shared connections)
 - [Community 10](Community_10) (3 shared connections)
 - [Community 64](Community_64) (1 shared connections)
 - [Community 40](Community_40) (1 shared connections)
+- [Community 110](Community_110) (1 shared connections)
 
 ## Source Files
 

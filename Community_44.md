@@ -21,7 +21,7 @@
 ## Relationships
 
 - [Community 11](Community_11) (3 shared connections)
-- [Community 42](Community_42) (1 shared connections)
+- [Community 23](Community_23) (1 shared connections)
 - [Community 24](Community_24) (1 shared connections)
 
 ## Source Files

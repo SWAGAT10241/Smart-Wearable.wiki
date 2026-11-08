@@ -1,26 +1,31 @@
 # Community 60
 
-> 5 nodes
+> 6 nodes
 
 ## Key Concepts
 
-- **7. REST API contract** (5 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Conventions and authentication** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Initial endpoints** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Request validation and examples** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Response and error format** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **passport** (5 connections) — `backend/package.json`
+- **passport.js** (4 connections) — `backend/config/passport.js`
+- **passport-google-oauth20** (3 connections) — `backend/package.json`
+- **passport@^0.7.0** (2 connections) — `backend/package.json`
+- **passport-google-oauth20@^2.0.0** (2 connections) — `backend/package.json`
+- **passport** (1 connections) — `backend/config/passport.js`
 
 ## Relationships
 
-- [Community 75](Community_75) (1 shared connections)
+- [Community 7](Community_7) (4 shared connections)
+- [Community 106](Community_106) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
 
 ## Source Files
 
-- `docs/architecture/day-3-device-and-api-architecture.md`
+- `backend/config/passport.js`
+- `backend/package.json`
 
 ## Audit Trail
 
-- EXTRACTED: 5 (100%)
+- EXTRACTED: 12 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

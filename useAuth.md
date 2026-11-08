@@ -2,12 +2,12 @@
 
 > God node · 21 connections · `frontend/src/context/AuthContext.jsx`
 
-**Community:** [Community 13](Community_13)
+**Community:** [Community 19](Community_19)
 
 ## Connections by Relation
 
 ### calls
-- [Dashboard()](Dashboard) `EXTRACTED`
+- Dashboard() `EXTRACTED`
 - Settings() `EXTRACTED`
 - Login() `EXTRACTED`
 - Register() `EXTRACTED`

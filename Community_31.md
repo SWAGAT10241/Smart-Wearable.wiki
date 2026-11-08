@@ -26,9 +26,9 @@
 
 ## Relationships
 
-- [Community 46](Community_46) (1 shared connections)
-- [Community 10](Community_10) (1 shared connections)
 - [Community 48](Community_48) (1 shared connections)
+- [Community 10](Community_10) (1 shared connections)
+- [Community 42](Community_42) (1 shared connections)
 - [Community 38](Community_38) (1 shared connections)
 - [Community 39](Community_39) (1 shared connections)
 

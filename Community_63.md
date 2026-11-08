@@ -1,24 +1,27 @@
 # Community 63
 
-> 3 nodes
+> 4 nodes
 
 ## Key Concepts
 
-- **5. Local-first storage and privacy** (3 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Local database and retention** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Normal and emergency data boundary** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **environmentController.js** (6 connections) — `backend/controllers/environmentController.js`
+- **getHistory** (1 connections) — `backend/controllers/environmentController.js`
+- **getLatest** (1 connections) — `backend/controllers/environmentController.js`
+- **getStats** (1 connections) — `backend/controllers/environmentController.js`
 
 ## Relationships
 
-- [Community 75](Community_75) (1 shared connections)
+- [Community 11](Community_11) (1 shared connections)
+- [Community 40](Community_40) (1 shared connections)
+- [Community 37](Community_37) (1 shared connections)
 
 ## Source Files
 
-- `docs/architecture/day-3-device-and-api-architecture.md`
+- `backend/controllers/environmentController.js`
 
 ## Audit Trail
 
-- EXTRACTED: 3 (100%)
+- EXTRACTED: 6 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

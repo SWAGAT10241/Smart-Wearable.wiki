@@ -1,6 +1,6 @@
 # Community 0
 
-> 80 nodes
+> 70 nodes
 
 ## Key Concepts
 
@@ -13,12 +13,10 @@
 - **subscribeToTelemetry()** (11 connections) — `frontend/src/lib/telemetryBleClient.js`
 - **bleConnection.js** (11 connections) — `frontend/src/lib/bleConnection.js`
 - **parseTelemetryFrame()** (10 connections) — `frontend/src/lib/telemetryProtocol.js`
-- **frontend/src/config/env.js** (10 connections) — `frontend/src/config/env.js`
 - **devicePairing.test.js** (10 connections) — `frontend/test/devicePairing.test.js`
 - **telemetryBleClient.js** (9 connections) — `frontend/src/lib/telemetryBleClient.js`
 - **bleConnection.test.js** (9 connections) — `frontend/test/bleConnection.test.js`
 - **telemetryProtocol.test.js** (9 connections) — `frontend/test/telemetryProtocol.test.js`
-- **webSocketAuth.test.jsx** (9 connections) — `frontend/test/webSocketAuth.test.jsx`
 - **TelemetrySequenceTracker** (8 connections) — `frontend/src/lib/telemetryProtocol.js`
 - **BleAuthorizationError** (7 connections) — `frontend/src/lib/bleConnection.js`
 - **isBleAuthorizationFailure()** (6 connections) — `frontend/src/lib/bleConnection.js`
@@ -29,22 +27,24 @@
 - **reject()** (6 connections) — `frontend/src/lib/telemetryProtocol.js`
 - **telemetryBleClient.test.js** (6 connections) — `frontend/test/telemetryBleClient.test.js`
 - **TelemetryProtocolError** (5 connections) — `frontend/src/lib/telemetryProtocol.js`
-- *... and 55 more nodes in this community*
+- **validatePayload()** (5 connections) — `frontend/src/lib/telemetryProtocol.js`
+- **getBleReconnectDelay()** (4 connections) — `frontend/src/lib/bleConnection.js`
+- *... and 45 more nodes in this community*
 
 ## Relationships
 
-- [Community 19](Community_19) (11 shared connections)
-- [Community 73](Community_73) (8 shared connections)
+- [Community 73](Community_73) (12 shared connections)
 - [Community 13](Community_13) (6 shared connections)
+- [Community 19](Community_19) (5 shared connections)
 - [Community 34](Community_34) (3 shared connections)
-- [Community 69](Community_69) (3 shared connections)
+- [Community 69](Community_69) (2 shared connections)
 - [Community 3](Community_3) (1 shared connections)
+- [Community 18](Community_18) (1 shared connections)
 
 ## Source Files
 
 - `@zxing/browser`
 - `frontend/src/components/PairDevicePanel.jsx`
-- `frontend/src/config/env.js`
 - `frontend/src/context/LiveDataContext.jsx`
 - `frontend/src/lib/apiClient.js`
 - `frontend/src/lib/bleConnection.js`
@@ -55,12 +55,11 @@
 - `frontend/test/devicePairing.test.js`
 - `frontend/test/telemetryBleClient.test.js`
 - `frontend/test/telemetryProtocol.test.js`
-- `frontend/test/webSocketAuth.test.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 209 (99%)
-- INFERRED: 3 (1%)
+- EXTRACTED: 192 (98%)
+- INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 
 ---

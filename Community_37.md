@@ -22,14 +22,16 @@
 
 ## Relationships
 
-- [Community 25](Community_25) (15 shared connections)
+- [Community 25](Community_25) (11 shared connections)
 - [Community 71](Community_71) (5 shared connections)
+- [Community 45](Community_45) (4 shared connections)
 - [Community 41](Community_41) (3 shared connections)
-- [Community 40](Community_40) (3 shared connections)
 - [Community 7](Community_7) (2 shared connections)
+- [Community 40](Community_40) (2 shared connections)
 - [Community 39](Community_39) (2 shared connections)
-- [Community 77](Community_77) (1 shared connections)
+- [Community 48](Community_48) (1 shared connections)
 - [Community 106](Community_106) (1 shared connections)
+- [Community 63](Community_63) (1 shared connections)
 - [Community 130](Community_130) (1 shared connections)
 
 ## Source Files

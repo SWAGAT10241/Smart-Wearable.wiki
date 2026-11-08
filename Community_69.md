@@ -4,7 +4,7 @@
 
 ## Key Concepts
 
-- **ref_react** (59 connections)
+- **react** (61 connections) — `frontend/package.json`
 - **DashboardScreen.js** (27 connections) — `mobile/src/screens/DashboardScreen.js`
 - **HistoryScreen.js** (27 connections) — `mobile/src/screens/HistoryScreen.js`
 - **DashboardScreen()** (17 connections) — `mobile/src/screens/DashboardScreen.js`
@@ -38,17 +38,18 @@
 - [Community 21](Community_21) (17 shared connections)
 - [Community 16](Community_16) (16 shared connections)
 - [Community 13](Community_13) (6 shared connections)
-- [Community 19](Community_19) (6 shared connections)
+- [Community 18](Community_18) (6 shared connections)
 - [Community 8](Community_8) (5 shared connections)
+- [Community 19](Community_19) (5 shared connections)
 - [Community 78](Community_78) (4 shared connections)
 - [Community 57](Community_57) (4 shared connections)
 - [Community 34](Community_34) (4 shared connections)
-- [Community 0](Community_0) (3 shared connections)
-- [Community 73](Community_73) (3 shared connections)
+- [Community 35](Community_35) (3 shared connections)
 
 ## Source Files
 
 - `AGENTS.md`
+- `frontend/package.json`
 - `mobile/src/components/Icons.js`
 - `mobile/src/components/SectionCard.js`
 - `mobile/src/components/StatCard.js`
@@ -61,7 +62,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 187 (99%)
+- EXTRACTED: 189 (99%)
 - INFERRED: 2 (1%)
 - AMBIGUOUS: 0 (0%)
 

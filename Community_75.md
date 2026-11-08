@@ -1,30 +1,39 @@
 # Community 75
 
-> 10 nodes
+> 40 nodes
 
 ## Key Concepts
 
 - **Day 3 — Device and API Architecture** (14 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **10. Architecture diagrams** (6 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **3. Device identity, lifecycle, and ownership** (5 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **7. REST API contract** (5 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **4. BLE protocol and connection behavior** (4 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **6. Emergency session and rescue authorization** (4 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **9. Security controls and threat model** (4 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **5. Local-first storage and privacy** (3 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **8. Backend models and indexes** (3 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **2. System components and trust boundaries** (2 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **11. Verification plan** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **12. Current implementation gaps and rollout gates** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **1. Goals and non-goals** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **Access, expiry, and deletion** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **API authentication and authorization flow** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **BLE communication and reconnection sequence** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **BLE security model** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **Boundary rules** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Minimum emergency package** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Trigger, states, and transitions** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Connection state and retries** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Conventions and authentication** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Emergency session lifecycle sequence** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Identity and credential** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Initial endpoints** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Lifecycle** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Local database and retention** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- *... and 15 more nodes in this community*
 
 ## Relationships
 
 - [Community 87](Community_87) (1 shared connections)
-- [Community 112](Community_112) (1 shared connections)
-- [Community 63](Community_63) (1 shared connections)
-- [Community 60](Community_60) (1 shared connections)
-- [Community 68](Community_68) (1 shared connections)
-- [Community 113](Community_113) (1 shared connections)
-- [Community 54](Community_54) (1 shared connections)
-- [Community 101](Community_101) (1 shared connections)
 - [Community 23](Community_23) (1 shared connections)
 
 ## Source Files
@@ -33,7 +42,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 18 (100%)
+- EXTRACTED: 41 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -24,7 +24,7 @@
 - [Community 106](Community_106) (1 shared connections)
 - [Community 40](Community_40) (1 shared connections)
 - [Community 24](Community_24) (1 shared connections)
-- [Community 7](Community_7) (1 shared connections)
+- [Community 60](Community_60) (1 shared connections)
 
 ## Source Files
 

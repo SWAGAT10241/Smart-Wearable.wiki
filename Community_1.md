@@ -1,6 +1,6 @@
 # Community 1
 
-> 52 nodes
+> 53 nodes
 
 ## Key Concepts
 
@@ -29,20 +29,21 @@
 - **build_telemetry_frame()** (2 connections) — `hardware/firmware/main/main.c`
 - **on_sync()** (2 connections) — `hardware/firmware/main/main.c`
 - **telemetry_task()** (2 connections) — `hardware/firmware/main/main.c`
-- *... and 27 more nodes in this community*
+- *... and 28 more nodes in this community*
 
 ## Relationships
 
-- [Community 109](Community_109) (1 shared connections)
 - [Community 32](Community_32) (1 shared connections)
+- [Community 109](Community_109) (1 shared connections)
 
 ## Source Files
 
+- `SECURITY_AUDIT.md`
 - `hardware/firmware/main/main.c`
 
 ## Audit Trail
 
-- EXTRACTED: 88 (99%)
+- EXTRACTED: 89 (99%)
 - INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 

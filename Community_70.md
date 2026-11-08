@@ -5,9 +5,9 @@
 ## Key Concepts
 
 - **socketManager.js** (22 connections) — `backend/realtime/socketManager.js`
-- **initWebSocket()** (4 connections) — `backend/realtime/socketManager.js`
 - **broadcast()** (3 connections) — `backend/realtime/socketManager.js`
 - **broadcastTelemetry()** (3 connections) — `backend/realtime/socketManager.js`
+- **initWebSocket()** (3 connections) — `backend/realtime/socketManager.js`
 - **authorizeSessionSubscription()** (2 connections) — `backend/realtime/socketManager.js`
 - **broadcastEmergencyEvent()** (2 connections) — `backend/realtime/socketManager.js`
 - **rejectUpgrade()** (2 connections) — `backend/realtime/socketManager.js`
@@ -20,13 +20,14 @@
 
 ## Relationships
 
-- [Community 77](Community_77) (3 shared connections)
-- [Community 46](Community_46) (2 shared connections)
+- [Community 77](Community_77) (2 shared connections)
 - [Community 39](Community_39) (1 shared connections)
 - [Community 7](Community_7) (1 shared connections)
+- [Community 48](Community_48) (1 shared connections)
 - [Community 90](Community_90) (1 shared connections)
 - [Community 24](Community_24) (1 shared connections)
 - [Community 10](Community_10) (1 shared connections)
+- [Community 46](Community_46) (1 shared connections)
 - [Community 11](Community_11) (1 shared connections)
 
 ## Source Files
@@ -36,8 +37,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 22 (79%)
-- INFERRED: 6 (21%)
+- EXTRACTED: 21 (78%)
+- INFERRED: 6 (22%)
 - AMBIGUOUS: 0 (0%)
 
 ---

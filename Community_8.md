@@ -6,8 +6,8 @@
 
 - **charts/index.js** (7 connections) — `frontend/src/components/charts/index.js`
 - **ChartCard.jsx** (5 connections) — `frontend/src/components/charts/ChartCard.jsx`
-- **ChartCard()** (4 connections) — `frontend/src/components/charts/ChartCard.jsx`
 - **Sparkline.jsx** (4 connections) — `frontend/src/components/charts/Sparkline.jsx`
+- **ChartCard()** (3 connections) — `frontend/src/components/charts/ChartCard.jsx`
 - **Sparkline()** (3 connections) — `frontend/src/components/charts/Sparkline.jsx`
 - **BarTrace.jsx** (3 connections) — `frontend/src/components/charts/BarTrace.jsx`
 - **GaugeBar.jsx** (3 connections) — `frontend/src/components/charts/GaugeBar.jsx`
@@ -21,8 +21,8 @@
 ## Relationships
 
 - [Community 69](Community_69) (5 shared connections)
-- [Community 34](Community_34) (3 shared connections)
-- [Community 45](Community_45) (1 shared connections)
+- [Community 34](Community_34) (2 shared connections)
+- [Community 18](Community_18) (1 shared connections)
 
 ## Source Files
 
@@ -36,7 +36,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 24 (100%)
+- EXTRACTED: 23 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

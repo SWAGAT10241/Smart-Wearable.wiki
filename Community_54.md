@@ -1,28 +1,34 @@
 # Community 54
 
-> 6 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **10. Architecture diagrams** (6 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **API authentication and authorization flow** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **BLE communication and reconnection sequence** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Emergency session lifecycle sequence** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Local-first storage and normal-mode boundary** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **User → Device ownership entity diagram** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **VitalsReading.js** (7 connections) — `backend/models/VitalsReading.js`
+- **vitalsService.js** (6 connections) — `backend/services/vitalsService.js`
+- **getHistory()** (2 connections) — `backend/services/vitalsService.js`
+- **getLatest()** (2 connections) — `backend/services/vitalsService.js`
+- **getStats()** (2 connections) — `backend/services/vitalsService.js`
+- **mongoose** (1 connections) — `backend/models/VitalsReading.js`
+- **vitalsReadingSchema** (1 connections) — `backend/models/VitalsReading.js`
 
 ## Relationships
 
-- [Community 75](Community_75) (1 shared connections)
+- [Community 11](Community_11) (4 shared connections)
+- [Community 10](Community_10) (2 shared connections)
+- [Community 64](Community_64) (1 shared connections)
+- [Community 130](Community_130) (1 shared connections)
+- [Community 110](Community_110) (1 shared connections)
 
 ## Source Files
 
-- `docs/architecture/day-3-device-and-api-architecture.md`
+- `backend/models/VitalsReading.js`
+- `backend/services/vitalsService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 6 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 12 (80%)
+- INFERRED: 3 (20%)
 - AMBIGUOUS: 0 (0%)
 
 ---

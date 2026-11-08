@@ -19,15 +19,16 @@
 
 ## Relationships
 
-- [Community 11](Community_11) (2 shared connections)
 - [Community 7](Community_7) (2 shared connections)
 - [Community 10](Community_10) (2 shared connections)
+- [Community 11](Community_11) (1 shared connections)
 - [Community 90](Community_90) (1 shared connections)
 - [Community 40](Community_40) (1 shared connections)
-- [Community 42](Community_42) (1 shared connections)
-- [Community 110](Community_110) (1 shared connections)
+- [Community 80](Community_80) (1 shared connections)
+- [Community 54](Community_54) (1 shared connections)
 - [Community 82](Community_82) (1 shared connections)
 - [Community 106](Community_106) (1 shared connections)
+- [Community 110](Community_110) (1 shared connections)
 
 ## Source Files
 

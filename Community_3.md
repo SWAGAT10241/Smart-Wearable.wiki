@@ -1,11 +1,11 @@
 # Community 3
 
-> 45 nodes
+> 43 nodes
 
 ## Key Concepts
 
-- **frontend/package.json** (25 connections) — `frontend/package.json`
-- **dependencies** (10 connections) — `frontend/package.json`
+- **frontend/package.json** (24 connections) — `frontend/package.json`
+- **dependencies** (9 connections) — `frontend/package.json`
 - **devDependencies** (9 connections) — `frontend/package.json`
 - **scripts** (6 connections) — `frontend/package.json`
 - **vite.config.js** (3 connections) — `frontend/vite.config.js`
@@ -18,7 +18,6 @@
 - **vite** (3 connections) — `frontend/package.json`
 - **@vitejs/plugin-react** (3 connections) — `frontend/package.json`
 - **@zxing/browser** (3 connections) — `frontend/package.json`
-- **lucide-react@^1.55.0** (2 connections) — `frontend/package.json`
 - **maplibre-gl@^6.14.0** (2 connections) — `frontend/package.json`
 - **react@^19.3.0** (2 connections) — `frontend/package.json`
 - **react-dom@^19.3.0** (2 connections) — `frontend/package.json`
@@ -29,12 +28,15 @@
 - **@zxing/browser@^0.1.5** (2 connections) — `frontend/package.json`
 - **jsdom@^30.1.3** (2 connections) — `frontend/package.json`
 - **tailwindcss@^4.3.3** (2 connections) — `frontend/package.json`
-- *... and 20 more nodes in this community*
+- **@tailwindcss/vite@^4.3.3** (2 connections) — `frontend/package.json`
+- *... and 18 more nodes in this community*
 
 ## Relationships
 
-- [Community 19](Community_19) (9 shared connections)
+- [Community 73](Community_73) (4 shared connections)
 - [Community 35](Community_35) (3 shared connections)
+- [Community 19](Community_19) (3 shared connections)
+- [Community 69](Community_69) (2 shared connections)
 - [Community 18](Community_18) (1 shared connections)
 - [Community 13](Community_13) (1 shared connections)
 - [Community 0](Community_0) (1 shared connections)
@@ -47,7 +49,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 73 (100%)
+- EXTRACTED: 70 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
