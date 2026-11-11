@@ -2,7 +2,7 @@
 
 > God node · 21 connections · `frontend/src/context/AuthContext.jsx`
 
-**Community:** [Community 13](Community_13)
+**Community:** [Community 8](Community_8)
 
 ## Connections by Relation
 

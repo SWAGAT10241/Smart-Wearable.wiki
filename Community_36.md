@@ -20,7 +20,7 @@
 
 - [Community 87](Community_87) (1 shared connections)
 - [Community 82](Community_82) (1 shared connections)
-- [Community 38](Community_38) (1 shared connections)
+- [Community 78](Community_78) (1 shared connections)
 
 ## Source Files
 

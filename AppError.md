@@ -1,6 +1,6 @@
 # AppError
 
-> God node · 39 connections · `backend/utils/appError.js`
+> God node · 40 connections · `backend/utils/appError.js`
 
 **Community:** [Community 73](Community_73)
 
@@ -37,6 +37,7 @@
 
 ### references
 - 2. Naming Conventions & Code Style Standards `INFERRED`
+- 📐 Code Style & Conventions `INFERRED`
 - 3.1 Backend: `AppError` & Centralized Middleware `INFERRED`
 
 ---

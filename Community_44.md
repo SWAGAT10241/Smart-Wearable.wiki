@@ -1,33 +1,47 @@
 # Community 44
 
-> 9 nodes
+> 20 nodes
 
 ## Key Concepts
 
-- **deviceService.js** (11 connections) — `backend/services/deviceService.js`
-- **getDeviceById()** (2 connections) — `backend/services/deviceService.js`
-- **registerDevice()** (2 connections) — `backend/services/deviceService.js`
-- **renameDevice()** (2 connections) — `backend/services/deviceService.js`
-- **unpairDevice()** (2 connections) — `backend/services/deviceService.js`
-- **updateDeviceStatus()** (2 connections) — `backend/services/deviceService.js`
-- **getAllDevicesAdmin()** (1 connections) — `backend/services/deviceService.js`
-- **getUserDevices()** (1 connections) — `backend/services/deviceService.js`
-- **pairedOrLegacyDeviceState** (1 connections) — `backend/services/deviceService.js`
+- **devicePairingService.js** (18 connections) — `backend/services/devicePairingService.js`
+- **deviceAuthorizationReceiptService.js** (9 connections) — `backend/services/deviceAuthorizationReceiptService.js`
+- **issueDeviceAuthorizationReceipt()** (6 connections) — `backend/services/deviceAuthorizationReceiptService.js`
+- **completePairingChallenge()** (5 connections) — `backend/services/devicePairingService.js`
+- **assertDeviceAuthorizationConfigured()** (4 connections) — `backend/services/deviceAuthorizationReceiptService.js`
+- **createPairingChallenge()** (4 connections) — `backend/services/devicePairingService.js`
+- **DevicePairing.js** (4 connections) — `backend/models/DevicePairing.js`
+- **canonicalReceiptPayload()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
+- **getAuthorityPrivateKey()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
+- **verifyDeviceAuthorizationReceipt()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
+- **issueTelemetryReceipt()** (3 connections) — `backend/services/devicePairingService.js`
+- **safeHashEquals()** (3 connections) — `backend/services/devicePairingService.js`
+- **pairingMessage()** (2 connections) — `backend/services/devicePairingService.js`
+- **hash()** (1 connections) — `backend/services/devicePairingService.js`
+- **devicePairingSchema** (1 connections) — `backend/models/DevicePairing.js`
+- **mongoose** (1 connections) — `backend/models/DevicePairing.js`
+- **crypto** (1 connections) — `backend/services/deviceAuthorizationReceiptService.js`
+- **crypto** (1 connections) — `backend/services/devicePairingService.js`
+- **mongoose** (1 connections) — `backend/services/devicePairingService.js`
+- **backend_services_deviceauthorizationreceiptservice_telemetry_session_lease_seconds** (1 connections)
 
 ## Relationships
 
-- [Community 73](Community_73) (6 shared connections)
-- [Community 40](Community_40) (1 shared connections)
+- [Community 73](Community_73) (5 shared connections)
+- [Community 10](Community_10) (4 shared connections)
+- [Community 4](Community_4) (2 shared connections)
 - [Community 68](Community_68) (1 shared connections)
 
 ## Source Files
 
-- `backend/services/deviceService.js`
+- `backend/models/DevicePairing.js`
+- `backend/services/deviceAuthorizationReceiptService.js`
+- `backend/services/devicePairingService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 9 (56%)
-- INFERRED: 7 (44%)
+- EXTRACTED: 34 (79%)
+- INFERRED: 9 (21%)
 - AMBIGUOUS: 0 (0%)
 
 ---

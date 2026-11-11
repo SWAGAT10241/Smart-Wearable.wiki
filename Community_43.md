@@ -1,10 +1,11 @@
 # Community 43
 
-> 7 nodes
+> 8 nodes
 
 ## Key Concepts
 
 - **4. Mandatory Architectural Invariants (Zero-Tolerance Rules)** (8 connections) — `AGENTS.md`
+- **Invariant 1: Local-First Privacy (No Continuous Cloud Telemetry)** (3 connections) — `AGENTS.md`
 - **Invariant 2: Emergency-Bounded Cloud Sharing** (1 connections) — `AGENTS.md`
 - **Invariant 3: Fail-Closed Security Audit Logging** (1 connections) — `AGENTS.md`
 - **Invariant 4: Cryptographic Device Authentication** (1 connections) — `AGENTS.md`
@@ -14,8 +15,9 @@
 
 ## Relationships
 
-- [Community 69](Community_69) (1 shared connections)
-- [Community 30](Community_30) (1 shared connections)
+- [Community 112](Community_112) (1 shared connections)
+- [Community 116](Community_116) (1 shared connections)
+- [Community 113](Community_113) (1 shared connections)
 
 ## Source Files
 
@@ -23,8 +25,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 8 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 8 (80%)
+- INFERRED: 2 (20%)
 - AMBIGUOUS: 0 (0%)
 
 ---

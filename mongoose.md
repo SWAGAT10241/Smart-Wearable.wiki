@@ -1,6 +1,6 @@
 # mongoose
 
-> God node · 28 connections · `backend/package.json`
+> God node · 29 connections · `backend/package.json`
 
 **Community:** [Community 10](Community_10)
 
@@ -25,15 +25,15 @@
 - server.js `EXTRACTED`
 - Device.js `EXTRACTED`
 - EmergencySession.js `EXTRACTED`
+- concurrencyGuard.test.js `EXTRACTED`
 - AuditLog.js `EXTRACTED`
+- WebSocketTicket.js `EXTRACTED`
 - fallService.js `EXTRACTED`
 - EnvironmentReading.js `EXTRACTED`
 - FallEvent.js `EXTRACTED`
 - LocationReading.js `EXTRACTED`
 - RiskAssessment.js `EXTRACTED`
-- VitalsReading.js `EXTRACTED`
-- WebSocketTicket.js `EXTRACTED`
-- *…and 6 more `imports_from` connection(s) not listed (lowest-degree first to go)*
+- *…and 7 more `imports_from` connection(s) not listed (lowest-degree first to go)*
 
 ---
 

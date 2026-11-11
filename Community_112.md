@@ -1,42 +1,32 @@
 # Community 112
 
-> 8 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **react-icons** (17 connections) — `frontend/package.json`
-- **react-router-dom** (15 connections) — `frontend/package.json`
-- **NotFound.jsx** (10 connections) — `frontend/src/pages/NotFound.jsx`
-- **ProfileMenu.jsx** (7 connections) — `frontend/src/components/app/ProfileMenu.jsx`
-- **NotFound.test.jsx** (5 connections) — `frontend/test/NotFound.test.jsx`
-- **NotFound()** (4 connections) — `frontend/src/pages/NotFound.jsx`
-- **ProfileMenu()** (3 connections) — `frontend/src/components/app/ProfileMenu.jsx`
-- **TYPEWRITER_PHRASES** (1 connections) — `frontend/src/pages/NotFound.jsx`
+- **SWAAS / TrailGuard — Unified AI Agent Directives & Architecture** (9 connections) — `AGENTS.md`
+- **2. Naming Conventions & Code Style Standards** (2 connections) — `AGENTS.md`
+- **1. System Mission & 4-Tier Architecture** (1 connections) — `AGENTS.md`
+- **5. Role-Based Access Control (RBAC) Matrix** (1 connections) — `AGENTS.md`
+- **6. Prohibited Anti-Patterns (Anti-Hallucination Directives)** (1 connections) — `AGENTS.md`
+- **7. Knowledge Graph & Architecture Navigation (Graphify)** (1 connections) — `AGENTS.md`
+- **8. User-Mandated Agent Guardrails & Invariants** (1 connections) — `AGENTS.md`
 
 ## Relationships
 
-- [Community 8](Community_8) (7 shared connections)
-- [Community 13](Community_13) (6 shared connections)
-- [Community 18](Community_18) (6 shared connections)
-- [Community 35](Community_35) (6 shared connections)
-- [Community 34](Community_34) (6 shared connections)
-- [Community 41](Community_41) (3 shared connections)
-- [Community 69](Community_69) (2 shared connections)
-- [Community 45](Community_45) (2 shared connections)
-- [Community 19](Community_19) (2 shared connections)
-- [Community 11](Community_11) (2 shared connections)
+- [Community 73](Community_73) (1 shared connections)
+- [Community 87](Community_87) (1 shared connections)
+- [Community 43](Community_43) (1 shared connections)
+- [Community 30](Community_30) (1 shared connections)
 
 ## Source Files
 
-- `frontend/package.json`
-- `frontend/src/components/app/ProfileMenu.jsx`
-- `frontend/src/pages/NotFound.jsx`
-- `frontend/test/NotFound.test.jsx`
+- `AGENTS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 52 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 9 (90%)
+- INFERRED: 1 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---

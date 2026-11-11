@@ -1,6 +1,6 @@
 # Community 68
 
-> 18 nodes
+> 17 nodes
 
 ## Key Concepts
 
@@ -12,7 +12,6 @@
 - **reject()** (2 connections) — `backend/middleware/deviceAuthMiddleware.js`
 - **sha256()** (2 connections) — `backend/middleware/deviceAuthMiddleware.js`
 - **9. How are revoked devices/users blocked?** (2 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **4. Legacy TrailGuard → SWAAS Migration Verification** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
 - **timingSafeStringEqual()** (1 connections) — `backend/middleware/deviceAuthMiddleware.js`
 - **createRequest()** (1 connections) — `backend/tests/deviceAuth.test.js`
 - **createResponse()** (1 connections) — `backend/tests/deviceAuth.test.js`
@@ -25,15 +24,14 @@
 
 ## Relationships
 
-- [Community 38](Community_38) (3 shared connections)
-- [Community 10](Community_10) (2 shared connections)
+- [Community 10](Community_10) (4 shared connections)
+- [Community 109](Community_109) (2 shared connections)
 - [Community 25](Community_25) (1 shared connections)
-- [Community 4](Community_4) (1 shared connections)
 - [Community 44](Community_44) (1 shared connections)
+- [Community 78](Community_78) (1 shared connections)
 - [Community 73](Community_73) (1 shared connections)
 - [Community 64](Community_64) (1 shared connections)
 - [Community 23](Community_23) (1 shared connections)
-- [Community 109](Community_109) (1 shared connections)
 
 ## Source Files
 
@@ -42,11 +40,10 @@
 - `backend/models/DeviceAuthNonce.js`
 - `backend/tests/deviceAuth.test.js`
 - `docs/architecture/day-3-device-and-api-architecture.md`
-- `docs/architecture/day-7-integration-testing-and-documentation.md`
 
 ## Audit Trail
 
-- EXTRACTED: 31 (94%)
+- EXTRACTED: 30 (94%)
 - INFERRED: 2 (6%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,10 +1,9 @@
 # Community 57
 
-> 14 nodes
+> 13 nodes
 
 ## Key Concepts
 
-- **react-native-safe-area-context** (12 connections) — `mobile/package.json`
 - **BottomTabBar.js** (11 connections) — `mobile/src/components/BottomTabBar.js`
 - **TabIcon.js** (10 connections) — `mobile/src/components/TabIcon.js`
 - **TabIcon()** (8 connections) — `mobile/src/components/TabIcon.js`
@@ -21,23 +20,19 @@
 
 ## Relationships
 
-- [Community 9](Community_9) (7 shared connections)
-- [Community 16](Community_16) (5 shared connections)
-- [Community 69](Community_69) (4 shared connections)
-- [Community 5](Community_5) (2 shared connections)
-- [Community 78](Community_78) (2 shared connections)
-- [Community 21](Community_21) (1 shared connections)
+- [Community 9](Community_9) (5 shared connections)
+- [Community 16](Community_16) (4 shared connections)
+- [Community 113](Community_113) (2 shared connections)
 
 ## Source Files
 
-- `mobile/package.json`
 - `mobile/src/components/BottomTabBar.js`
 - `mobile/src/components/TabIcon.js`
 - `mobile/src/navigation/AppNavigator.js`
 
 ## Audit Trail
 
-- EXTRACTED: 41 (100%)
+- EXTRACTED: 30 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

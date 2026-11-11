@@ -19,13 +19,12 @@
 
 ## Relationships
 
-- [Community 10](Community_10) (3 shared connections)
+- [Community 10](Community_10) (4 shared connections)
 - [Community 73](Community_73) (2 shared connections)
 - [Community 7](Community_7) (2 shared connections)
 - [Community 90](Community_90) (1 shared connections)
 - [Community 40](Community_40) (1 shared connections)
 - [Community 68](Community_68) (1 shared connections)
-- [Community 48](Community_48) (1 shared connections)
 - [Community 24](Community_24) (1 shared connections)
 
 ## Source Files

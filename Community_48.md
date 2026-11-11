@@ -1,34 +1,43 @@
 # Community 48
 
-> 8 nodes
+> 16 nodes
 
 ## Key Concepts
 
-- **fallService.js** (8 connections) — `backend/services/fallService.js`
-- **FallEvent.js** (7 connections) — `backend/models/FallEvent.js`
-- **getLatestFall()** (2 connections) — `backend/services/fallService.js`
-- **getUserFalls()** (2 connections) — `backend/services/fallService.js`
-- **updateFallStatus()** (2 connections) — `backend/services/fallService.js`
-- **fallEventSchema** (1 connections) — `backend/models/FallEvent.js`
-- **mongoose** (1 connections) — `backend/models/FallEvent.js`
-- **mongoose** (1 connections) — `backend/services/fallService.js`
+- **deviceProvisioning.test.js** (20 connections) — `backend/tests/deviceProvisioning.test.js`
+- **generate-device-authority-keys.js** (10 connections) — `backend/scripts/generate-device-authority-keys.js`
+- **ref_fs** (5 connections)
+- **ref_path** (5 connections)
+- **generateAuthorityKeys()** (3 connections) — `backend/scripts/generate-device-authority-keys.js`
+- **parseArguments()** (2 connections) — `backend/scripts/generate-device-authority-keys.js`
+- **writeExclusive()** (2 connections) — `backend/scripts/generate-device-authority-keys.js`
+- **crypto** (1 connections) — `backend/scripts/generate-device-authority-keys.js`
+- **fs** (1 connections) — `backend/scripts/generate-device-authority-keys.js`
+- **path** (1 connections) — `backend/scripts/generate-device-authority-keys.js`
+- **crypto** (1 connections) — `backend/tests/deviceProvisioning.test.js`
+- **fs** (1 connections) — `backend/tests/deviceProvisioning.test.js`
+- **mockDeviceCreate** (1 connections) — `backend/tests/deviceProvisioning.test.js`
+- **mockDeviceFindOneAndUpdate** (1 connections) — `backend/tests/deviceProvisioning.test.js`
+- **QRCode** (1 connections) — `backend/tests/deviceProvisioning.test.js`
+- **ref_os** (1 connections)
 
 ## Relationships
 
-- [Community 73](Community_73) (5 shared connections)
-- [Community 10](Community_10) (3 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 40](Community_40) (1 shared connections)
+- [Community 78](Community_78) (9 shared connections)
+- [Community 10](Community_10) (2 shared connections)
+- [Community 38](Community_38) (2 shared connections)
+- [Community 101](Community_101) (2 shared connections)
+- [Community 7](Community_7) (1 shared connections)
 
 ## Source Files
 
-- `backend/models/FallEvent.js`
-- `backend/services/fallService.js`
+- `backend/scripts/generate-device-authority-keys.js`
+- `backend/tests/deviceProvisioning.test.js`
 
 ## Audit Trail
 
-- EXTRACTED: 14 (82%)
-- INFERRED: 3 (18%)
+- EXTRACTED: 34 (94%)
+- INFERRED: 2 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

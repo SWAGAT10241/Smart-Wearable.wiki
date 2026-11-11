@@ -1,62 +1,44 @@
 # Community 38
 
-> 69 nodes
+> 21 nodes
 
 ## Key Concepts
 
 - **simulate-esp32.js** (23 connections) — `backend/simulate-esp32.js`
-- **deviceProvisioning.test.js** (20 connections) — `backend/tests/deviceProvisioning.test.js`
-- **provision-device.js** (17 connections) — `backend/scripts/provision-device.js`
-- **ref_crypto** (17 connections)
-- **main()** (11 connections) — `backend/scripts/provision-device.js`
-- **generate-device-authority-keys.js** (10 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **check-syntax.js** (10 connections) — `mobile/scripts/check-syntax.js`
 - **random()** (8 connections) — `backend/simulate-esp32.js`
-- **deviceProvisioningService.js** (8 connections) — `backend/services/deviceProvisioningService.js`
-- **TrailGuard deployment runbook** (8 connections) — `docs/DEPLOYMENT_RUNBOOK.md`
 - **buildTelemetryPacket()** (7 connections) — `backend/simulate-esp32.js`
-- **provisionDevice()** (6 connections) — `backend/services/deviceProvisioningService.js`
 - **generateVitals()** (6 connections) — `backend/simulate-esp32.js`
-- **validateDeviceId()** (5 connections) — `backend/services/deviceProvisioningService.js`
-- **validatePublicKey()** (5 connections) — `backend/services/deviceProvisioningService.js`
 - **generateLocation()** (5 connections) — `backend/simulate-esp32.js`
 - **randomInt()** (5 connections) — `backend/simulate-esp32.js`
 - **simulateFall()** (5 connections) — `backend/simulate-esp32.js`
-- **ref_fs** (5 connections)
-- **ref_path** (5 connections)
 - **clamp()** (4 connections) — `backend/simulate-esp32.js`
 - **generateEnvironment()** (4 connections) — `backend/simulate-esp32.js`
-- **generateAuthorityKeys()** (3 connections) — `backend/scripts/generate-device-authority-keys.js`
-- **createPairingQrPayload()** (3 connections) — `backend/scripts/provision-device.js`
-- **parseArguments()** (3 connections) — `backend/scripts/provision-device.js`
-- *... and 44 more nodes in this community*
+- **createSignature()** (3 connections) — `backend/simulate-esp32.js`
+- **generateMotion()** (3 connections) — `backend/simulate-esp32.js`
+- **generatePPG()** (3 connections) — `backend/simulate-esp32.js`
+- **sendTelemetry()** (3 connections) — `backend/simulate-esp32.js`
+- **signHeaders()** (3 connections) — `backend/simulate-esp32.js`
+- **simulateLoRa()** (3 connections) — `backend/simulate-esp32.js`
+- **round()** (1 connections) — `backend/simulate-esp32.js`
+- **crypto** (1 connections) — `backend/simulate-esp32.js`
+- **fs** (1 connections) — `backend/simulate-esp32.js`
+- **KEY_FILE** (1 connections) — `backend/simulate-esp32.js`
+- **path** (1 connections) — `backend/simulate-esp32.js`
+- **IMPORTANT:** (1 connections) — `backend/simulate-esp32.js`
 
 ## Relationships
 
-- [Community 10](Community_10) (4 shared connections)
-- [Community 68](Community_68) (3 shared connections)
-- [Community 4](Community_4) (3 shared connections)
-- [Community 7](Community_7) (2 shared connections)
-- [Community 24](Community_24) (2 shared connections)
-- [Community 36](Community_36) (1 shared connections)
-- [Community 73](Community_73) (1 shared connections)
-- [Community 31](Community_31) (1 shared connections)
-- [Community 15](Community_15) (1 shared connections)
+- [Community 48](Community_48) (2 shared connections)
+- [Community 10](Community_10) (1 shared connections)
 
 ## Source Files
 
-- `backend/scripts/generate-device-authority-keys.js`
-- `backend/scripts/provision-device.js`
-- `backend/services/deviceProvisioningService.js`
 - `backend/simulate-esp32.js`
-- `backend/tests/deviceProvisioning.test.js`
-- `docs/DEPLOYMENT_RUNBOOK.md`
-- `mobile/scripts/check-syntax.js`
 
 ## Audit Trail
 
-- EXTRACTED: 127 (89%)
-- INFERRED: 15 (11%)
+- EXTRACTED: 44 (94%)
+- INFERRED: 3 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

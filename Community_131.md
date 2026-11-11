@@ -4,23 +4,23 @@
 
 ## Key Concepts
 
-- **locationController.js** (5 connections) — `backend/controllers/locationController.js`
-- **getHistory** (1 connections) — `backend/controllers/locationController.js`
-- **getLatest** (1 connections) — `backend/controllers/locationController.js`
+- **@testing-library/jest-dom** (3 connections) — `frontend/package.json`
+- **@testing-library/jest-dom@^7.0.1** (2 connections) — `frontend/package.json`
+- **setup.js** (1 connections) — `frontend/test/setup.js`
 
 ## Relationships
 
-- [Community 73](Community_73) (1 shared connections)
-- [Community 40](Community_40) (1 shared connections)
-- [Community 37](Community_37) (1 shared connections)
+- [Community 3](Community_3) (1 shared connections)
+- [Community 19](Community_19) (1 shared connections)
 
 ## Source Files
 
-- `backend/controllers/locationController.js`
+- `frontend/package.json`
+- `frontend/test/setup.js`
 
 ## Audit Trail
 
-- EXTRACTED: 5 (100%)
+- EXTRACTED: 4 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
