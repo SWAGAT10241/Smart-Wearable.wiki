@@ -1,41 +1,53 @@
 # Community 41
 
-> 12 nodes
+> 19 nodes
 
 ## Key Concepts
 
-- **authController.js** (10 connections) — `backend/controllers/authController.js`
-- **authRoutes.js** (10 connections) — `backend/routes/authRoutes.js`
-- **authLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
-- **handleGoogleCallback()** (1 connections) — `backend/controllers/authController.js`
-- **completeProfile** (1 connections) — `backend/controllers/authController.js`
-- **generateWsTicket** (1 connections) — `backend/controllers/authController.js`
-- **getMe** (1 connections) — `backend/controllers/authController.js`
-- **login** (1 connections) — `backend/controllers/authController.js`
-- **register** (1 connections) — `backend/controllers/authController.js`
-- **express** (1 connections) — `backend/routes/authRoutes.js`
-- **passport** (1 connections) — `backend/routes/authRoutes.js`
-- **router** (1 connections) — `backend/routes/authRoutes.js`
+- **frontend/src/lib/apiClient.js** (27 connections) — `frontend/src/lib/apiClient.js`
+- **AuthContext.jsx** (20 connections) — `frontend/src/context/AuthContext.jsx`
+- **OAuthSuccess.jsx** (10 connections) — `frontend/src/pages/OAuthSuccess.jsx`
+- **useTelemetryHistory.js** (9 connections) — `frontend/src/hooks/useTelemetryHistory.js`
+- **getToken()** (8 connections) — `frontend/src/lib/apiClient.js`
+- **AuthProvider()** (6 connections) — `frontend/src/context/AuthContext.jsx`
+- **saveToken()** (5 connections) — `frontend/src/lib/apiClient.js`
+- **OAuthSuccess()** (5 connections) — `frontend/src/pages/OAuthSuccess.jsx`
+- **ApiError** (4 connections) — `frontend/src/utils/errors.js`
+- **fallsApi** (4 connections) — `frontend/src/lib/apiClient.js`
+- **clearToken()** (3 connections) — `frontend/src/lib/apiClient.js`
+- **request()** (3 connections) — `frontend/src/lib/apiClient.js`
+- **environmentApi** (3 connections) — `frontend/src/lib/apiClient.js`
+- **locationApi** (3 connections) — `frontend/src/lib/apiClient.js`
+- **vitalsApi** (3 connections) — `frontend/src/lib/apiClient.js`
+- **devicesApi** (2 connections) — `frontend/src/lib/apiClient.js`
+- **frontend/src/utils/errors.js** (2 connections) — `frontend/src/utils/errors.js`
+- **.constructor()** (1 connections) — `frontend/src/utils/errors.js`
+- **AuthContext** (1 connections) — `frontend/src/context/AuthContext.jsx`
 
 ## Relationships
 
-- [Community 37](Community_37) (3 shared connections)
-- [Community 25](Community_25) (2 shared connections)
-- [Community 106](Community_106) (1 shared connections)
-- [Community 40](Community_40) (1 shared connections)
-- [Community 24](Community_24) (1 shared connections)
-- [Community 60](Community_60) (1 shared connections)
+- [Community 13](Community_13) (9 shared connections)
+- [Community 8](Community_8) (9 shared connections)
+- [Community 35](Community_35) (6 shared connections)
+- [Community 34](Community_34) (6 shared connections)
+- [Community 18](Community_18) (6 shared connections)
+- [Community 0](Community_0) (5 shared connections)
+- [Community 45](Community_45) (4 shared connections)
+- [Community 112](Community_112) (3 shared connections)
+- [Community 69](Community_69) (3 shared connections)
 
 ## Source Files
 
-- `backend/controllers/authController.js`
-- `backend/middleware/rateLimiter.js`
-- `backend/routes/authRoutes.js`
+- `frontend/src/context/AuthContext.jsx`
+- `frontend/src/hooks/useTelemetryHistory.js`
+- `frontend/src/lib/apiClient.js`
+- `frontend/src/pages/OAuthSuccess.jsx`
+- `frontend/src/utils/errors.js`
 
 ## Audit Trail
 
-- EXTRACTED: 19 (95%)
-- INFERRED: 1 (5%)
+- EXTRACTED: 81 (95%)
+- INFERRED: 4 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

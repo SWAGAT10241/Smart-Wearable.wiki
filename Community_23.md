@@ -1,26 +1,12 @@
 # Community 23
 
-> 35 nodes
+> 21 nodes
 
 ## Key Concepts
 
 - **13. Day 3 exit criteria and concrete architectural answers** (21 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **deviceAuthMiddleware.js** (10 connections) — `backend/middleware/deviceAuthMiddleware.js`
-- **deviceAuth.test.js** (7 connections) — `backend/tests/deviceAuth.test.js`
-- **deviceAuthMiddleware()** (5 connections) — `backend/middleware/deviceAuthMiddleware.js`
-- **DeviceAuthNonce.js** (5 connections) — `backend/models/DeviceAuthNonce.js`
 - **authorizeRole()** (2 connections) — `backend/middleware/authorizeRole.js`
-- **reject()** (2 connections) — `backend/middleware/deviceAuthMiddleware.js`
-- **sha256()** (2 connections) — `backend/middleware/deviceAuthMiddleware.js`
 - **12. How are API requests authorized?** (2 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **9. How are revoked devices/users blocked?** (2 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **timingSafeStringEqual()** (1 connections) — `backend/middleware/deviceAuthMiddleware.js`
-- **createRequest()** (1 connections) — `backend/tests/deviceAuth.test.js`
-- **createResponse()** (1 connections) — `backend/tests/deviceAuth.test.js`
-- **crypto** (1 connections) — `backend/middleware/deviceAuthMiddleware.js`
-- **deviceAuthNonceSchema** (1 connections) — `backend/models/DeviceAuthNonce.js`
-- **mongoose** (1 connections) — `backend/models/DeviceAuthNonce.js`
-- **crypto** (1 connections) — `backend/tests/deviceAuth.test.js`
 - **10. How is horizontal privilege escalation prevented?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **11. How are API requests authenticated?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **13. How are pairing and replay attacks prevented?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
@@ -29,30 +15,32 @@
 - **16. What happens when the network is unavailable?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **17. What happens when BLE disconnects?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **18. What happens when a device is already paired?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- *... and 10 more nodes in this community*
+- **19. What happens when a device is revoked?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **1. How does a device prove that it is the legitimate device?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **20. What happens when an emergency session expires?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **2. How does a user prove ownership of a device?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **3. Why can’t knowing deviceId claim a device?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **4. How does BLE pairing prevent unauthorized connections?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **5. What data remains local during normal operation?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **6. What exact data leaves the app during an emergency?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **7. Who can access an emergency session?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **8. How does an emergency session expire?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Relationships
 
-- [Community 38](Community_38) (2 shared connections)
-- [Community 80](Community_80) (2 shared connections)
 - [Community 71](Community_71) (1 shared connections)
-- [Community 44](Community_44) (1 shared connections)
-- [Community 25](Community_25) (1 shared connections)
-- [Community 10](Community_10) (1 shared connections)
+- [Community 68](Community_68) (1 shared connections)
 - [Community 75](Community_75) (1 shared connections)
 
 ## Source Files
 
 - `backend/middleware/authorizeRole.js`
-- `backend/middleware/deviceAuthMiddleware.js`
-- `backend/models/DeviceAuthNonce.js`
-- `backend/tests/deviceAuth.test.js`
 - `docs/architecture/day-3-device-and-api-architecture.md`
 
 ## Audit Trail
 
-- EXTRACTED: 43 (93%)
-- INFERRED: 3 (7%)
+- EXTRACTED: 22 (96%)
+- INFERRED: 1 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

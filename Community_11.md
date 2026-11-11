@@ -1,54 +1,42 @@
 # Community 11
 
-> 19 nodes
+> 14 nodes
 
 ## Key Concepts
 
-- **AppError** (39 connections) — `backend/utils/appError.js`
-- **emergencySessionService.js** (28 connections) — `backend/services/emergencySessionService.js`
-- **recordAudit()** (9 connections) — `backend/services/emergencySessionService.js`
-- **environmentService.js** (6 connections) — `backend/services/environmentService.js`
-- **getHistoricalData()** (5 connections) — `backend/services/emergencySessionService.js`
-- **assignOrJoinResponder()** (4 connections) — `backend/services/emergencySessionService.js`
-- **createSession()** (3 connections) — `backend/services/emergencySessionService.js`
-- **getSessionById()** (3 connections) — `backend/services/emergencySessionService.js`
-- **updateSessionLocation()** (3 connections) — `backend/services/emergencySessionService.js`
-- **updateSessionRisk()** (3 connections) — `backend/services/emergencySessionService.js`
-- **updateSessionStatus()** (3 connections) — `backend/services/emergencySessionService.js`
-- **getSessionAudit()** (2 connections) — `backend/services/emergencySessionService.js`
-- **getHistory()** (2 connections) — `backend/services/environmentService.js`
-- **getLatest()** (2 connections) — `backend/services/environmentService.js`
-- **getStats()** (2 connections) — `backend/services/environmentService.js`
-- **getActiveSessions()** (1 connections) — `backend/services/emergencySessionService.js`
-- **.constructor()** (1 connections) — `backend/utils/appError.js`
-- **crypto** (1 connections) — `backend/services/emergencySessionService.js`
-- **mongoose** (1 connections) — `backend/services/emergencySessionService.js`
+- **dependencies** (15 connections) — `frontend/package.json`
+- **typewriter-effect** (3 connections) — `frontend/package.json`
+- **@zxing/browser** (3 connections) — `frontend/package.json`
+- **daisyui@^5.7.50** (2 connections) — `frontend/package.json`
+- **@headlessui/react@^2.2.10** (2 connections) — `frontend/package.json`
+- **react@^19.3.0** (2 connections) — `frontend/package.json`
+- **react-icons@^5.7.0** (2 connections) — `frontend/package.json`
+- **react-router-dom@^7.18.4** (2 connections) — `frontend/package.json`
+- **tw-elements@^2.0.0** (2 connections) — `frontend/package.json`
+- **typewriter-effect@^2.22.0** (2 connections) — `frontend/package.json`
+- **@zxing/browser@^0.1.5** (2 connections) — `frontend/package.json`
+- **daisyui** (2 connections) — `frontend/package.json`
+- **@headlessui/react** (2 connections) — `frontend/package.json`
+- **tw-elements** (2 connections) — `frontend/package.json`
 
 ## Relationships
 
-- [Community 10](Community_10) (8 shared connections)
-- [Community 110](Community_110) (7 shared connections)
-- [Community 80](Community_80) (6 shared connections)
-- [Community 106](Community_106) (5 shared connections)
-- [Community 82](Community_82) (4 shared connections)
-- [Community 54](Community_54) (4 shared connections)
-- [Community 59](Community_59) (3 shared connections)
-- [Community 44](Community_44) (3 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 30](Community_30) (1 shared connections)
-- [Community 65](Community_65) (1 shared connections)
-- [Community 58](Community_58) (1 shared connections)
+- [Community 19](Community_19) (9 shared connections)
+- [Community 59](Community_59) (2 shared connections)
+- [Community 112](Community_112) (2 shared connections)
+- [Community 118](Community_118) (1 shared connections)
+- [Community 69](Community_69) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 0](Community_0) (1 shared connections)
 
 ## Source Files
 
-- `backend/services/emergencySessionService.js`
-- `backend/services/environmentService.js`
-- `backend/utils/appError.js`
+- `frontend/package.json`
 
 ## Audit Trail
 
-- EXTRACTED: 66 (80%)
-- INFERRED: 17 (20%)
+- EXTRACTED: 30 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,6 +1,6 @@
 # Community 38
 
-> 70 nodes
+> 69 nodes
 
 ## Key Concepts
 
@@ -26,28 +26,25 @@
 - **ref_path** (5 connections)
 - **clamp()** (4 connections) — `backend/simulate-esp32.js`
 - **generateEnvironment()** (4 connections) — `backend/simulate-esp32.js`
-- **qrcode** (4 connections) — `backend/package.json`
 - **generateAuthorityKeys()** (3 connections) — `backend/scripts/generate-device-authority-keys.js`
 - **createPairingQrPayload()** (3 connections) — `backend/scripts/provision-device.js`
-- *... and 45 more nodes in this community*
+- **parseArguments()** (3 connections) — `backend/scripts/provision-device.js`
+- *... and 44 more nodes in this community*
 
 ## Relationships
 
 - [Community 10](Community_10) (4 shared connections)
+- [Community 68](Community_68) (3 shared connections)
+- [Community 4](Community_4) (3 shared connections)
 - [Community 7](Community_7) (2 shared connections)
-- [Community 23](Community_23) (2 shared connections)
 - [Community 24](Community_24) (2 shared connections)
-- [Community 59](Community_59) (2 shared connections)
 - [Community 36](Community_36) (1 shared connections)
-- [Community 80](Community_80) (1 shared connections)
-- [Community 11](Community_11) (1 shared connections)
+- [Community 73](Community_73) (1 shared connections)
 - [Community 31](Community_31) (1 shared connections)
 - [Community 15](Community_15) (1 shared connections)
-- [Community 4](Community_4) (1 shared connections)
 
 ## Source Files
 
-- `backend/package.json`
 - `backend/scripts/generate-device-authority-keys.js`
 - `backend/scripts/provision-device.js`
 - `backend/services/deviceProvisioningService.js`
@@ -58,8 +55,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 129 (90%)
-- INFERRED: 15 (10%)
+- EXTRACTED: 127 (89%)
+- INFERRED: 15 (11%)
 - AMBIGUOUS: 0 (0%)
 
 ---

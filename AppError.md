@@ -2,7 +2,7 @@
 
 > God node · 39 connections · `backend/utils/appError.js`
 
-**Community:** [Community 11](Community_11)
+**Community:** [Community 73](Community_73)
 
 ## Connections by Relation
 
@@ -10,10 +10,10 @@
 - recordAudit() `EXTRACTED`
 - completePairingChallenge() `EXTRACTED`
 - getHistoricalData() `EXTRACTED`
-- createPairingChallenge() `EXTRACTED`
-- assignOrJoinResponder() `EXTRACTED`
 - loginUser() `EXTRACTED`
 - registerUser() `EXTRACTED`
+- createPairingChallenge() `EXTRACTED`
+- assignOrJoinResponder() `EXTRACTED`
 - issueTelemetryReceipt() `EXTRACTED`
 - createSession() `EXTRACTED`
 - getSessionById() `EXTRACTED`

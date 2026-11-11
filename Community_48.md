@@ -1,43 +1,34 @@
 # Community 48
 
-> 10 nodes
+> 8 nodes
 
 ## Key Concepts
 
-- **auth.test.js** (10 connections) — `backend/tests/auth.test.js`
-- **jsonwebtoken** (8 connections) — `backend/package.json`
-- **app** (5 connections) — `backend/app.js`
-- **jsonwebtoken@^9.0.2** (2 connections) — `backend/package.json`
-- **jwt** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserCreate** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserFindById** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserFindByIdAndUpdate** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserFindOne** (1 connections) — `backend/tests/auth.test.js`
-- **request** (1 connections) — `backend/tests/auth.test.js`
+- **fallService.js** (8 connections) — `backend/services/fallService.js`
+- **FallEvent.js** (7 connections) — `backend/models/FallEvent.js`
+- **getLatestFall()** (2 connections) — `backend/services/fallService.js`
+- **getUserFalls()** (2 connections) — `backend/services/fallService.js`
+- **updateFallStatus()** (2 connections) — `backend/services/fallService.js`
+- **fallEventSchema** (1 connections) — `backend/models/FallEvent.js`
+- **mongoose** (1 connections) — `backend/models/FallEvent.js`
+- **mongoose** (1 connections) — `backend/services/fallService.js`
 
 ## Relationships
 
-- [Community 15](Community_15) (2 shared connections)
-- [Community 39](Community_39) (2 shared connections)
-- [Community 7](Community_7) (2 shared connections)
-- [Community 31](Community_31) (1 shared connections)
-- [Community 4](Community_4) (1 shared connections)
-- [Community 42](Community_42) (1 shared connections)
-- [Community 37](Community_37) (1 shared connections)
-- [Community 70](Community_70) (1 shared connections)
-- [Community 106](Community_106) (1 shared connections)
-- [Community 77](Community_77) (1 shared connections)
+- [Community 73](Community_73) (5 shared connections)
+- [Community 10](Community_10) (3 shared connections)
+- [Community 64](Community_64) (1 shared connections)
+- [Community 40](Community_40) (1 shared connections)
 
 ## Source Files
 
-- `backend/app.js`
-- `backend/package.json`
-- `backend/tests/auth.test.js`
+- `backend/models/FallEvent.js`
+- `backend/services/fallService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 22 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 14 (82%)
+- INFERRED: 3 (18%)
 - AMBIGUOUS: 0 (0%)
 
 ---

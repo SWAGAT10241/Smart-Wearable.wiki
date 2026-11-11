@@ -1,45 +1,39 @@
 # Community 106
 
-> 12 nodes
+> 11 nodes
 
 ## Key Concepts
 
-- **User.js** (14 connections) — `backend/models/User.js`
-- **authService.js** (12 connections) — `backend/services/authService.js`
-- **loginUser()** (3 connections) — `backend/services/authService.js`
-- **registerUser()** (3 connections) — `backend/services/authService.js`
+- **authService.js** (14 connections) — `backend/services/authService.js`
+- **cleanEmail()** (5 connections) — `backend/utils/sanitizeEmail.js`
+- **loginUser()** (4 connections) — `backend/services/authService.js`
+- **registerUser()** (4 connections) — `backend/services/authService.js`
 - **signToken()** (3 connections) — `backend/services/authService.js`
+- **backend/utils/sanitizeEmail.js** (3 connections) — `backend/utils/sanitizeEmail.js`
 - **completeUserProfile()** (2 connections) — `backend/services/authService.js`
 - **getUserProfile()** (2 connections) — `backend/services/authService.js`
-- **bcrypt** (1 connections) — `backend/models/User.js`
-- **mongoose** (1 connections) — `backend/models/User.js`
-- **userSchema** (1 connections) — `backend/models/User.js`
+- **tests/sanitizeEmail.test.js** (2 connections) — `backend/tests/sanitizeEmail.test.js`
 - **jwt** (1 connections) — `backend/services/authService.js`
 - **mongoose** (1 connections) — `backend/services/authService.js`
 
 ## Relationships
 
-- [Community 11](Community_11) (5 shared connections)
-- [Community 10](Community_10) (3 shared connections)
-- [Community 24](Community_24) (2 shared connections)
-- [Community 60](Community_60) (1 shared connections)
-- [Community 37](Community_37) (1 shared connections)
-- [Community 71](Community_71) (1 shared connections)
-- [Community 7](Community_7) (1 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 41](Community_41) (1 shared connections)
-- [Community 48](Community_48) (1 shared connections)
-- [Community 110](Community_110) (1 shared connections)
+- [Community 73](Community_73) (5 shared connections)
+- [Community 54](Community_54) (1 shared connections)
+- [Community 77](Community_77) (1 shared connections)
+- [Community 10](Community_10) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
 
 ## Source Files
 
-- `backend/models/User.js`
 - `backend/services/authService.js`
+- `backend/tests/sanitizeEmail.test.js`
+- `backend/utils/sanitizeEmail.js`
 
 ## Audit Trail
 
-- EXTRACTED: 26 (84%)
-- INFERRED: 5 (16%)
+- EXTRACTED: 19 (76%)
+- INFERRED: 6 (24%)
 - AMBIGUOUS: 0 (0%)
 
 ---

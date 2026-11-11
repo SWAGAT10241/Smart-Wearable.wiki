@@ -2,7 +2,7 @@
 
 > God node · 21 connections · `frontend/src/context/AuthContext.jsx`
 
-**Community:** [Community 19](Community_19)
+**Community:** [Community 13](Community_13)
 
 ## Connections by Relation
 
@@ -12,18 +12,18 @@
 - Login() `EXTRACTED`
 - Register() `EXTRACTED`
 - CompleteProfile() `EXTRACTED`
-- OAuthSuccess() `EXTRACTED`
 - FallAlertModal() `EXTRACTED`
+- OAuthSuccess() `EXTRACTED`
+- ProtectedRoute() `EXTRACTED`
 - NotFound() `EXTRACTED`
 - ProfileMenu() `EXTRACTED`
-- ProtectedRoute() `EXTRACTED`
 
 ### contains
 - AuthContext.jsx `EXTRACTED`
 
 ### imports
-- Settings.jsx `EXTRACTED`
 - Dashboard.jsx `EXTRACTED`
+- Settings.jsx `EXTRACTED`
 - Login.jsx `EXTRACTED`
 - Register.jsx `EXTRACTED`
 - CompleteProfile.jsx `EXTRACTED`

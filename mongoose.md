@@ -21,8 +21,8 @@
 - devicePairingService.js `EXTRACTED`
 - provision-device.js `EXTRACTED`
 - User.js `EXTRACTED`
-- server.js `EXTRACTED`
 - authService.js `EXTRACTED`
+- server.js `EXTRACTED`
 - Device.js `EXTRACTED`
 - EmergencySession.js `EXTRACTED`
 - AuditLog.js `EXTRACTED`

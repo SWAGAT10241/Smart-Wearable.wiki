@@ -4,31 +4,29 @@
 
 ## Key Concepts
 
-- **VitalsReading.js** (7 connections) — `backend/models/VitalsReading.js`
-- **vitalsService.js** (6 connections) — `backend/services/vitalsService.js`
-- **getHistory()** (2 connections) — `backend/services/vitalsService.js`
-- **getLatest()** (2 connections) — `backend/services/vitalsService.js`
-- **getStats()** (2 connections) — `backend/services/vitalsService.js`
-- **mongoose** (1 connections) — `backend/models/VitalsReading.js`
-- **vitalsReadingSchema** (1 connections) — `backend/models/VitalsReading.js`
+- **authController.js** (10 connections) — `backend/controllers/authController.js`
+- **handleGoogleCallback()** (1 connections) — `backend/controllers/authController.js`
+- **completeProfile** (1 connections) — `backend/controllers/authController.js`
+- **generateWsTicket** (1 connections) — `backend/controllers/authController.js`
+- **getMe** (1 connections) — `backend/controllers/authController.js`
+- **login** (1 connections) — `backend/controllers/authController.js`
+- **register** (1 connections) — `backend/controllers/authController.js`
 
 ## Relationships
 
-- [Community 11](Community_11) (4 shared connections)
-- [Community 10](Community_10) (2 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 130](Community_130) (1 shared connections)
-- [Community 110](Community_110) (1 shared connections)
+- [Community 106](Community_106) (1 shared connections)
+- [Community 40](Community_40) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
+- [Community 37](Community_37) (1 shared connections)
 
 ## Source Files
 
-- `backend/models/VitalsReading.js`
-- `backend/services/vitalsService.js`
+- `backend/controllers/authController.js`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (80%)
-- INFERRED: 3 (20%)
+- EXTRACTED: 9 (90%)
+- INFERRED: 1 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---

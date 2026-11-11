@@ -1,19 +1,12 @@
 # Community 36
 
-> 18 nodes
+> 11 nodes
 
 ## Key Concepts
 
 - **Security Policy** (12 connections) — `SECURITY.md`
-- **What Should Be Reported** (7 connections) — `SECURITY.md`
 - **Supported Versions** (2 connections) — `SECURITY.md`
-- **Authentication** (1 connections) — `SECURITY.md`
-- **Authorization** (1 connections) — `SECURITY.md`
 - **CI/CD Security** (1 connections) — `SECURITY.md`
-- **Data Security** (1 connections) — `SECURITY.md`
-- **Device Security** (1 connections) — `SECURITY.md`
-- **Emergency and Safety Workflows** (1 connections) — `SECURITY.md`
-- **Infrastructure and CI/CD** (1 connections) — `SECURITY.md`
 - **Out of Scope** (1 connections) — `SECURITY.md`
 - **Reporting a Vulnerability** (1 connections) — `SECURITY.md`
 - **Responsible Disclosure** (1 connections) — `SECURITY.md`
@@ -26,6 +19,7 @@
 ## Relationships
 
 - [Community 87](Community_87) (1 shared connections)
+- [Community 82](Community_82) (1 shared connections)
 - [Community 38](Community_38) (1 shared connections)
 
 ## Source Files
@@ -34,8 +28,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 18 (95%)
-- INFERRED: 1 (5%)
+- EXTRACTED: 12 (92%)
+- INFERRED: 1 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

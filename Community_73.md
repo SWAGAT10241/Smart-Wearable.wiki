@@ -1,61 +1,64 @@
 # Community 73
 
-> 25 nodes
+> 32 nodes
 
 ## Key Concepts
 
-- **frontend/src/lib/apiClient.js** (27 connections) — `frontend/src/lib/apiClient.js`
-- **vitest** (11 connections) — `frontend/package.json`
-- **frontend/src/config/env.js** (10 connections) — `frontend/src/config/env.js`
-- **useTelemetryHistory.js** (9 connections) — `frontend/src/hooks/useTelemetryHistory.js`
-- **webSocketAuth.test.jsx** (9 connections) — `frontend/test/webSocketAuth.test.jsx`
-- **@testing-library/react** (6 connections) — `frontend/package.json`
-- **NotFound.test.jsx** (5 connections) — `frontend/test/NotFound.test.jsx`
-- **ApiError** (4 connections) — `frontend/src/utils/errors.js`
-- **authApi** (4 connections) — `frontend/src/lib/apiClient.js`
-- **fallsApi** (4 connections) — `frontend/src/lib/apiClient.js`
-- **request()** (3 connections) — `frontend/src/lib/apiClient.js`
-- **WS_URL** (3 connections) — `frontend/src/config/env.js`
-- **emergencyApi** (3 connections) — `frontend/src/lib/apiClient.js`
-- **environmentApi** (3 connections) — `frontend/src/lib/apiClient.js`
-- **locationApi** (3 connections) — `frontend/src/lib/apiClient.js`
-- **vitalsApi** (3 connections) — `frontend/src/lib/apiClient.js`
-- **API_URL** (2 connections) — `frontend/src/config/env.js`
-- **frontend/src/utils/errors.js** (2 connections) — `frontend/src/utils/errors.js`
-- **.constructor()** (1 connections) — `frontend/src/utils/errors.js`
-- **APP_NAME** (1 connections) — `frontend/src/config/env.js`
-- **config** (1 connections) — `frontend/src/config/env.js`
-- **IS_DEVELOPMENT** (1 connections) — `frontend/src/config/env.js`
-- **IS_PRODUCTION** (1 connections) — `frontend/src/config/env.js`
-- **normalizedApi** (1 connections) — `frontend/src/config/env.js`
-- **App.test.jsx** (1 connections) — `frontend/test/App.test.jsx`
+- **AppError** (39 connections) — `backend/utils/appError.js`
+- **emergencySessionService.js** (28 connections) — `backend/services/emergencySessionService.js`
+- **appError.js** (12 connections) — `backend/utils/appError.js`
+- **recordAudit()** (9 connections) — `backend/services/emergencySessionService.js`
+- **deviceRegistrationController.js** (8 connections) — `backend/controllers/deviceRegistrationController.js`
+- **environmentService.js** (6 connections) — `backend/services/environmentService.js`
+- **vitalsService.js** (6 connections) — `backend/services/vitalsService.js`
+- **getHistoricalData()** (5 connections) — `backend/services/emergencySessionService.js`
+- **locationService.js** (5 connections) — `backend/services/locationService.js`
+- **assignOrJoinResponder()** (4 connections) — `backend/services/emergencySessionService.js`
+- **createSession()** (3 connections) — `backend/services/emergencySessionService.js`
+- **getSessionById()** (3 connections) — `backend/services/emergencySessionService.js`
+- **updateSessionLocation()** (3 connections) — `backend/services/emergencySessionService.js`
+- **updateSessionRisk()** (3 connections) — `backend/services/emergencySessionService.js`
+- **updateSessionStatus()** (3 connections) — `backend/services/emergencySessionService.js`
+- **getSessionAudit()** (2 connections) — `backend/services/emergencySessionService.js`
+- **getHistory()** (2 connections) — `backend/services/environmentService.js`
+- **getLatest()** (2 connections) — `backend/services/environmentService.js`
+- **getStats()** (2 connections) — `backend/services/environmentService.js`
+- **getHistory()** (2 connections) — `backend/services/locationService.js`
+- **getHistory()** (2 connections) — `backend/services/vitalsService.js`
+- **getLatest()** (2 connections) — `backend/services/vitalsService.js`
+- **getStats()** (2 connections) — `backend/services/vitalsService.js`
+- **completePairingChallenge** (2 connections) — `backend/controllers/deviceRegistrationController.js`
+- **getTelemetryReceipt** (2 connections) — `backend/controllers/deviceRegistrationController.js`
+- *... and 7 more nodes in this community*
 
 ## Relationships
 
-- [Community 19](Community_19) (12 shared connections)
-- [Community 0](Community_0) (12 shared connections)
-- [Community 34](Community_34) (7 shared connections)
-- [Community 18](Community_18) (5 shared connections)
-- [Community 13](Community_13) (4 shared connections)
-- [Community 3](Community_3) (4 shared connections)
-- [Community 69](Community_69) (2 shared connections)
-- [Community 21](Community_21) (2 shared connections)
+- [Community 10](Community_10) (11 shared connections)
+- [Community 44](Community_44) (6 shared connections)
+- [Community 106](Community_106) (5 shared connections)
+- [Community 4](Community_4) (5 shared connections)
+- [Community 48](Community_48) (5 shared connections)
+- [Community 109](Community_109) (3 shared connections)
+- [Community 64](Community_64) (2 shared connections)
+- [Community 30](Community_30) (1 shared connections)
+- [Community 65](Community_65) (1 shared connections)
+- [Community 40](Community_40) (1 shared connections)
+- [Community 25](Community_25) (1 shared connections)
+- [Community 58](Community_58) (1 shared connections)
 
 ## Source Files
 
-- `frontend/package.json`
-- `frontend/src/config/env.js`
-- `frontend/src/hooks/useTelemetryHistory.js`
-- `frontend/src/lib/apiClient.js`
-- `frontend/src/utils/errors.js`
-- `frontend/test/App.test.jsx`
-- `frontend/test/NotFound.test.jsx`
-- `frontend/test/webSocketAuth.test.jsx`
+- `backend/controllers/deviceRegistrationController.js`
+- `backend/services/emergencySessionService.js`
+- `backend/services/environmentService.js`
+- `backend/services/locationService.js`
+- `backend/services/vitalsService.js`
+- `backend/utils/appError.js`
 
 ## Audit Trail
 
-- EXTRACTED: 79 (95%)
-- INFERRED: 4 (5%)
+- EXTRACTED: 85 (79%)
+- INFERRED: 23 (21%)
 - AMBIGUOUS: 0 (0%)
 
 ---

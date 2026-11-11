@@ -18,7 +18,7 @@
 ## Relationships
 
 - [Community 37](Community_37) (5 shared connections)
-- [Community 106](Community_106) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
 - [Community 25](Community_25) (1 shared connections)
 - [Community 23](Community_23) (1 shared connections)
 - [Community 58](Community_58) (1 shared connections)

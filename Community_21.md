@@ -36,7 +36,7 @@
 - [Community 69](Community_69) (17 shared connections)
 - [Community 16](Community_16) (10 shared connections)
 - [Community 9](Community_9) (7 shared connections)
-- [Community 73](Community_73) (2 shared connections)
+- [Community 45](Community_45) (2 shared connections)
 - [Community 5](Community_5) (2 shared connections)
 - [Community 78](Community_78) (2 shared connections)
 - [Community 57](Community_57) (1 shared connections)

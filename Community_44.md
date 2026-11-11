@@ -1,37 +1,33 @@
 # Community 44
 
-> 13 nodes
+> 9 nodes
 
 ## Key Concepts
 
-- **Day 7 — Integration Testing, Architecture Compliance Review & Phase 1 Sign-Off** (8 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **5. End-to-End Integration Test Suite** (6 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **3. Mandatory Architectural Invariant Compliance Review** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **4. Legacy TrailGuard → SWAAS Migration Verification** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **Journey 4: Fail-Closed Security Audit Logging & Historical Telemetry Window** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **Journey 5: Privacy Boundaries & Invariant Enforcement** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **day-7-integration-testing-and-documentation.md** (1 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **1. Executive Summary & Objective** (1 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **2. Final Phase 1 4-Tier Architecture** (1 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **6. Comprehensive Multi-Tier Verification Results** (1 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **7. Phase 1 Completion & Readiness Sign-Off** (1 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **Journey 1: Citizen Registration, Login & Profile Retrieval** (1 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **Journey 2: Hardware Device Security & Cryptographic Pairing** (1 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
+- **deviceService.js** (11 connections) — `backend/services/deviceService.js`
+- **getDeviceById()** (2 connections) — `backend/services/deviceService.js`
+- **registerDevice()** (2 connections) — `backend/services/deviceService.js`
+- **renameDevice()** (2 connections) — `backend/services/deviceService.js`
+- **unpairDevice()** (2 connections) — `backend/services/deviceService.js`
+- **updateDeviceStatus()** (2 connections) — `backend/services/deviceService.js`
+- **getAllDevicesAdmin()** (1 connections) — `backend/services/deviceService.js`
+- **getUserDevices()** (1 connections) — `backend/services/deviceService.js`
+- **pairedOrLegacyDeviceState** (1 connections) — `backend/services/deviceService.js`
 
 ## Relationships
 
-- [Community 11](Community_11) (3 shared connections)
-- [Community 23](Community_23) (1 shared connections)
-- [Community 24](Community_24) (1 shared connections)
+- [Community 73](Community_73) (6 shared connections)
+- [Community 40](Community_40) (1 shared connections)
+- [Community 68](Community_68) (1 shared connections)
 
 ## Source Files
 
-- `docs/architecture/day-7-integration-testing-and-documentation.md`
+- `backend/services/deviceService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 13 (76%)
-- INFERRED: 4 (24%)
+- EXTRACTED: 9 (56%)
+- INFERRED: 7 (44%)
 - AMBIGUOUS: 0 (0%)
 
 ---

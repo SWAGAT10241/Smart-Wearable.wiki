@@ -1,15 +1,16 @@
 # Community 17
 
-> 13 nodes
+> 14 nodes
 
 ## Key Concepts
 
-- **🛡️ TrailGuard / SWAAS** (8 connections) — `README.md`
+- **🛡️ TrailGuard / SWAAS** (9 connections) — `README.md`
 - **🚀 Quickstart (Run Full Stack)** (5 connections) — `README.md`
 - **README.md** (1 connections) — `README.md`
 - **1. Clone & Install Dependencies** (1 connections) — `README.md`
 - **2. Configure Environment Files** (1 connections) — `README.md`
 - **3. Start the Subsystems** (1 connections) — `README.md`
+- **🚀 Active Development & Discussions** (1 connections) — `README.md`
 - **⚡ Core Capabilities** (1 connections) — `README.md`
 - **📖 In-Depth Documentation** (1 connections) — `README.md`
 - **📄 License & Safety Notice** (1 connections) — `README.md`
@@ -28,7 +29,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 12 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

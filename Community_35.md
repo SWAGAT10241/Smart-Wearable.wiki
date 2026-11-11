@@ -1,47 +1,54 @@
 # Community 35
 
-> 15 nodes
+> 19 nodes
 
 ## Key Concepts
 
-- **react-icons** (15 connections) — `frontend/package.json`
-- **Register.jsx** (13 connections) — `frontend/src/pages/Register.jsx`
-- **Register()** (9 connections) — `frontend/src/pages/Register.jsx`
-- **ProfileMenu.jsx** (7 connections) — `frontend/src/components/app/ProfileMenu.jsx`
-- **AuthLayout.jsx** (7 connections) — `frontend/src/components/auth/AuthLayout.jsx`
-- **DashboardHeader.jsx** (6 connections) — `frontend/src/components/dashboard/DashboardHeader.jsx`
-- **ProfileMenu()** (4 connections) — `frontend/src/components/app/ProfileMenu.jsx`
-- **DashboardHeader()** (4 connections) — `frontend/src/components/dashboard/DashboardHeader.jsx`
-- **NotificationBell.jsx** (4 connections) — `frontend/src/components/app/NotificationBell.jsx`
-- **NotificationBell()** (3 connections) — `frontend/src/components/app/NotificationBell.jsx`
-- **AuthCard()** (3 connections) — `frontend/src/components/auth/AuthCard.jsx`
-- **AuthLayout()** (3 connections) — `frontend/src/components/auth/AuthLayout.jsx`
-- **AuthCard.jsx** (3 connections) — `frontend/src/components/auth/AuthCard.jsx`
-- **FEATURES** (1 connections) — `frontend/src/components/auth/AuthLayout.jsx`
-- **EMPTY** (1 connections) — `frontend/src/pages/Register.jsx`
+- **App.jsx** (25 connections) — `frontend/src/App.jsx`
+- **App()** (17 connections) — `frontend/src/App.jsx`
+- **Landing.jsx** (10 connections) — `frontend/src/pages/Landing.jsx`
+- **ThemeContext.jsx** (8 connections) — `frontend/src/context/ThemeContext.jsx`
+- **ErrorBoundary** (7 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **Landing()** (7 connections) — `frontend/src/pages/Landing.jsx`
+- **Landing.test.jsx** (7 connections) — `frontend/test/Landing.test.jsx`
+- **DeviceProvider()** (5 connections) — `frontend/src/context/DeviceContext.jsx`
+- **useTheme()** (5 connections) — `frontend/src/context/ThemeContext.jsx`
+- **ThemeProvider()** (4 connections) — `frontend/src/context/ThemeContext.jsx`
+- **ErrorBoundary.jsx** (3 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **SpatialHardwareViewer()** (2 connections) — `frontend/src/pages/Landing.jsx`
+- **VibrantDynamicBackground()** (2 connections) — `frontend/src/pages/Landing.jsx`
+- **.componentDidCatch()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.constructor()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.getDerivedStateFromError()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.handleReset()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.render()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **ThemeContext** (1 connections) — `frontend/src/context/ThemeContext.jsx`
 
 ## Relationships
 
-- [Community 19](Community_19) (18 shared connections)
-- [Community 13](Community_13) (7 shared connections)
-- [Community 18](Community_18) (5 shared connections)
+- [Community 13](Community_13) (9 shared connections)
+- [Community 34](Community_34) (7 shared connections)
+- [Community 41](Community_41) (6 shared connections)
+- [Community 112](Community_112) (6 shared connections)
+- [Community 8](Community_8) (5 shared connections)
+- [Community 0](Community_0) (3 shared connections)
 - [Community 69](Community_69) (3 shared connections)
-- [Community 3](Community_3) (3 shared connections)
-- [Community 34](Community_34) (3 shared connections)
+- [Community 18](Community_18) (2 shared connections)
+- [Community 45](Community_45) (2 shared connections)
+- [Community 118](Community_118) (1 shared connections)
 
 ## Source Files
 
-- `frontend/package.json`
-- `frontend/src/components/app/NotificationBell.jsx`
-- `frontend/src/components/app/ProfileMenu.jsx`
-- `frontend/src/components/auth/AuthCard.jsx`
-- `frontend/src/components/auth/AuthLayout.jsx`
-- `frontend/src/components/dashboard/DashboardHeader.jsx`
-- `frontend/src/pages/Register.jsx`
+- `frontend/src/App.jsx`
+- `frontend/src/components/common/ErrorBoundary.jsx`
+- `frontend/src/context/DeviceContext.jsx`
+- `frontend/src/context/ThemeContext.jsx`
+- `frontend/src/pages/Landing.jsx`
+- `frontend/test/Landing.test.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 61 (100%)
+- EXTRACTED: 76 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

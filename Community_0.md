@@ -7,8 +7,8 @@
 - **LiveDataContext.jsx** (34 connections) — `frontend/src/context/LiveDataContext.jsx`
 - **PairDevicePanel.jsx** (28 connections) — `frontend/src/components/PairDevicePanel.jsx`
 - **telemetryProtocol.js** (20 connections) — `frontend/src/lib/telemetryProtocol.js`
-- **PairDevicePanel()** (16 connections) — `frontend/src/components/PairDevicePanel.jsx`
 - **devicePairing.js** (16 connections) — `frontend/src/lib/devicePairing.js`
+- **PairDevicePanel()** (15 connections) — `frontend/src/components/PairDevicePanel.jsx`
 - **LiveDataProvider()** (14 connections) — `frontend/src/context/LiveDataContext.jsx`
 - **subscribeToTelemetry()** (11 connections) — `frontend/src/lib/telemetryBleClient.js`
 - **bleConnection.js** (11 connections) — `frontend/src/lib/bleConnection.js`
@@ -33,12 +33,13 @@
 
 ## Relationships
 
-- [Community 73](Community_73) (12 shared connections)
-- [Community 13](Community_13) (6 shared connections)
-- [Community 19](Community_19) (5 shared connections)
+- [Community 45](Community_45) (9 shared connections)
+- [Community 13](Community_13) (5 shared connections)
+- [Community 41](Community_41) (5 shared connections)
+- [Community 35](Community_35) (3 shared connections)
 - [Community 34](Community_34) (3 shared connections)
 - [Community 69](Community_69) (2 shared connections)
-- [Community 3](Community_3) (1 shared connections)
+- [Community 11](Community_11) (1 shared connections)
 - [Community 18](Community_18) (1 shared connections)
 
 ## Source Files
@@ -58,7 +59,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 192 (98%)
+- EXTRACTED: 191 (98%)
 - INFERRED: 3 (2%)
 - AMBIGUOUS: 0 (0%)
 

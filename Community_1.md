@@ -1,6 +1,6 @@
 # Community 1
 
-> 53 nodes
+> 59 nodes
 
 ## Key Concepts
 
@@ -11,6 +11,7 @@
 - **gatt_access()** (6 connections) — `hardware/firmware/main/main.c`
 - **pairing_window_open()** (6 connections) — `hardware/firmware/main/main.c`
 - **verify_authorization_receipt()** (6 connections) — `hardware/firmware/main/main.c`
+- **SWAAS / TrailGuard Security Audit & Vulnerability Assessment** (6 connections) — `SECURITY_AUDIT.md`
 - **make_connection_challenge()** (5 connections) — `hardware/firmware/main/main.c`
 - **start_advertising()** (5 connections) — `hardware/firmware/main/main.c`
 - **build_device_info()** (4 connections) — `hardware/firmware/main/main.c`
@@ -28,13 +29,12 @@
 - **authority_public_key_available()** (2 connections) — `hardware/firmware/main/main.c`
 - **build_telemetry_frame()** (2 connections) — `hardware/firmware/main/main.c`
 - **on_sync()** (2 connections) — `hardware/firmware/main/main.c`
-- **telemetry_task()** (2 connections) — `hardware/firmware/main/main.c`
-- *... and 28 more nodes in this community*
+- *... and 34 more nodes in this community*
 
 ## Relationships
 
 - [Community 32](Community_32) (1 shared connections)
-- [Community 109](Community_109) (1 shared connections)
+- [Community 87](Community_87) (1 shared connections)
 
 ## Source Files
 
@@ -43,7 +43,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 89 (99%)
+- EXTRACTED: 95 (99%)
 - INFERRED: 1 (1%)
 - AMBIGUOUS: 0 (0%)
 
