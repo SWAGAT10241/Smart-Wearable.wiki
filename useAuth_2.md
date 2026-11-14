@@ -1,20 +1,18 @@
 # useAuth()
 
-> God node · 19 connections · `mobile/src/context/AuthContext.js`
+> God node · 15 connections · `mobile/src/context/AuthContext.js`
 
-**Community:** [Community 16](Community_16)
+**Community:** [Community 0](Community_0)
 
 ## Connections by Relation
 
 ### calls
 - SettingsScreen() `EXTRACTED`
-- HistoryScreen() `EXTRACTED`
+- DashboardScreen() `EXTRACTED`
 - RegisterScreen() `EXTRACTED`
-- AppNavigator() `EXTRACTED`
-- LiveMapScreen() `EXTRACTED`
-- LoginScreen() `EXTRACTED`
 - AppContent() `EXTRACTED`
-- useDashboardData() `EXTRACTED`
+- AppNavigator() `EXTRACTED`
+- LoginScreen() `EXTRACTED`
 - CompleteProfileScreen() `EXTRACTED`
 
 ### contains
@@ -22,14 +20,12 @@
 
 ### imports
 - AppNavigator.js `EXTRACTED`
-- HistoryScreen.js `EXTRACTED`
+- DashboardScreen.js `EXTRACTED`
 - SettingsScreen.js `EXTRACTED`
-- LiveMapScreen.js `EXTRACTED`
 - App.js `EXTRACTED`
 - LoginScreen.js `EXTRACTED`
 - RegisterScreen.js `EXTRACTED`
 - CompleteProfileScreen.js `EXTRACTED`
-- mobile/src/hooks/useDashboardData.js `EXTRACTED`
 
 ---
 

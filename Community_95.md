@@ -1,29 +1,34 @@
 # Community 95
 
-> 7 nodes
+> 13 nodes
 
 ## Key Concepts
 
-- **build** (4 connections) — `docker-compose.yml`
-- **build** (3 connections) — `docker-compose.yml`
-- **args** (3 connections) — `docker-compose.yml`
-- **context** (2 connections) — `docker-compose.yml`
-- **dockerfile** (2 connections) — `docker-compose.yml`
-- **VITE_API_URL** (1 connections) — `docker-compose.yml`
-- **VITE_WS_URL** (1 connections) — `docker-compose.yml`
+- **overrides** (9 connections) — `mobile/pnpm-workspace.yaml`
+- **mobile/pnpm-workspace.yaml** (3 connections) — `mobile/pnpm-workspace.yaml`
+- **allowBuilds** (2 connections) — `mobile/pnpm-workspace.yaml`
+- **react-native-screens** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **minimumReleaseAgeExclude** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **decode-uri-component** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **glob@>=9.0.0 <=14.0.1** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **minimatch@<11.0.1** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **node-forge** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **shell-quote** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **source-map-js** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **uuid@<11.1.1** (1 connections) — `mobile/pnpm-workspace.yaml`
+- **zod@<4.6.6** (1 connections) — `mobile/pnpm-workspace.yaml`
 
 ## Relationships
 
-- [Community 85](Community_85) (1 shared connections)
-- [Community 84](Community_84) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docker-compose.yml`
+- `mobile/pnpm-workspace.yaml`
 
 ## Audit Trail
 
-- EXTRACTED: 9 (100%)
+- EXTRACTED: 12 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

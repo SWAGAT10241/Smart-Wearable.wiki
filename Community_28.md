@@ -1,41 +1,41 @@
 # Community 28
 
-> 20 nodes
+> 12 nodes
 
 ## Key Concepts
 
-- **MAX30100** (20 connections) — `hardware/Drivers/max30100.py`
-- **.__init__()** (4 connections) — `hardware/Drivers/max30100.py`
-- **.set_mode()** (4 connections) — `hardware/Drivers/max30100.py`
-- **.set_led_current()** (3 connections) — `hardware/Drivers/max30100.py`
-- **_get_valid()** (2 connections) — `hardware/Drivers/max30100.py`
-- **.disable_spo2()** (2 connections) — `hardware/Drivers/max30100.py`
-- **.enable_spo2()** (2 connections) — `hardware/Drivers/max30100.py`
-- **.set_spo_config()** (2 connections) — `hardware/Drivers/max30100.py`
-- **.ir()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.red()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.enable_interrupt()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.get_number_of_samples()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.get_part_id()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.get_registers()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.get_rev_id()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.read_sensor()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.refresh_temperature()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.reset()** (1 connections) — `hardware/Drivers/max30100.py`
-- **.shutdown()** (1 connections) — `hardware/Drivers/max30100.py`
-- **object** (1 connections)
+- **User.js** (9 connections) — `backend/models/User.js`
+- **passport** (5 connections) — `backend/package.json`
+- **passport.js** (4 connections) — `backend/config/passport.js`
+- **bcrypt** (3 connections) — `backend/package.json`
+- **passport-google-oauth20** (3 connections) — `backend/package.json`
+- **bcrypt@^6.0.0** (2 connections) — `backend/package.json`
+- **passport@^0.7.0** (2 connections) — `backend/package.json`
+- **passport-google-oauth20@^2.0.0** (2 connections) — `backend/package.json`
+- **passport** (1 connections) — `backend/config/passport.js`
+- **bcrypt** (1 connections) — `backend/models/User.js`
+- **mongoose** (1 connections) — `backend/models/User.js`
+- **userSchema** (1 connections) — `backend/models/User.js`
 
 ## Relationships
 
-- [Community 128](Community_128) (3 shared connections)
+- [Community 7](Community_7) (6 shared connections)
+- [Community 47](Community_47) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
+- [Community 50](Community_50) (1 shared connections)
+- [Community 27](Community_27) (1 shared connections)
+- [Community 11](Community_11) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
 
 ## Source Files
 
-- `hardware/Drivers/max30100.py`
+- `backend/config/passport.js`
+- `backend/models/User.js`
+- `backend/package.json`
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
+- EXTRACTED: 23 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

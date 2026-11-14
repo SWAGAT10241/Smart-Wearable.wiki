@@ -1,47 +1,34 @@
 # Community 44
 
-> 20 nodes
+> 12 nodes
 
 ## Key Concepts
 
-- **devicePairingService.js** (18 connections) — `backend/services/devicePairingService.js`
-- **deviceAuthorizationReceiptService.js** (9 connections) — `backend/services/deviceAuthorizationReceiptService.js`
-- **issueDeviceAuthorizationReceipt()** (6 connections) — `backend/services/deviceAuthorizationReceiptService.js`
-- **completePairingChallenge()** (5 connections) — `backend/services/devicePairingService.js`
-- **assertDeviceAuthorizationConfigured()** (4 connections) — `backend/services/deviceAuthorizationReceiptService.js`
-- **createPairingChallenge()** (4 connections) — `backend/services/devicePairingService.js`
-- **DevicePairing.js** (4 connections) — `backend/models/DevicePairing.js`
-- **canonicalReceiptPayload()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
-- **getAuthorityPrivateKey()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
-- **verifyDeviceAuthorizationReceipt()** (3 connections) — `backend/services/deviceAuthorizationReceiptService.js`
-- **issueTelemetryReceipt()** (3 connections) — `backend/services/devicePairingService.js`
-- **safeHashEquals()** (3 connections) — `backend/services/devicePairingService.js`
-- **pairingMessage()** (2 connections) — `backend/services/devicePairingService.js`
-- **hash()** (1 connections) — `backend/services/devicePairingService.js`
-- **devicePairingSchema** (1 connections) — `backend/models/DevicePairing.js`
-- **mongoose** (1 connections) — `backend/models/DevicePairing.js`
-- **crypto** (1 connections) — `backend/services/deviceAuthorizationReceiptService.js`
-- **crypto** (1 connections) — `backend/services/devicePairingService.js`
-- **mongoose** (1 connections) — `backend/services/devicePairingService.js`
-- **backend_services_deviceauthorizationreceiptservice_telemetry_session_lease_seconds** (1 connections)
+- **MAX30100** (10 connections) — `hardware/Drivers/max30100_micropython.py`
+- **.update()** (5 connections) — `hardware/Drivers/max30100_micropython.py`
+- **.clear_fifo()** (3 connections) — `hardware/Drivers/max30100_micropython.py`
+- **.__init__()** (3 connections) — `hardware/Drivers/max30100_micropython.py`
+- **._init_sensor()** (3 connections) — `hardware/Drivers/max30100_micropython.py`
+- **._write_reg()** (3 connections) — `hardware/Drivers/max30100_micropython.py`
+- **.get_fifo_count()** (2 connections) — `hardware/Drivers/max30100_micropython.py`
+- **.get_readings()** (2 connections) — `hardware/Drivers/max30100_micropython.py`
+- **._maybe_finalize_window()** (2 connections) — `hardware/Drivers/max30100_micropython.py`
+- **.read_sensor()** (2 connections) — `hardware/Drivers/max30100_micropython.py`
+- **Returns (heart_rate_bpm, spo2_percent, finger_present_bool)** (1 connections) — `hardware/Drivers/max30100_micropython.py`
+- **Call every ~10-15ms from your sensor loop. Drains the FIFO and feeds every…** (1 connections) — `hardware/Drivers/max30100_micropython.py`
 
 ## Relationships
 
-- [Community 73](Community_73) (5 shared connections)
-- [Community 10](Community_10) (4 shared connections)
-- [Community 4](Community_4) (2 shared connections)
-- [Community 68](Community_68) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
 
 ## Source Files
 
-- `backend/models/DevicePairing.js`
-- `backend/services/deviceAuthorizationReceiptService.js`
-- `backend/services/devicePairingService.js`
+- `hardware/Drivers/max30100_micropython.py`
 
 ## Audit Trail
 
-- EXTRACTED: 34 (79%)
-- INFERRED: 9 (21%)
+- EXTRACTED: 19 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

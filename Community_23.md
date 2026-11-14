@@ -1,46 +1,46 @@
 # Community 23
 
-> 21 nodes
+> 20 nodes
 
 ## Key Concepts
 
-- **13. Day 3 exit criteria and concrete architectural answers** (21 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **authorizeRole()** (2 connections) — `backend/middleware/authorizeRole.js`
-- **12. How are API requests authorized?** (2 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **10. How is horizontal privilege escalation prevented?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **11. How are API requests authenticated?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **13. How are pairing and replay attacks prevented?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **14. How are sensitive operations audited?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **15. How is sensitive data prevented from appearing in logs?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **16. What happens when the network is unavailable?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **17. What happens when BLE disconnects?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **18. What happens when a device is already paired?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **19. What happens when a device is revoked?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **1. How does a device prove that it is the legitimate device?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **20. What happens when an emergency session expires?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **2. How does a user prove ownership of a device?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **3. Why can’t knowing deviceId claim a device?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **4. How does BLE pairing prevent unauthorized connections?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **5. What data remains local during normal operation?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **6. What exact data leaves the app during an emergency?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **7. Who can access an emergency session?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **8. How does an emergency session expire?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **.is_off_grid()** (13 connections) — `hardware/Drivers/ili9341.py`
+- **.block()** (12 connections) — `hardware/Drivers/ili9341.py`
+- **.fill_hrect()** (6 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_letter()** (5 connections) — `hardware/Drivers/ili9341.py`
+- **.fill_rectangle()** (5 connections) — `hardware/Drivers/ili9341.py`
+- **.fill_vrect()** (5 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_image()** (4 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_sprite()** (4 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_text()** (4 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_text8x8()** (4 connections) — `hardware/Drivers/ili9341.py`
+- **Write a block of data to display. Args: x0 (int): Starting X position. y0…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw image from flash. Args: path (string): Image file path. x (int): X…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a letter. Args: x (int): Starting X position. y (int): Starting Y…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a sprite (optimized for horizontal drawing). Args: buf (bytearray): Buffer…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw text. Args: x (int): Starting X position y (int): Starting Y position text…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw text using built-in MicroPython 8x8 bit font. Args: x (int): Starting X…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a filled rectangle (optimized for horizontal drawing). Args: x (int):…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a filled rectangle. Args: x (int): Starting X position. y (int): Starting…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a filled rectangle (optimized for vertical drawing). Args: x (int):…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Check if coordinates extend past display boundaries. Args: xmin (int): Minimum…** (1 connections) — `hardware/Drivers/ili9341.py`
 
 ## Relationships
 
-- [Community 71](Community_71) (1 shared connections)
-- [Community 68](Community_68) (1 shared connections)
-- [Community 75](Community_75) (1 shared connections)
+- [Community 22](Community_22) (10 shared connections)
+- [Community 63](Community_63) (4 shared connections)
+- [Community 82](Community_82) (2 shared connections)
+- [Community 43](Community_43) (1 shared connections)
+- [Community 72](Community_72) (1 shared connections)
 
 ## Source Files
 
-- `backend/middleware/authorizeRole.js`
-- `docs/architecture/day-3-device-and-api-architecture.md`
+- `hardware/Drivers/ili9341.py`
 
 ## Audit Trail
 
-- EXTRACTED: 22 (96%)
-- INFERRED: 1 (4%)
+- EXTRACTED: 45 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

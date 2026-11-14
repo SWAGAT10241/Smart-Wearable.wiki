@@ -1,14 +1,12 @@
 # Community 104
 
-> 5 nodes
+> 3 nodes
 
 ## Key Concepts
 
-- **pull_request_template.md** (4 connections) — `.github/pull_request_template.md`
-- **📝 Description** (1 connections) — `.github/pull_request_template.md`
-- **🔐 Security & Privacy Verification** (1 connections) — `.github/pull_request_template.md`
-- **🧪 Testing Checklist** (1 connections) — `.github/pull_request_template.md`
-- **🔍 Type of Change** (1 connections) — `.github/pull_request_template.md`
+- **hasText()** (2 connections) — `mobile/src/lib/profileCompletion.js`
+- **isProfileComplete()** (2 connections) — `mobile/src/lib/profileCompletion.js`
+- **mobile/src/lib/profileCompletion.js** (2 connections) — `mobile/src/lib/profileCompletion.js`
 
 ## Relationships
 
@@ -16,11 +14,11 @@
 
 ## Source Files
 
-- `.github/pull_request_template.md`
+- `mobile/src/lib/profileCompletion.js`
 
 ## Audit Trail
 
-- EXTRACTED: 4 (100%)
+- EXTRACTED: 3 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

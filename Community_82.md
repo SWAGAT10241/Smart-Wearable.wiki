@@ -1,28 +1,29 @@
 # Community 82
 
-> 7 nodes
+> 6 nodes
 
 ## Key Concepts
 
-- **What Should Be Reported** (7 connections) — `SECURITY.md`
-- **Authentication** (1 connections) — `SECURITY.md`
-- **Authorization** (1 connections) — `SECURITY.md`
-- **Data Security** (1 connections) — `SECURITY.md`
-- **Device Security** (1 connections) — `SECURITY.md`
-- **Emergency and Safety Workflows** (1 connections) — `SECURITY.md`
-- **Infrastructure and CI/CD** (1 connections) — `SECURITY.md`
+- **.draw_pixel()** (7 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_circle()** (3 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_ellipse()** (3 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a circle. Args: x0 (int): X coordinate of center point. y0 (int): Y…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw an ellipse. Args: x0, y0 (int): Coordinates of center point. a (int): Semi…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a single pixel. Args: x (int): X position. y (int): Y position. color…** (1 connections) — `hardware/Drivers/ili9341.py`
 
 ## Relationships
 
-- [Community 36](Community_36) (1 shared connections)
+- [Community 22](Community_22) (3 shared connections)
+- [Community 23](Community_23) (2 shared connections)
+- [Community 72](Community_72) (1 shared connections)
 
 ## Source Files
 
-- `SECURITY.md`
+- `hardware/Drivers/ili9341.py`
 
 ## Audit Trail
 
-- EXTRACTED: 7 (100%)
+- EXTRACTED: 11 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

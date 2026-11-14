@@ -1,32 +1,26 @@
 # Community 85
 
-> 8 nodes
+> 5 nodes
 
 ## Key Concepts
 
-- **backend** (9 connections) — `docker-compose.yml`
-- **depends_on** (2 connections) — `docker-compose.yml`
-- **mongodb** (2 connections) — `docker-compose.yml`
-- **container_name** (1 connections) — `docker-compose.yml`
-- **networks** (1 connections) — `docker-compose.yml`
-- **ports** (1 connections) — `docker-compose.yml`
-- **restart** (1 connections) — `docker-compose.yml`
-- **condition** (1 connections) — `docker-compose.yml`
+- **pull_request_template.md** (4 connections) — `.github/pull_request_template.md`
+- **📝 Description** (1 connections) — `.github/pull_request_template.md`
+- **🔐 Security & Privacy Verification** (1 connections) — `.github/pull_request_template.md`
+- **🧪 Testing Checklist** (1 connections) — `.github/pull_request_template.md`
+- **🔍 Type of Change** (1 connections) — `.github/pull_request_template.md`
 
 ## Relationships
 
-- [Community 83](Community_83) (1 shared connections)
-- [Community 95](Community_95) (1 shared connections)
-- [Community 97](Community_97) (1 shared connections)
-- [Community 88](Community_88) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docker-compose.yml`
+- `.github/pull_request_template.md`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
+- EXTRACTED: 4 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

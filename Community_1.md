@@ -1,50 +1,44 @@
 # Community 1
 
-> 59 nodes
+> 21 nodes
 
 ## Key Concepts
 
-- **main.c** (51 connections) — `hardware/firmware/main/main.c`
-- **load_or_create_identity()** (7 connections) — `hardware/firmware/main/main.c`
-- **sign_pairing_challenge()** (7 connections) — `hardware/firmware/main/main.c`
-- **app_main()** (6 connections) — `hardware/firmware/main/main.c`
-- **gatt_access()** (6 connections) — `hardware/firmware/main/main.c`
-- **pairing_window_open()** (6 connections) — `hardware/firmware/main/main.c`
-- **verify_authorization_receipt()** (6 connections) — `hardware/firmware/main/main.c`
-- **SWAAS / TrailGuard Security Audit & Vulnerability Assessment** (6 connections) — `SECURITY_AUDIT.md`
-- **make_connection_challenge()** (5 connections) — `hardware/firmware/main/main.c`
-- **start_advertising()** (5 connections) — `hardware/firmware/main/main.c`
-- **build_device_info()** (4 connections) — `hardware/firmware/main/main.c`
-- **format_uuid()** (4 connections) — `hardware/firmware/main/main.c`
-- **gap_event()** (4 connections) — `hardware/firmware/main/main.c`
-- **is_hex_string()** (4 connections) — `hardware/firmware/main/main.c`
-- **is_uuid_string()** (4 connections) — `hardware/firmware/main/main.c`
-- **uuid_from_random_bytes()** (4 connections) — `hardware/firmware/main/main.c`
-- **append_authorization_challenge()** (3 connections) — `hardware/firmware/main/main.c`
-- **get_canonical_device_id()** (3 connections) — `hardware/firmware/main/main.c`
-- **is_base64url_string()** (3 connections) — `hardware/firmware/main/main.c`
-- **make_public_key_pem()** (3 connections) — `hardware/firmware/main/main.c`
-- **pairing_button_task()** (3 connections) — `hardware/firmware/main/main.c`
-- **esp_err_t** (3 connections)
-- **authority_public_key_available()** (2 connections) — `hardware/firmware/main/main.c`
-- **build_telemetry_frame()** (2 connections) — `hardware/firmware/main/main.c`
-- **on_sync()** (2 connections) — `hardware/firmware/main/main.c`
-- *... and 34 more nodes in this community*
+- **4. Mandatory Architectural Invariants (Zero-Tolerance Rules)** (8 connections) — `AGENTS.md`
+- **SWAAS / TrailGuard — Unified AI Agent Directives & Architecture** (8 connections) — `AGENTS.md`
+- **3. The 6 Specialized AI Agent Personas** (7 connections) — `AGENTS.md`
+- **Invariant 1: Local-First Privacy (No Continuous Cloud Telemetry)** (2 connections) — `AGENTS.md`
+- **AGENTS.md** (1 connections) — `AGENTS.md`
+- **1. System Mission & 4-Tier Architecture** (1 connections) — `AGENTS.md`
+- **5. Role-Based Access Control (RBAC) Matrix** (1 connections) — `AGENTS.md`
+- **6. Prohibited Anti-Patterns (Anti-Hallucination Directives)** (1 connections) — `AGENTS.md`
+- **7. Knowledge Graph & Architecture Navigation (Graphify)** (1 connections) — `AGENTS.md`
+- **🛡️ Agent 1: Security & Cryptography Specialist** (1 connections) — `AGENTS.md`
+- **☁️ Agent 2: Cloud Backend & Realtime Architect** (1 connections) — `AGENTS.md`
+- **📱 Agent 3: Mobile & Edge Risk Engine Specialist** (1 connections) — `AGENTS.md`
+- **⚡ Agent 4: Hardware & Firmware Engineer** (1 connections) — `AGENTS.md`
+- **🖥️ Agent 5: Rescue Web & Frontend Specialist** (1 connections) — `AGENTS.md`
+- **🧪 Agent 6: QA, Verification & CI/CD Sentinel** (1 connections) — `AGENTS.md`
+- **Invariant 2: Emergency-Bounded Cloud Sharing** (1 connections) — `AGENTS.md`
+- **Invariant 3: Fail-Closed Security Audit Logging** (1 connections) — `AGENTS.md`
+- **Invariant 4: Cryptographic Device Authentication** (1 connections) — `AGENTS.md`
+- **Invariant 5: Ephemeral Retention & Automated TTL Cleanup** (1 connections) — `AGENTS.md`
+- **Invariant 6: Authenticated, Session-Scoped Real-Time Delivery** (1 connections) — `AGENTS.md`
+- **Invariant 7: Structured Redacted Logging** (1 connections) — `AGENTS.md`
 
 ## Relationships
 
-- [Community 32](Community_32) (1 shared connections)
-- [Community 87](Community_87) (1 shared connections)
+- [Community 0](Community_0) (1 shared connections)
+- [Community 12](Community_12) (1 shared connections)
 
 ## Source Files
 
-- `SECURITY_AUDIT.md`
-- `hardware/firmware/main/main.c`
+- `AGENTS.md`
 
 ## Audit Trail
 
-- EXTRACTED: 95 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 21 (95%)
+- INFERRED: 1 (5%)
 - AMBIGUOUS: 0 (0%)
 
 ---

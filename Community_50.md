@@ -1,40 +1,44 @@
 # Community 50
 
-> 13 nodes
+> 11 nodes
 
 ## Key Concepts
 
-- **ili9341.py** (10 connections) — `hardware/Drivers/ili9341.py`
-- **display_code.py** (6 connections) — `hardware/Test/display_code.py`
-- **xglcd_font.py** (4 connections) — `hardware/Drivers/xglcd_font.py`
-- **display_new.py** (3 connections) — `hardware/Test/display_new.py`
-- **color565()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **dht** (2 connections)
-- **math** (2 connections)
-- **center_text()** (1 connections) — `hardware/Test/display_code.py`
-- **ILI9341 LCD/Touch module.** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Return RGB565 color value. Args: r (int): Red value. g (int): Green value. b…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **framebuf** (1 connections)
-- **micropython** (1 connections)
-- **sys** (1 connections)
+- **telemetryService.js** (11 connections) — `backend/services/telemetryService.js`
+- **emergencyService.js** (6 connections) — `backend/services/emergencyService.js`
+- **dispatchEmergencyAlerts()** (5 connections) — `backend/services/emergencyService.js`
+- **smsService.js** (4 connections) — `backend/services/smsService.js`
+- **whatsappService.js** (4 connections) — `backend/services/whatsappService.js`
+- **twilio** (4 connections) — `backend/package.json`
+- **sendEmergencySMS()** (3 connections) — `backend/services/smsService.js`
+- **processReadings()** (3 connections) — `backend/services/telemetryService.js`
+- **sendEmergencyWhatsApp()** (3 connections) — `backend/services/whatsappService.js`
+- **twilio** (1 connections) — `backend/services/smsService.js`
+- **twilio** (1 connections) — `backend/services/whatsappService.js`
 
 ## Relationships
 
-- [Community 32](Community_32) (5 shared connections)
-- [Community 26](Community_26) (1 shared connections)
-- [Community 56](Community_56) (1 shared connections)
+- [Community 47](Community_47) (2 shared connections)
+- [Community 52](Community_52) (2 shared connections)
+- [Community 7](Community_7) (2 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 51](Community_51) (1 shared connections)
+- [Community 76](Community_76) (1 shared connections)
+- [Community 28](Community_28) (1 shared connections)
 
 ## Source Files
 
-- `hardware/Drivers/ili9341.py`
-- `hardware/Drivers/xglcd_font.py`
-- `hardware/Test/display_code.py`
-- `hardware/Test/display_new.py`
+- `backend/package.json`
+- `backend/services/emergencyService.js`
+- `backend/services/smsService.js`
+- `backend/services/telemetryService.js`
+- `backend/services/whatsappService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 21 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 24 (86%)
+- INFERRED: 4 (14%)
 - AMBIGUOUS: 0 (0%)
 
 ---

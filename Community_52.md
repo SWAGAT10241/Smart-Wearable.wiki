@@ -1,36 +1,37 @@
 # Community 52
 
-> 14 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **body** (5 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **attributes** (5 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **feature_request.yml** (4 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **validations** (2 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **description** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **label** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **placeholder** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **value** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **id** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **type** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **description** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **labels** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **name** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
-- **required** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **appError.js** (8 connections) — `backend/utils/appError.js`
+- **LocationReading.js** (5 connections) — `backend/models/LocationReading.js`
+- **locationService.js** (5 connections) — `backend/services/locationService.js`
+- **getLocationHistory()** (2 connections) — `backend/services/locationService.js`
+- **getLatestLocation()** (1 connections) — `backend/services/locationService.js`
+- **locationReadingSchema** (1 connections) — `backend/models/LocationReading.js`
+- **mongoose** (1 connections) — `backend/models/LocationReading.js`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Community 39](Community_39) (4 shared connections)
+- [Community 50](Community_50) (2 shared connections)
+- [Community 47](Community_47) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
+- [Community 51](Community_51) (1 shared connections)
+- [Community 76](Community_76) (1 shared connections)
 
 ## Source Files
 
-- `.github/ISSUE_TEMPLATE/feature_request.yml`
+- `backend/models/LocationReading.js`
+- `backend/services/locationService.js`
+- `backend/utils/appError.js`
 
 ## Audit Trail
 
-- EXTRACTED: 13 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 15 (88%)
+- INFERRED: 2 (12%)
 - AMBIGUOUS: 0 (0%)
 
 ---

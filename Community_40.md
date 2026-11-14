@@ -1,52 +1,35 @@
 # Community 40
 
-> 19 nodes
+> 13 nodes
 
 ## Key Concepts
 
-- **deviceController.js** (11 connections) — `backend/controllers/deviceController.js`
-- **asyncHandler.js** (10 connections) — `backend/utils/asyncHandler.js`
-- **fallController.js** (6 connections) — `backend/controllers/fallController.js`
-- **locationController.js** (5 connections) — `backend/controllers/locationController.js`
-- **asyncHandler()** (4 connections) — `backend/utils/asyncHandler.js`
-- **telemetryController.js** (4 connections) — `backend/controllers/telemetryController.js`
-- **registerDevice()** (2 connections) — `backend/controllers/deviceController.js`
-- **updateStatus()** (2 connections) — `backend/controllers/fallController.js`
-- **ingestReadings()** (2 connections) — `backend/controllers/telemetryController.js`
-- **getAllDevicesAdmin** (1 connections) — `backend/controllers/deviceController.js`
-- **getDevice** (1 connections) — `backend/controllers/deviceController.js`
-- **getUserDevices** (1 connections) — `backend/controllers/deviceController.js`
-- **renameDevice** (1 connections) — `backend/controllers/deviceController.js`
-- **unpairDevice** (1 connections) — `backend/controllers/deviceController.js`
-- **updateStatus** (1 connections) — `backend/controllers/deviceController.js`
-- **getLatest** (1 connections) — `backend/controllers/fallController.js`
-- **getUserFalls** (1 connections) — `backend/controllers/fallController.js`
-- **getHistory** (1 connections) — `backend/controllers/locationController.js`
-- **getLatest** (1 connections) — `backend/controllers/locationController.js`
+- **XglcdFont** (8 connections) — `hardware/Drivers/xglcd_font.py`
+- **.get_letter()** (3 connections) — `hardware/Drivers/xglcd_font.py`
+- **.__init__()** (3 connections) — `hardware/Drivers/xglcd_font.py`
+- **.lit_bits()** (3 connections) — `hardware/Drivers/xglcd_font.py`
+- **.__load_xglcd_font()** (3 connections) — `hardware/Drivers/xglcd_font.py`
+- **.measure_text()** (2 connections) — `hardware/Drivers/xglcd_font.py`
+- **object** (1 connections)
+- **Measure length of text string in pixels. Args: text (string): Text string to…** (1 connections) — `hardware/Drivers/xglcd_font.py`
+- **Constructor for X-GLCD Font object. Args: path (string): Full path of font file…** (1 connections) — `hardware/Drivers/xglcd_font.py`
+- **Load X-GLCD font data from text file. Args: path (string): Full path of font…** (1 connections) — `hardware/Drivers/xglcd_font.py`
+- **Font data in X-GLCD format. Attributes: letters: A bytearray of letters…** (1 connections) — `hardware/Drivers/xglcd_font.py`
+- **Return positions of 1 bits only.** (1 connections) — `hardware/Drivers/xglcd_font.py`
+- **Convert letter byte data to pixels. Args: letter (string): Letter to return…** (1 connections) — `hardware/Drivers/xglcd_font.py`
 
 ## Relationships
 
-- [Community 73](Community_73) (4 shared connections)
-- [Community 25](Community_25) (3 shared connections)
-- [Community 37](Community_37) (2 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 54](Community_54) (1 shared connections)
-- [Community 58](Community_58) (1 shared connections)
-- [Community 63](Community_63) (1 shared connections)
-- [Community 130](Community_130) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
 
 ## Source Files
 
-- `backend/controllers/deviceController.js`
-- `backend/controllers/fallController.js`
-- `backend/controllers/locationController.js`
-- `backend/controllers/telemetryController.js`
-- `backend/utils/asyncHandler.js`
+- `hardware/Drivers/xglcd_font.py`
 
 ## Audit Trail
 
-- EXTRACTED: 32 (91%)
-- INFERRED: 3 (9%)
+- EXTRACTED: 15 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

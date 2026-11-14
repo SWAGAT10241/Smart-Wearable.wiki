@@ -1,32 +1,35 @@
 # Community 43
 
-> 8 nodes
+> 12 nodes
 
 ## Key Concepts
 
-- **4. Mandatory Architectural Invariants (Zero-Tolerance Rules)** (8 connections) — `AGENTS.md`
-- **Invariant 1: Local-First Privacy (No Continuous Cloud Telemetry)** (3 connections) — `AGENTS.md`
-- **Invariant 2: Emergency-Bounded Cloud Sharing** (1 connections) — `AGENTS.md`
-- **Invariant 3: Fail-Closed Security Audit Logging** (1 connections) — `AGENTS.md`
-- **Invariant 4: Cryptographic Device Authentication** (1 connections) — `AGENTS.md`
-- **Invariant 5: Ephemeral Retention & Automated TTL Cleanup** (1 connections) — `AGENTS.md`
-- **Invariant 6: Authenticated, Session-Scoped Real-Time Delivery** (1 connections) — `AGENTS.md`
-- **Invariant 7: Structured Redacted Logging** (1 connections) — `AGENTS.md`
+- **.clear()** (5 connections) — `hardware/Drivers/ili9341.py`
+- **.sleep()** (5 connections) — `hardware/Drivers/ili9341.py`
+- **.__init__()** (4 connections) — `hardware/Drivers/ili9341.py`
+- **.cleanup()** (3 connections) — `hardware/Drivers/ili9341.py`
+- **.reset_cpy()** (3 connections) — `hardware/Drivers/ili9341.py`
+- **.reset_mpy()** (3 connections) — `hardware/Drivers/ili9341.py`
+- **.display_off()** (2 connections) — `hardware/Drivers/ili9341.py`
+- **Enters or exits sleep mode. Args: enable (bool): True (default)=Enter sleep…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Clear display. Args: color (Optional int): RGB565 color value (Default: 0 =…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Perform reset: Low=initialization, High=normal operation. Notes: CircuitPython…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Initialize OLED. Args: spi (Class Spi): SPI interface for OLED cs (Class Pin):…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Perform reset: Low=initialization, High=normal operation. Notes: MicroPython…** (1 connections) — `hardware/Drivers/ili9341.py`
 
 ## Relationships
 
-- [Community 112](Community_112) (1 shared connections)
-- [Community 116](Community_116) (1 shared connections)
-- [Community 113](Community_113) (1 shared connections)
+- [Community 22](Community_22) (7 shared connections)
+- [Community 23](Community_23) (1 shared connections)
 
 ## Source Files
 
-- `AGENTS.md`
+- `hardware/Drivers/ili9341.py`
 
 ## Audit Trail
 
-- EXTRACTED: 8 (80%)
-- INFERRED: 2 (20%)
+- EXTRACTED: 19 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

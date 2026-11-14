@@ -1,46 +1,40 @@
 # Community 26
 
-> 20 nodes
+> 19 nodes
 
 ## Key Concepts
 
-- **Display** (41 connections) — `hardware/Drivers/ili9341.py`
-- **.invert()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.load_sprite()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.scroll()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.set_scroll()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.write_cmd_cpy()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.write_cmd_mpy()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.write_data_cpy()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.write_data_mpy()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **.display_on()** (1 connections) — `hardware/Drivers/ili9341.py`
-- **object** (1 connections)
-- **Set the height of the top and bottom scroll margins. Args: top (int): Height of…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Write command to OLED (MicroPython). Args: command (byte): ILI9341 command…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Write command to OLED (CircuitPython). Args: command (byte): ILI9341 command…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Write data to OLED (MicroPython). Args: data (bytes): Data to transmit.** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Write data to OLED (CircuitPython). Args: data (bytes): Data to transmit.** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Serial interface for 16-bit color (5-6-5 RGB) IL9341 display. Note: All…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Enables or disables inversion of display colors. Args: enable (Optional bool):…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Load sprite image. Args: path (string): Image file path. w (int): Width of…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Scroll display vertically. Args: y (int): Number of pixels to scroll display.** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Security Policy** (12 connections) — `SECURITY.md`
+- **What Should Be Reported** (7 connections) — `SECURITY.md`
+- **SECURITY.md** (1 connections) — `SECURITY.md`
+- **Authentication** (1 connections) — `SECURITY.md`
+- **Authorization** (1 connections) — `SECURITY.md`
+- **CI/CD Security** (1 connections) — `SECURITY.md`
+- **Data Security** (1 connections) — `SECURITY.md`
+- **Device Security** (1 connections) — `SECURITY.md`
+- **Emergency and Safety Workflows** (1 connections) — `SECURITY.md`
+- **Infrastructure and CI/CD** (1 connections) — `SECURITY.md`
+- **Out of Scope** (1 connections) — `SECURITY.md`
+- **Reporting a Vulnerability** (1 connections) — `SECURITY.md`
+- **Responsible Disclosure** (1 connections) — `SECURITY.md`
+- **Security Practices** (1 connections) — `SECURITY.md`
+- **Security Response Process** (1 connections) — `SECURITY.md`
+- **Security Scope** (1 connections) — `SECURITY.md`
+- **Security Severity** (1 connections) — `SECURITY.md`
+- **Supported Versions** (1 connections) — `SECURITY.md`
+- **SWAAS — Smart Wearable Assistance & Alert System** (1 connections) — `SECURITY.md`
 
 ## Relationships
 
-- [Community 27](Community_27) (10 shared connections)
-- [Community 61](Community_61) (7 shared connections)
-- [Community 79](Community_79) (5 shared connections)
-- [Community 86](Community_86) (4 shared connections)
-- [Community 99](Community_99) (3 shared connections)
-- [Community 50](Community_50) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `hardware/Drivers/ili9341.py`
+- `SECURITY.md`
 
 ## Audit Trail
 
-- EXTRACTED: 49 (100%)
+- EXTRACTED: 18 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,43 +1,50 @@
 # Community 11
 
-> 14 nodes
+> 17 nodes
 
 ## Key Concepts
 
-- **dependencies** (15 connections) — `frontend/package.json`
-- **maplibre-gl** (3 connections) — `frontend/package.json`
-- **typewriter-effect** (3 connections) — `frontend/package.json`
-- **@zxing/browser** (3 connections) — `frontend/package.json`
-- **class-variance-authority@^0.7.1** (2 connections) — `frontend/package.json`
-- **daisyui@^5.7.50** (2 connections) — `frontend/package.json`
-- **maplibre-gl@^6.14.0** (2 connections) — `frontend/package.json`
-- **react@^19.3.0** (2 connections) — `frontend/package.json`
-- **react-icons@^5.7.0** (2 connections) — `frontend/package.json`
-- **react-router-dom@^7.18.4** (2 connections) — `frontend/package.json`
-- **typewriter-effect@^2.22.0** (2 connections) — `frontend/package.json`
-- **@zxing/browser@^0.1.5** (2 connections) — `frontend/package.json`
-- **class-variance-authority** (2 connections) — `frontend/package.json`
-- **daisyui** (2 connections) — `frontend/package.json`
+- **app.js** (24 connections) — `backend/app.js`
+- **socketManager.js** (9 connections) — `backend/realtime/socketManager.js`
+- **broadcast()** (2 connections) — `backend/realtime/socketManager.js`
+- **initWebSocket()** (2 connections) — `backend/realtime/socketManager.js`
+- **errorHandler.js** (2 connections) — `backend/middleware/errorHandler.js`
+- **notFoundHandler.js** (2 connections) — `backend/middleware/notFoundHandler.js`
+- **apiLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
+- **clients** (2 connections) — `backend/realtime/socketManager.js`
+- **origin()** (1 connections) — `backend/app.js`
+- **errorHandler()** (1 connections) — `backend/middleware/errorHandler.js`
+- **notFoundHandler()** (1 connections) — `backend/middleware/notFoundHandler.js`
+- **http** (1 connections) — `http`
+- **cors** (1 connections) — `backend/app.js`
+- **express** (1 connections) — `backend/app.js`
+- **helmet** (1 connections) — `backend/app.js`
+- **passport** (1 connections) — `backend/app.js`
+- **{ WebSocketServer }** (1 connections) — `backend/realtime/socketManager.js`
 
 ## Relationships
 
-- [Community 19](Community_19) (9 shared connections)
-- [Community 59](Community_59) (2 shared connections)
-- [Community 8](Community_8) (2 shared connections)
-- [Community 118](Community_118) (1 shared connections)
-- [Community 113](Community_113) (1 shared connections)
-- [Community 18](Community_18) (1 shared connections)
-- [Community 122](Community_122) (1 shared connections)
-- [Community 0](Community_0) (1 shared connections)
+- [Community 8](Community_8) (6 shared connections)
+- [Community 31](Community_31) (5 shared connections)
+- [Community 7](Community_7) (3 shared connections)
+- [Community 28](Community_28) (1 shared connections)
+- [Community 14](Community_14) (1 shared connections)
+- [Community 19](Community_19) (1 shared connections)
+- [Community 27](Community_27) (1 shared connections)
 
 ## Source Files
 
-- `frontend/package.json`
+- `backend/app.js`
+- `backend/middleware/errorHandler.js`
+- `backend/middleware/notFoundHandler.js`
+- `backend/middleware/rateLimiter.js`
+- `backend/realtime/socketManager.js`
+- `http`
 
 ## Audit Trail
 
-- EXTRACTED: 31 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 34 (94%)
+- INFERRED: 2 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

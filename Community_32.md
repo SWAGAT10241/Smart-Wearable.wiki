@@ -1,54 +1,36 @@
 # Community 32
 
-> 17 nodes
+> 15 nodes
 
 ## Key Concepts
 
-- **time** (15 connections)
-- **machine** (14 connections)
-- **mpu6050.py** (6 connections) — `hardware/Drivers/mpu6050.py`
-- **sx1278.py** (4 connections) — `hardware/Drivers/sx1278.py`
-- **max30100_micropython.py** (3 connections) — `hardware/Drivers/max30100_micropython.py`
-- **dht22_code.py** (3 connections) — `hardware/Test/dht22_code.py`
-- **mpu6050code.py** (3 connections) — `hardware/Test/mpu6050code.py`
-- **spo2_sensor.py** (3 connections) — `hardware/Test/spo2_sensor.py`
-- **spo2_sensor_new.py** (3 connections) — `hardware/Test/spo2_sensor_new.py`
-- **test_forO2.py** (3 connections) — `hardware/Test/test_forO2.py`
-- **buzzer_new.py** (2 connections) — `hardware/Test/buzzer_new.py`
-- **I2C_Scanner.py** (2 connections) — `hardware/Test/I2C_Scanner.py`
-- **led.py** (2 connections) — `hardware/Test/led.py`
-- **neo_6m.py** (2 connections) — `hardware/Test/neo_6m.py`
-- **MPU6050 driver for MicroPython (ESP32-S3) Configured for I2C(0) per TrailGuard…** (1 connections) — `hardware/Drivers/mpu6050.py`
-- **SX1278 (Ra-02) LoRa driver for MicroPython (ESP32-S3) SPI-based. Supports basic…** (1 connections) — `hardware/Drivers/sx1278.py`
-- **struct** (1 connections)
+- **MPU6050** (9 connections) — `hardware/Drivers/mpu6050.py`
+- **.read_all()** (5 connections) — `hardware/Drivers/mpu6050.py`
+- **.read_accel()** (4 connections) — `hardware/Drivers/mpu6050.py`
+- **.read_temp()** (4 connections) — `hardware/Drivers/mpu6050.py`
+- **.__init__()** (3 connections) — `hardware/Drivers/mpu6050.py`
+- **.read_accel_magnitude()** (3 connections) — `hardware/Drivers/mpu6050.py`
+- **.read_gyro()** (3 connections) — `hardware/Drivers/mpu6050.py`
+- **._init_sensor()** (2 connections) — `hardware/Drivers/mpu6050.py`
+- **._read_word()** (2 connections) — `hardware/Drivers/mpu6050.py`
+- **I2C** (1 connections)
+- **Returns (ax, ay, az) in g.** (1 connections) — `hardware/Drivers/mpu6050.py`
+- **Returns (gx, gy, gz) in deg/s.** (1 connections) — `hardware/Drivers/mpu6050.py`
+- **Returns temperature in Celsius.** (1 connections) — `hardware/Drivers/mpu6050.py`
+- **Returns total acceleration magnitude in g — useful for fall/impact detection.** (1 connections) — `hardware/Drivers/mpu6050.py`
+- **Returns a dict with accel, gyro, and temp in one call.** (1 connections) — `hardware/Drivers/mpu6050.py`
 
 ## Relationships
 
-- [Community 50](Community_50) (5 shared connections)
-- [Community 128](Community_128) (3 shared connections)
-- [Community 62](Community_62) (1 shared connections)
-- [Community 20](Community_20) (1 shared connections)
-- [Community 33](Community_33) (1 shared connections)
-- [Community 1](Community_1) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
 
 ## Source Files
 
-- `hardware/Drivers/max30100_micropython.py`
 - `hardware/Drivers/mpu6050.py`
-- `hardware/Drivers/sx1278.py`
-- `hardware/Test/I2C_Scanner.py`
-- `hardware/Test/buzzer_new.py`
-- `hardware/Test/dht22_code.py`
-- `hardware/Test/led.py`
-- `hardware/Test/mpu6050code.py`
-- `hardware/Test/neo_6m.py`
-- `hardware/Test/spo2_sensor.py`
-- `hardware/Test/spo2_sensor_new.py`
-- `hardware/Test/test_forO2.py`
 
 ## Audit Trail
 
-- EXTRACTED: 40 (100%)
+- EXTRACTED: 21 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

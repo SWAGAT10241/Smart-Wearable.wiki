@@ -1,43 +1,40 @@
 # Community 31
 
-> 19 nodes
+> 11 nodes
 
 ## Key Concepts
 
-- **emergencySessionApi.test.js** (23 connections) — `backend/tests/emergencySessionApi.test.js`
-- **crypto** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockAuditLogCreate** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockAuditLogFind** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockBroadcastEmergencyEvent** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockCurrentUser** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockDeviceFindOne** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockEmergencySessionCreate** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockEmergencySessionFind** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockEmergencySessionFindOne** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockEnvironmentFind** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockFallFind** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockLocationFind** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockRiskAssessmentCreate** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockUserFindById** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockVitalsFind** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mockWebSocketTicketCreate** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **mongoose** (1 connections) — `backend/tests/emergencySessionApi.test.js`
-- **request** (1 connections) — `backend/tests/emergencySessionApi.test.js`
+- **server.js** (9 connections) — `backend/server.js`
+- **backend/config/env.js** (7 connections) — `backend/config/env.js`
+- **app** (4 connections) — `backend/app.js`
+- **db.js** (4 connections) — `backend/config/db.js`
+- **connectDB()** (1 connections) — `backend/config/db.js`
+- **mongoose** (1 connections) — `backend/config/db.js`
+- **clientUrls** (1 connections) — `backend/config/env.js`
+- **config** (1 connections) — `backend/config/env.js`
+- **http** (1 connections) — `backend/server.js`
+- **server** (1 connections) — `backend/server.js`
+- **ref_http** (1 connections)
 
 ## Relationships
 
-- [Community 10](Community_10) (2 shared connections)
-- [Community 91](Community_91) (1 shared connections)
-- [Community 42](Community_42) (1 shared connections)
-- [Community 39](Community_39) (1 shared connections)
+- [Community 11](Community_11) (5 shared connections)
+- [Community 8](Community_8) (2 shared connections)
+- [Community 14](Community_14) (1 shared connections)
+- [Community 19](Community_19) (1 shared connections)
+- [Community 47](Community_47) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
 
 ## Source Files
 
-- `backend/tests/emergencySessionApi.test.js`
+- `backend/app.js`
+- `backend/config/db.js`
+- `backend/config/env.js`
+- `backend/server.js`
 
 ## Audit Trail
 
-- EXTRACTED: 23 (100%)
+- EXTRACTED: 21 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

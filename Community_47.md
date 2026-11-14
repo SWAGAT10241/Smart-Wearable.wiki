@@ -1,47 +1,44 @@
 # Community 47
 
-> 28 nodes
+> 11 nodes
 
 ## Key Concepts
 
-- **steps** (6 connections) — `.github/workflows/wiki-sync.yml`
-- **wiki-sync.yml** (5 connections) — `.github/workflows/wiki-sync.yml`
-- **sync-wiki** (5 connections) — `.github/workflows/wiki-sync.yml`
-- **with** (5 connections) — `.github/workflows/wiki-sync.yml`
-- **concurrency** (3 connections) — `.github/workflows/wiki-sync.yml`
-- **on** (3 connections) — `.github/workflows/wiki-sync.yml`
-- **push** (3 connections) — `.github/workflows/wiki-sync.yml`
-- **jobs** (2 connections) — `.github/workflows/wiki-sync.yml`
-- **permissions** (2 connections) — `.github/workflows/wiki-sync.yml`
-- **contents** (2 connections) — `.github/workflows/wiki-sync.yml`
-- **env** (2 connections) — `.github/workflows/wiki-sync.yml`
-- **permissions** (2 connections) — `.github/workflows/wiki-sync.yml`
-- **cancel-in-progress** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **group** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **GITHUB_TOKEN** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **name** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **workflow_dispatch** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **branches** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **paths** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **name** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **run** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **uses** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **name** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **runs-on** (1 connections) — `.github/workflows/wiki-sync.yml`
-- **fetch-depth** (1 connections) — `.github/workflows/wiki-sync.yml`
-- *... and 3 more nodes in this community*
+- **mongoose** (12 connections) — `backend/package.json`
+- **Device.js** (5 connections) — `backend/models/Device.js`
+- **VitalsReading.js** (5 connections) — `backend/models/VitalsReading.js`
+- **PhoneOtp.js** (3 connections) — `backend/models/PhoneOtp.js`
+- **mongoose@^9.11.4** (2 connections) — `backend/package.json`
+- **deviceSchema** (1 connections) — `backend/models/Device.js`
+- **mongoose** (1 connections) — `backend/models/Device.js`
+- **mongoose** (1 connections) — `backend/models/PhoneOtp.js`
+- **phoneOtpSchema** (1 connections) — `backend/models/PhoneOtp.js`
+- **mongoose** (1 connections) — `backend/models/VitalsReading.js`
+- **vitalsReadingSchema** (1 connections) — `backend/models/VitalsReading.js`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Community 39](Community_39) (2 shared connections)
+- [Community 50](Community_50) (2 shared connections)
+- [Community 7](Community_7) (2 shared connections)
+- [Community 31](Community_31) (1 shared connections)
+- [Community 51](Community_51) (1 shared connections)
+- [Community 76](Community_76) (1 shared connections)
+- [Community 52](Community_52) (1 shared connections)
+- [Community 28](Community_28) (1 shared connections)
+- [Community 27](Community_27) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
 
 ## Source Files
 
-- `.github/workflows/wiki-sync.yml`
+- `backend/models/Device.js`
+- `backend/models/PhoneOtp.js`
+- `backend/models/VitalsReading.js`
+- `backend/package.json`
 
 ## Audit Trail
 
-- EXTRACTED: 28 (100%)
+- EXTRACTED: 23 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

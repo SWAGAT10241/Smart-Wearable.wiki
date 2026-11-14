@@ -1,72 +1,70 @@
 # Community 0
 
-> 82 nodes
+> 111 nodes
 
 ## Key Concepts
 
-- **LiveDataContext.jsx** (34 connections) — `frontend/src/context/LiveDataContext.jsx`
-- **PairDevicePanel.jsx** (28 connections) — `frontend/src/components/PairDevicePanel.jsx`
-- **telemetryProtocol.js** (20 connections) — `frontend/src/lib/telemetryProtocol.js`
-- **devicePairing.js** (16 connections) — `frontend/src/lib/devicePairing.js`
-- **PairDevicePanel()** (15 connections) — `frontend/src/components/PairDevicePanel.jsx`
-- **LiveDataProvider()** (14 connections) — `frontend/src/context/LiveDataContext.jsx`
-- **vitest** (13 connections) — `frontend/package.json`
-- **subscribeToTelemetry()** (11 connections) — `frontend/src/lib/telemetryBleClient.js`
-- **bleConnection.js** (11 connections) — `frontend/src/lib/bleConnection.js`
-- **parseTelemetryFrame()** (10 connections) — `frontend/src/lib/telemetryProtocol.js`
-- **frontend/src/config/env.js** (10 connections) — `frontend/src/config/env.js`
-- **devicePairing.test.js** (10 connections) — `frontend/test/devicePairing.test.js`
-- **telemetryBleClient.js** (9 connections) — `frontend/src/lib/telemetryBleClient.js`
-- **bleConnection.test.js** (9 connections) — `frontend/test/bleConnection.test.js`
-- **telemetryProtocol.test.js** (9 connections) — `frontend/test/telemetryProtocol.test.js`
-- **webSocketAuth.test.jsx** (9 connections) — `frontend/test/webSocketAuth.test.jsx`
-- **TelemetrySequenceTracker** (8 connections) — `frontend/src/lib/telemetryProtocol.js`
-- **BleAuthorizationError** (7 connections) — `frontend/src/lib/bleConnection.js`
-- **isBleAuthorizationFailure()** (6 connections) — `frontend/src/lib/bleConnection.js`
-- **withBleTimeout()** (6 connections) — `frontend/src/lib/bleConnection.js`
-- **parseAuthorizationChallenge()** (6 connections) — `frontend/src/lib/devicePairing.js`
-- **parseDeviceStatus()** (6 connections) — `frontend/src/lib/devicePairing.js`
-- **serializeAuthorizationReceipt()** (6 connections) — `frontend/src/lib/devicePairing.js`
-- **reject()** (6 connections) — `frontend/src/lib/telemetryProtocol.js`
-- **telemetryBleClient.test.js** (6 connections) — `frontend/test/telemetryBleClient.test.js`
-- *... and 57 more nodes in this community*
+- **react** (45 connections) — `mobile/package.json`
+- **useAppTheme()** (29 connections) — `mobile/src/theme/theme.js`
+- **AppNavigator.js** (28 connections) — `mobile/src/navigation/AppNavigator.js`
+- **DashboardScreen.js** (20 connections) — `mobile/src/screens/DashboardScreen.js`
+- **react-native** (19 connections) — `mobile/package.json`
+- **theme.js** (18 connections) — `mobile/src/theme/theme.js`
+- **AuthContext.js** (17 connections) — `mobile/src/context/AuthContext.js`
+- **LiveDataContext.js** (17 connections) — `mobile/src/context/LiveDataContext.js`
+- **mobile/src/lib/apiClient.js** (17 connections) — `mobile/src/lib/apiClient.js`
+- **HistoryScreen.js** (17 connections) — `mobile/src/screens/HistoryScreen.js`
+- **SettingsScreen.js** (16 connections) — `mobile/src/screens/SettingsScreen.js`
+- **useAuth()** (15 connections) — `mobile/src/context/AuthContext.js`
+- **App.js** (14 connections) — `mobile/App.js`
+- **AlertsScreen.js** (14 connections) — `mobile/src/screens/AlertsScreen.js`
+- **DeviceContext.js** (13 connections) — `mobile/src/context/DeviceContext.js`
+- **LiveMapScreen.js** (13 connections) — `mobile/src/screens/LiveMapScreen.js`
+- **AppHeader()** (12 connections) — `mobile/src/components/AppHeader.js`
+- **AuthProvider()** (11 connections) — `mobile/src/context/AuthContext.js`
+- **AppHeader.js** (11 connections) — `mobile/src/components/AppHeader.js`
+- **SettingsScreen()** (10 connections) — `mobile/src/screens/SettingsScreen.js`
+- **LoginScreen.js** (10 connections) — `mobile/src/screens/LoginScreen.js`
+- **RegisterScreen.js** (10 connections) — `mobile/src/screens/RegisterScreen.js`
+- **react-native-safe-area-context** (10 connections) — `mobile/package.json`
+- **useLiveData()** (9 connections) — `mobile/src/context/LiveDataContext.js`
+- **DashboardScreen()** (9 connections) — `mobile/src/screens/DashboardScreen.js`
+- *... and 86 more nodes in this community*
 
 ## Relationships
 
-- [Community 41](Community_41) (8 shared connections)
-- [Community 13](Community_13) (6 shared connections)
-- [Community 45](Community_45) (5 shared connections)
-- [Community 8](Community_8) (4 shared connections)
-- [Community 113](Community_113) (4 shared connections)
-- [Community 34](Community_34) (2 shared connections)
-- [Community 11](Community_11) (1 shared connections)
-- [Community 19](Community_19) (1 shared connections)
-- [Community 35](Community_35) (1 shared connections)
-- [Community 3](Community_3) (1 shared connections)
+- [Community 12](Community_12) (17 shared connections)
+- [Community 5](Community_5) (12 shared connections)
+- [Community 4](Community_4) (6 shared connections)
+- [Community 1](Community_1) (1 shared connections)
 
 ## Source Files
 
-- `@zxing/browser`
-- `frontend/package.json`
-- `frontend/src/components/PairDevicePanel.jsx`
-- `frontend/src/config/env.js`
-- `frontend/src/context/LiveDataContext.jsx`
-- `frontend/src/lib/apiClient.js`
-- `frontend/src/lib/bleConnection.js`
-- `frontend/src/lib/devicePairing.js`
-- `frontend/src/lib/telemetryBleClient.js`
-- `frontend/src/lib/telemetryProtocol.js`
-- `frontend/test/App.test.jsx`
-- `frontend/test/bleConnection.test.js`
-- `frontend/test/devicePairing.test.js`
-- `frontend/test/telemetryBleClient.test.js`
-- `frontend/test/telemetryProtocol.test.js`
-- `frontend/test/webSocketAuth.test.jsx`
+- `mobile/App.js`
+- `mobile/package.json`
+- `mobile/src/components/ActivityCard.js`
+- `mobile/src/components/AlertCard.js`
+- `mobile/src/components/AppHeader.js`
+- `mobile/src/components/BottomTabBar.js`
+- `mobile/src/components/DeviceCard.js`
+- `mobile/src/components/FallAlertModal.js`
+- `mobile/src/components/SectionCard.js`
+- `mobile/src/components/StatCard.js`
+- `mobile/src/config/env.js`
+- `mobile/src/context/AuthContext.js`
+- `mobile/src/context/DeviceContext.js`
+- `mobile/src/context/LiveDataContext.js`
+- `mobile/src/lib/apiClient.js`
+- `mobile/src/lib/storage.js`
+- `mobile/src/navigation/AppNavigator.js`
+- `mobile/src/screens/AlertsScreen.js`
+- `mobile/src/screens/CompleteProfileScreen.js`
+- `mobile/src/screens/DashboardScreen.js`
 
 ## Audit Trail
 
-- EXTRACTED: 216 (99%)
-- INFERRED: 3 (1%)
+- EXTRACTED: 347 (99%)
+- INFERRED: 5 (1%)
 - AMBIGUOUS: 0 (0%)
 
 ---

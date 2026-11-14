@@ -1,69 +1,47 @@
 # Community 10
 
-> 34 nodes
+> 38 nodes
 
 ## Key Concepts
 
-- **mongoose** (29 connections) — `backend/package.json`
-- **ref_crypto** (17 connections)
-- **EmergencySession.js** (10 connections) — `backend/models/EmergencySession.js`
-- **securityHardening.test.js** (9 connections) — `backend/tests/securityHardening.test.js`
-- **AuditLog.js** (8 connections) — `backend/models/AuditLog.js`
-- **EnvironmentReading.js** (7 connections) — `backend/models/EnvironmentReading.js`
-- **FallEvent.js** (7 connections) — `backend/models/FallEvent.js`
-- **LocationReading.js** (7 connections) — `backend/models/LocationReading.js`
-- **RiskAssessment.js** (7 connections) — `backend/models/RiskAssessment.js`
-- **VitalsReading.js** (7 connections) — `backend/models/VitalsReading.js`
-- **emergencyModels.test.js** (7 connections) — `backend/tests/emergencyModels.test.js`
-- **PhoneOtp.js** (3 connections) — `backend/models/PhoneOtp.js`
-- **validate()** (2 connections) — `backend/middleware/validate.js`
-- **validate.js** (2 connections) — `backend/middleware/validate.js`
-- **auditLogSchema** (1 connections) — `backend/models/AuditLog.js`
-- **crypto** (1 connections) — `backend/models/AuditLog.js`
-- **mongoose** (1 connections) — `backend/models/AuditLog.js`
-- **crypto** (1 connections) — `backend/models/EmergencySession.js`
-- **emergencySessionSchema** (1 connections) — `backend/models/EmergencySession.js`
-- **mongoose** (1 connections) — `backend/models/EmergencySession.js`
-- **environmentReadingSchema** (1 connections) — `backend/models/EnvironmentReading.js`
-- **mongoose** (1 connections) — `backend/models/EnvironmentReading.js`
-- **fallEventSchema** (1 connections) — `backend/models/FallEvent.js`
-- **mongoose** (1 connections) — `backend/models/FallEvent.js`
-- **locationReadingSchema** (1 connections) — `backend/models/LocationReading.js`
-- *... and 9 more nodes in this community*
+- **with** (6 connections) — `.github/workflows/security.yml`
+- **security.yml** (5 connections) — `.github/workflows/security.yml`
+- **steps** (5 connections) — `.github/workflows/security.yml`
+- **steps** (5 connections) — `.github/workflows/security.yml`
+- **backend-audit** (5 connections) — `.github/workflows/security.yml`
+- **frontend-audit** (5 connections) — `.github/workflows/security.yml`
+- **mobile-audit** (5 connections) — `.github/workflows/security.yml`
+- **steps** (5 connections) — `.github/workflows/security.yml`
+- **run** (4 connections) — `.github/workflows/security.yml`
+- **jobs** (4 connections) — `.github/workflows/security.yml`
+- **on** (4 connections) — `.github/workflows/security.yml`
+- **concurrency** (3 connections) — `.github/workflows/security.yml`
+- **name** (3 connections) — `.github/workflows/security.yml`
+- **run** (3 connections) — `.github/workflows/security.yml`
+- **uses** (3 connections) — `.github/workflows/security.yml`
+- **defaults** (2 connections) — `.github/workflows/security.yml`
+- **defaults** (2 connections) — `.github/workflows/security.yml`
+- **defaults** (2 connections) — `.github/workflows/security.yml`
+- **pull_request** (2 connections) — `.github/workflows/security.yml`
+- **push** (2 connections) — `.github/workflows/security.yml`
+- **permissions** (2 connections) — `.github/workflows/security.yml`
+- **name** (1 connections) — `.github/workflows/security.yml`
+- **runs-on** (1 connections) — `.github/workflows/security.yml`
+- **cancel-in-progress** (1 connections) — `.github/workflows/security.yml`
+- **group** (1 connections) — `.github/workflows/security.yml`
+- *... and 13 more nodes in this community*
 
 ## Relationships
 
-- [Community 109](Community_109) (10 shared connections)
-- [Community 24](Community_24) (7 shared connections)
-- [Community 73](Community_73) (5 shared connections)
-- [Community 64](Community_64) (4 shared connections)
-- [Community 68](Community_68) (4 shared connections)
-- [Community 44](Community_44) (4 shared connections)
-- [Community 7](Community_7) (2 shared connections)
-- [Community 46](Community_46) (2 shared connections)
-- [Community 78](Community_78) (2 shared connections)
-- [Community 31](Community_31) (2 shared connections)
-- [Community 15](Community_15) (2 shared connections)
-- [Community 4](Community_4) (2 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `backend/middleware/validate.js`
-- `backend/models/AuditLog.js`
-- `backend/models/EmergencySession.js`
-- `backend/models/EnvironmentReading.js`
-- `backend/models/FallEvent.js`
-- `backend/models/LocationReading.js`
-- `backend/models/PhoneOtp.js`
-- `backend/models/RiskAssessment.js`
-- `backend/models/VitalsReading.js`
-- `backend/package.json`
-- `backend/tests/emergencyModels.test.js`
-- `backend/tests/securityHardening.test.js`
+- `.github/workflows/security.yml`
 
 ## Audit Trail
 
-- EXTRACTED: 98 (100%)
+- EXTRACTED: 47 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

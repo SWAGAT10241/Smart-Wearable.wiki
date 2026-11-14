@@ -1,26 +1,22 @@
 # Community 119
 
-> 5 nodes
+> 1 nodes
 
 ## Key Concepts
 
-- **3. Device identity, lifecycle, and ownership** (5 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Identity and credential** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Lifecycle** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Ownership policy** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **Secure pairing decision and flow** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **Unispace12x24.c** (0 connections) — `hardware/Drivers/Unispace12x24.c`
 
 ## Relationships
 
-- [Community 75](Community_75) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docs/architecture/day-3-device-and-api-architecture.md`
+- `hardware/Drivers/Unispace12x24.c`
 
 ## Audit Trail
 
-- EXTRACTED: 5 (100%)
+- EXTRACTED: 0 (0%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

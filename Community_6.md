@@ -1,28 +1,39 @@
 # Community 6
 
-> 11 nodes
+> 44 nodes
 
 ## Key Concepts
 
-- **jobs** (6 connections) — `.github/workflows/ci.yml`
+- **with** (8 connections) — `.github/workflows/ci.yml`
+- **steps** (7 connections) — `.github/workflows/ci.yml`
 - **ci.yml** (5 connections) — `.github/workflows/ci.yml`
+- **steps** (5 connections) — `.github/workflows/ci.yml`
+- **steps** (5 connections) — `.github/workflows/ci.yml`
+- **jobs** (5 connections) — `.github/workflows/ci.yml`
+- **backend** (5 connections) — `.github/workflows/ci.yml`
+- **frontend** (5 connections) — `.github/workflows/ci.yml`
+- **mobile** (5 connections) — `.github/workflows/ci.yml`
+- **steps** (5 connections) — `.github/workflows/ci.yml`
+- **run** (4 connections) — `.github/workflows/ci.yml`
 - **hardware** (4 connections) — `.github/workflows/ci.yml`
+- **name** (4 connections) — `.github/workflows/ci.yml`
+- **run** (4 connections) — `.github/workflows/ci.yml`
+- **uses** (4 connections) — `.github/workflows/ci.yml`
 - **concurrency** (3 connections) — `.github/workflows/ci.yml`
+- **on** (3 connections) — `.github/workflows/ci.yml`
+- **defaults** (2 connections) — `.github/workflows/ci.yml`
+- **defaults** (2 connections) — `.github/workflows/ci.yml`
+- **defaults** (2 connections) — `.github/workflows/ci.yml`
+- **pull_request** (2 connections) — `.github/workflows/ci.yml`
+- **push** (2 connections) — `.github/workflows/ci.yml`
 - **permissions** (2 connections) — `.github/workflows/ci.yml`
-- **cancel-in-progress** (1 connections) — `.github/workflows/ci.yml`
-- **group** (1 connections) — `.github/workflows/ci.yml`
 - **name** (1 connections) — `.github/workflows/ci.yml`
 - **runs-on** (1 connections) — `.github/workflows/ci.yml`
-- **name** (1 connections) — `.github/workflows/ci.yml`
-- **contents** (1 connections) — `.github/workflows/ci.yml`
+- *... and 19 more nodes in this community*
 
 ## Relationships
 
-- [Community 81](Community_81) (2 shared connections)
-- [Community 103](Community_103) (1 shared connections)
-- [Community 108](Community_108) (1 shared connections)
-- [Community 107](Community_107) (1 shared connections)
-- [Community 98](Community_98) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
@@ -30,7 +41,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 16 (100%)
+- EXTRACTED: 57 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

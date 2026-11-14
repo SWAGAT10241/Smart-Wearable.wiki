@@ -1,39 +1,39 @@
 # react
 
-> God node · 66 connections · `frontend/package.json`
+> God node · 45 connections · `mobile/package.json`
 
-**Community:** [Community 113](Community_113)
+**Community:** [Community 0](Community_0)
 
 ## Connections by Relation
 
 ### declares
-- react@^19.3.0 `EXTRACTED`
+- react@19.2.3 `EXTRACTED`
 
 ### imports
-- frontend/package.json `EXTRACTED`
+- mobile/package.json `EXTRACTED`
 
 ### imports_from
-- Icons.js `EXTRACTED`
-- LiveDataContext.jsx `EXTRACTED`
-- AppNavigator.js `EXTRACTED`
-- PairDevicePanel.jsx `EXTRACTED`
-- DashboardScreen.js `EXTRACTED`
-- HistoryScreen.js `EXTRACTED`
 - Dashboard.jsx `EXTRACTED`
-- SettingsScreen.js `EXTRACTED`
-- AuthContext.jsx `EXTRACTED`
+- AppNavigator.js `EXTRACTED`
 - Settings.jsx `EXTRACTED`
-- AuthContext.js `EXTRACTED`
-- frontend/src/hooks/useDashboardData.js `EXTRACTED`
-- History.jsx `EXTRACTED`
-- LiveMapScreen.js `EXTRACTED`
+- DashboardScreen.js `EXTRACTED`
+- AuthContext.jsx `EXTRACTED`
 - Login.jsx `EXTRACTED`
-- LiveDataContext.js `EXTRACTED`
-- DeviceContext.jsx `EXTRACTED`
-- About.jsx `EXTRACTED`
 - Register.jsx `EXTRACTED`
-- AppHeader.js `EXTRACTED`
-- *…and 44 more `imports_from` connection(s) not listed (lowest-degree first to go)*
+- AuthContext.js `EXTRACTED`
+- LiveDataContext.js `EXTRACTED`
+- HistoryScreen.js `EXTRACTED`
+- DeviceContext.jsx `EXTRACTED`
+- SettingsScreen.js `EXTRACTED`
+- useDashboardData.js `EXTRACTED`
+- History.jsx `EXTRACTED`
+- StatCard.jsx `EXTRACTED`
+- App.js `EXTRACTED`
+- AlertsScreen.js `EXTRACTED`
+- DeviceContext.js `EXTRACTED`
+- LiveMapScreen.js `EXTRACTED`
+- LiveDataContext.jsx `EXTRACTED`
+- *…and 23 more `imports_from` connection(s) not listed (lowest-degree first to go)*
 
 ---
 

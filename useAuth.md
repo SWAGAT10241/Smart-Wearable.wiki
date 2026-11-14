@@ -1,21 +1,20 @@
 # useAuth()
 
-> God node · 21 connections · `frontend/src/context/AuthContext.jsx`
+> God node · 19 connections · `frontend/src/context/AuthContext.jsx`
 
-**Community:** [Community 8](Community_8)
+**Community:** [Community 12](Community_12)
 
 ## Connections by Relation
 
 ### calls
-- Dashboard() `EXTRACTED`
+- [Dashboard()](Dashboard) `EXTRACTED`
 - Settings() `EXTRACTED`
 - Login() `EXTRACTED`
 - Register() `EXTRACTED`
-- CompleteProfile() `EXTRACTED`
 - FallAlertModal() `EXTRACTED`
+- CompleteProfile() `EXTRACTED`
 - OAuthSuccess() `EXTRACTED`
 - ProtectedRoute() `EXTRACTED`
-- NotFound() `EXTRACTED`
 - ProfileMenu() `EXTRACTED`
 
 ### contains
@@ -28,7 +27,6 @@
 - Register.jsx `EXTRACTED`
 - CompleteProfile.jsx `EXTRACTED`
 - FallAlertModal.jsx `EXTRACTED`
-- NotFound.jsx `EXTRACTED`
 - OAuthSuccess.jsx `EXTRACTED`
 - ProfileMenu.jsx `EXTRACTED`
 - ProtectedRoute.jsx `EXTRACTED`

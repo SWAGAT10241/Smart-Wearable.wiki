@@ -1,41 +1,41 @@
 # Community 25
 
-> 9 nodes
+> 19 nodes
 
 ## Key Concepts
 
-- **rateLimiter.js** (20 connections) — `backend/middleware/rateLimiter.js`
-- **deviceRoutes.js** (10 connections) — `backend/routes/deviceRoutes.js`
-- **deviceManagementRoutes.js** (9 connections) — `backend/routes/deviceManagementRoutes.js`
-- **deviceLimiter** (3 connections) — `backend/middleware/rateLimiter.js`
-- **adminLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
-- **telemetryLimiter** (2 connections) — `backend/middleware/rateLimiter.js`
-- **apiLimiter** (1 connections) — `backend/middleware/rateLimiter.js`
-- **express** (1 connections) — `backend/routes/deviceManagementRoutes.js`
-- **express** (1 connections) — `backend/routes/deviceRoutes.js`
+- **SX1278** (14 connections) — `hardware/Drivers/sx1278.py`
+- **._init_sensor()** (6 connections) — `hardware/Drivers/sx1278.py`
+- **.receive()** (6 connections) — `hardware/Drivers/sx1278.py`
+- **._write_reg()** (6 connections) — `hardware/Drivers/sx1278.py`
+- **._read_reg()** (5 connections) — `hardware/Drivers/sx1278.py`
+- **.send()** (5 connections) — `hardware/Drivers/sx1278.py`
+- **._standby()** (5 connections) — `hardware/Drivers/sx1278.py`
+- **.__init__()** (4 connections) — `hardware/Drivers/sx1278.py`
+- **.rssi()** (3 connections) — `hardware/Drivers/sx1278.py`
+- **._sleep()** (3 connections) — `hardware/Drivers/sx1278.py`
+- **.snr()** (3 connections) — `hardware/Drivers/sx1278.py`
+- **._read_fifo()** (2 connections) — `hardware/Drivers/sx1278.py`
+- **._reset()** (2 connections) — `hardware/Drivers/sx1278.py`
+- **._write_fifo()** (2 connections) — `hardware/Drivers/sx1278.py`
+- **Pin** (1 connections)
+- **Blocking send. Returns True if TX completed, False on timeout.** (1 connections) — `hardware/Drivers/sx1278.py`
+- **Puts radio in continuous RX mode and waits for a packet. timeout_ms=0 blocks…** (1 connections) — `hardware/Drivers/sx1278.py`
+- **Returns RSSI of last received packet, in dBm.** (1 connections) — `hardware/Drivers/sx1278.py`
+- **Returns SNR of last received packet, in dB.** (1 connections) — `hardware/Drivers/sx1278.py`
 
 ## Relationships
 
-- [Community 37](Community_37) (11 shared connections)
-- [Community 110](Community_110) (4 shared connections)
-- [Community 40](Community_40) (3 shared connections)
-- [Community 54](Community_54) (2 shared connections)
-- [Community 39](Community_39) (1 shared connections)
-- [Community 7](Community_7) (1 shared connections)
-- [Community 77](Community_77) (1 shared connections)
-- [Community 71](Community_71) (1 shared connections)
-- [Community 68](Community_68) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
 
 ## Source Files
 
-- `backend/middleware/rateLimiter.js`
-- `backend/routes/deviceManagementRoutes.js`
-- `backend/routes/deviceRoutes.js`
+- `hardware/Drivers/sx1278.py`
 
 ## Audit Trail
 
-- EXTRACTED: 36 (97%)
-- INFERRED: 1 (3%)
+- EXTRACTED: 36 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

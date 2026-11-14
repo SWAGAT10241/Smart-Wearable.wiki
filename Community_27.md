@@ -1,46 +1,54 @@
 # Community 27
 
-> 20 nodes
+> 27 nodes
 
 ## Key Concepts
 
-- **.is_off_grid()** (13 connections) — `hardware/Drivers/ili9341.py`
-- **.block()** (12 connections) — `hardware/Drivers/ili9341.py`
-- **.fill_hrect()** (6 connections) — `hardware/Drivers/ili9341.py`
-- **.draw_letter()** (5 connections) — `hardware/Drivers/ili9341.py`
-- **.fill_rectangle()** (5 connections) — `hardware/Drivers/ili9341.py`
-- **.fill_vrect()** (5 connections) — `hardware/Drivers/ili9341.py`
-- **.draw_image()** (4 connections) — `hardware/Drivers/ili9341.py`
-- **.draw_sprite()** (4 connections) — `hardware/Drivers/ili9341.py`
-- **.draw_text()** (4 connections) — `hardware/Drivers/ili9341.py`
-- **.draw_text8x8()** (4 connections) — `hardware/Drivers/ili9341.py`
-- **Write a block of data to display. Args: x0 (int): Starting X position. y0…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw image from flash. Args: path (string): Image file path. x (int): X…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a letter. Args: x (int): Starting X position. y (int): Starting Y…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a sprite (optimized for horizontal drawing). Args: buf (bytearray): Buffer…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw text. Args: x (int): Starting X position y (int): Starting Y position text…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw text using built-in MicroPython 8x8 bit font. Args: x (int): Starting X…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a filled rectangle (optimized for horizontal drawing). Args: x (int):…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a filled rectangle. Args: x (int): Starting X position. y (int): Starting…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a filled rectangle (optimized for vertical drawing). Args: x (int):…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Check if coordinates extend past display boundaries. Args: xmin (int): Minimum…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **simulate-esp32.js** (17 connections) — `backend/simulate-esp32.js`
+- **webSocketTicketService.js** (9 connections) — `backend/services/webSocketTicketService.js`
+- **random()** (8 connections) — `backend/simulate-esp32.js`
+- **buildTelemetryPacket()** (7 connections) — `backend/simulate-esp32.js`
+- **generateVitals()** (6 connections) — `backend/simulate-esp32.js`
+- **WebSocketTicket.js** (6 connections) — `backend/models/WebSocketTicket.js`
+- **generateLocation()** (5 connections) — `backend/simulate-esp32.js`
+- **randomInt()** (5 connections) — `backend/simulate-esp32.js`
+- **clamp()** (4 connections) — `backend/simulate-esp32.js`
+- **generateEnvironment()** (4 connections) — `backend/simulate-esp32.js`
+- **simulateFall()** (4 connections) — `backend/simulate-esp32.js`
+- **createSignature()** (3 connections) — `backend/simulate-esp32.js`
+- **generateMotion()** (3 connections) — `backend/simulate-esp32.js`
+- **generatePPG()** (3 connections) — `backend/simulate-esp32.js`
+- **simulateLoRa()** (3 connections) — `backend/simulate-esp32.js`
+- **ref_crypto** (3 connections)
+- **sendTelemetry()** (2 connections) — `backend/simulate-esp32.js`
+- **consumeTicket()** (1 connections) — `backend/services/webSocketTicketService.js`
+- **createTicket()** (1 connections) — `backend/services/webSocketTicketService.js`
+- **round()** (1 connections) — `backend/simulate-esp32.js`
+- **mongoose** (1 connections) — `mongoose`
+- **crypto** (1 connections) — `backend/models/WebSocketTicket.js`
+- **mongoose** (1 connections) — `backend/models/WebSocketTicket.js`
+- **webSocketTicketSchema** (1 connections) — `backend/models/WebSocketTicket.js`
+- **crypto** (1 connections) — `backend/services/webSocketTicketService.js`
+- *... and 2 more nodes in this community*
 
 ## Relationships
 
-- [Community 26](Community_26) (10 shared connections)
-- [Community 79](Community_79) (4 shared connections)
-- [Community 99](Community_99) (2 shared connections)
-- [Community 61](Community_61) (1 shared connections)
-- [Community 86](Community_86) (1 shared connections)
+- [Community 47](Community_47) (1 shared connections)
+- [Community 11](Community_11) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 28](Community_28) (1 shared connections)
 
 ## Source Files
 
-- `hardware/Drivers/ili9341.py`
+- `backend/models/WebSocketTicket.js`
+- `backend/services/webSocketTicketService.js`
+- `backend/simulate-esp32.js`
+- `mongoose`
 
 ## Audit Trail
 
-- EXTRACTED: 45 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 48 (91%)
+- INFERRED: 5 (9%)
 - AMBIGUOUS: 0 (0%)
 
 ---

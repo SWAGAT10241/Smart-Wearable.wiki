@@ -1,34 +1,31 @@
 # Community 61
 
-> 12 nodes
+> 10 nodes
 
 ## Key Concepts
 
-- **.clear()** (5 connections) — `hardware/Drivers/ili9341.py`
-- **.sleep()** (5 connections) — `hardware/Drivers/ili9341.py`
-- **.__init__()** (4 connections) — `hardware/Drivers/ili9341.py`
-- **.cleanup()** (3 connections) — `hardware/Drivers/ili9341.py`
-- **.reset_cpy()** (3 connections) — `hardware/Drivers/ili9341.py`
-- **.reset_mpy()** (3 connections) — `hardware/Drivers/ili9341.py`
-- **.display_off()** (2 connections) — `hardware/Drivers/ili9341.py`
-- **Enters or exits sleep mode. Args: enable (bool): True (default)=Enter sleep…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Clear display. Args: color (Optional int): RGB565 color value (Default: 0 =…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Perform reset: Low=initialization, High=normal operation. Notes: CircuitPython…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Initialize OLED. Args: spi (Class Spi): SPI interface for OLED cs (Class Pin):…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Perform reset: Low=initialization, High=normal operation. Notes: MicroPython…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Contributing to SWAAS** (6 connections) — `CONTRIBUTING.md`
+- **🛠️ Development Setup & Prerequisites** (4 connections) — `CONTRIBUTING.md`
+- **CONTRIBUTING.md** (1 connections) — `CONTRIBUTING.md`
+- **1. Clone the repository** (1 connections) — `CONTRIBUTING.md`
+- **2. Install dependencies** (1 connections) — `CONTRIBUTING.md`
+- **3. Run with Docker Compose** (1 connections) — `CONTRIBUTING.md`
+- **🌿 Branching and Commit Guidelines** (1 connections) — `CONTRIBUTING.md`
+- **🔒 Security & Privacy Invariants** (1 connections) — `CONTRIBUTING.md`
+- **🏗️ System Architecture Overview** (1 connections) — `CONTRIBUTING.md`
+- **🧪 Testing and Quality Standards** (1 connections) — `CONTRIBUTING.md`
 
 ## Relationships
 
-- [Community 26](Community_26) (7 shared connections)
-- [Community 27](Community_27) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `hardware/Drivers/ili9341.py`
+- `CONTRIBUTING.md`
 
 ## Audit Trail
 
-- EXTRACTED: 19 (100%)
+- EXTRACTED: 9 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

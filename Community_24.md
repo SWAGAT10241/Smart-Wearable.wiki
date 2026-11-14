@@ -1,59 +1,68 @@
 # Community 24
 
-> 20 nodes
+> 56 nodes
 
 ## Key Concepts
 
-- **User.js** (15 connections) — `backend/models/User.js`
-- **webSocketTicketService.js** (14 connections) — `backend/services/webSocketTicketService.js`
-- **concurrencyGuard.test.js** (9 connections) — `backend/tests/concurrencyGuard.test.js`
-- **WebSocketTicket.js** (8 connections) — `backend/models/WebSocketTicket.js`
-- **webSocketTicketService.test.js** (5 connections) — `backend/tests/webSocketTicketService.test.js`
-- **consumeTicket()** (3 connections) — `backend/services/webSocketTicketService.js`
-- **createTicket()** (2 connections) — `backend/services/webSocketTicketService.js`
-- **Journey 3: Emergency Session Lifecycle & Real-Time Streaming** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
-- **mongoose** (1 connections) — `mongoose`
-- **bcrypt** (1 connections) — `backend/models/User.js`
-- **mongoose** (1 connections) — `backend/models/User.js`
-- **userSchema** (1 connections) — `backend/models/User.js`
-- **crypto** (1 connections) — `backend/models/WebSocketTicket.js`
-- **mongoose** (1 connections) — `backend/models/WebSocketTicket.js`
-- **webSocketTicketSchema** (1 connections) — `backend/models/WebSocketTicket.js`
-- **crypto** (1 connections) — `backend/services/webSocketTicketService.js`
-- **mongoose** (1 connections) — `backend/tests/concurrencyGuard.test.js`
-- **mongoose** (1 connections) — `backend/tests/webSocketTicketService.test.js`
-- **users_swagatsouravdhar_web_development_trailguard_backend_services_websocketticketservice_consumeticket** (1 connections)
-- **users_swagatsouravdhar_web_development_trailguard_backend_services_websocketticketservice_createticket** (1 connections)
+- **MAX30100** (20 connections) — `hardware/Drivers/max30100.py`
+- **machine** (14 connections)
+- **time** (14 connections)
+- **ili9341.py** (10 connections) — `hardware/Drivers/ili9341.py`
+- **max30100.py** (8 connections) — `hardware/Drivers/max30100.py`
+- **mpu6050.py** (6 connections) — `hardware/Drivers/mpu6050.py`
+- **display_code.py** (6 connections) — `hardware/Test/display_code.py`
+- **.__init__()** (4 connections) — `hardware/Drivers/max30100.py`
+- **.set_mode()** (4 connections) — `hardware/Drivers/max30100.py`
+- **sx1278.py** (4 connections) — `hardware/Drivers/sx1278.py`
+- **xglcd_font.py** (4 connections) — `hardware/Drivers/xglcd_font.py`
+- **.set_led_current()** (3 connections) — `hardware/Drivers/max30100.py`
+- **_twos_complement()** (3 connections) — `hardware/Drivers/max30100.py`
+- **max30100_micropython.py** (3 connections) — `hardware/Drivers/max30100_micropython.py`
+- **dht22_code.py** (3 connections) — `hardware/Test/dht22_code.py`
+- **display_new.py** (3 connections) — `hardware/Test/display_new.py`
+- **mpu6050code.py** (3 connections) — `hardware/Test/mpu6050code.py`
+- **spo2_sensor.py** (3 connections) — `hardware/Test/spo2_sensor.py`
+- **spo2_sensor_new.py** (3 connections) — `hardware/Test/spo2_sensor_new.py`
+- **test_forO2.py** (3 connections) — `hardware/Test/test_forO2.py`
+- **color565()** (2 connections) — `hardware/Drivers/ili9341.py`
+- **_get_valid()** (2 connections) — `hardware/Drivers/max30100.py`
+- **.disable_spo2()** (2 connections) — `hardware/Drivers/max30100.py`
+- **.enable_spo2()** (2 connections) — `hardware/Drivers/max30100.py`
+- **.get_temperature()** (2 connections) — `hardware/Drivers/max30100.py`
+- *... and 31 more nodes in this community*
 
 ## Relationships
 
-- [Community 10](Community_10) (7 shared connections)
-- [Community 7](Community_7) (2 shared connections)
-- [Community 109](Community_109) (2 shared connections)
-- [Community 37](Community_37) (1 shared connections)
-- [Community 71](Community_71) (1 shared connections)
-- [Community 106](Community_106) (1 shared connections)
-- [Community 64](Community_64) (1 shared connections)
-- [Community 54](Community_54) (1 shared connections)
-- [Community 58](Community_58) (1 shared connections)
-- [Community 70](Community_70) (1 shared connections)
-- [Community 15](Community_15) (1 shared connections)
-- [Community 77](Community_77) (1 shared connections)
+- [Community 22](Community_22) (1 shared connections)
+- [Community 44](Community_44) (1 shared connections)
+- [Community 32](Community_32) (1 shared connections)
+- [Community 25](Community_25) (1 shared connections)
+- [Community 40](Community_40) (1 shared connections)
 
 ## Source Files
 
-- `backend/models/User.js`
-- `backend/models/WebSocketTicket.js`
-- `backend/services/webSocketTicketService.js`
-- `backend/tests/concurrencyGuard.test.js`
-- `backend/tests/webSocketTicketService.test.js`
-- `docs/architecture/day-7-integration-testing-and-documentation.md`
-- `mongoose`
+- `hardware/Drivers/ili9341.py`
+- `hardware/Drivers/max30100.py`
+- `hardware/Drivers/max30100_micropython.py`
+- `hardware/Drivers/mpu6050.py`
+- `hardware/Drivers/sx1278.py`
+- `hardware/Drivers/xglcd_font.py`
+- `hardware/Test/I2C_Scanner.py`
+- `hardware/Test/buzzer_new.py`
+- `hardware/Test/dht22_code.py`
+- `hardware/Test/display_code.py`
+- `hardware/Test/display_new.py`
+- `hardware/Test/led.py`
+- `hardware/Test/mpu6050code.py`
+- `hardware/Test/neo_6m.py`
+- `hardware/Test/spo2_sensor.py`
+- `hardware/Test/spo2_sensor_new.py`
+- `hardware/Test/test_forO2.py`
 
 ## Audit Trail
 
-- EXTRACTED: 42 (93%)
-- INFERRED: 3 (7%)
+- EXTRACTED: 87 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

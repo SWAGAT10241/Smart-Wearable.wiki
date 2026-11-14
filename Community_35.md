@@ -1,37 +1,35 @@
 # Community 35
 
-> 9 nodes
+> 14 nodes
 
 ## Key Concepts
 
-- **Landing.jsx** (10 connections) — `frontend/src/pages/Landing.jsx`
-- **ThemeContext.jsx** (8 connections) — `frontend/src/context/ThemeContext.jsx`
-- **Landing()** (7 connections) — `frontend/src/pages/Landing.jsx`
-- **Landing.test.jsx** (7 connections) — `frontend/test/Landing.test.jsx`
-- **useTheme()** (5 connections) — `frontend/src/context/ThemeContext.jsx`
-- **ThemeProvider()** (4 connections) — `frontend/src/context/ThemeContext.jsx`
-- **SpatialHardwareViewer()** (2 connections) — `frontend/src/pages/Landing.jsx`
-- **VibrantDynamicBackground()** (2 connections) — `frontend/src/pages/Landing.jsx`
-- **ThemeContext** (1 connections) — `frontend/src/context/ThemeContext.jsx`
+- **body** (5 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **attributes** (5 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **bug_report.yml** (4 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **validations** (2 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **description** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **label** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **placeholder** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **value** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **id** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **type** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **description** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **labels** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **name** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
+- **required** (1 connections) — `.github/ISSUE_TEMPLATE/bug_report.yml`
 
 ## Relationships
 
-- [Community 8](Community_8) (8 shared connections)
-- [Community 13](Community_13) (3 shared connections)
-- [Community 113](Community_113) (2 shared connections)
-- [Community 18](Community_18) (1 shared connections)
-- [Community 45](Community_45) (1 shared connections)
-- [Community 0](Community_0) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `frontend/src/context/ThemeContext.jsx`
-- `frontend/src/pages/Landing.jsx`
-- `frontend/test/Landing.test.jsx`
+- `.github/ISSUE_TEMPLATE/bug_report.yml`
 
 ## Audit Trail
 
-- EXTRACTED: 31 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

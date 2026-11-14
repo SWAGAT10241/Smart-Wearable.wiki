@@ -1,54 +1,36 @@
 # Community 37
 
-> 15 nodes
+> 14 nodes
 
 ## Key Concepts
 
-- **express** (14 connections) — `backend/package.json`
-- **authMiddleware.js** (13 connections) — `backend/middleware/authMiddleware.js`
-- **routes/index.js** (13 connections) — `backend/routes/index.js`
-- **environmentRoutes.js** (7 connections) — `backend/routes/environmentRoutes.js`
-- **fallRoutes.js** (7 connections) — `backend/routes/fallRoutes.js`
-- **locationRoutes.js** (7 connections) — `backend/routes/locationRoutes.js`
-- **vitalsRoutes.js** (7 connections) — `backend/routes/vitalsRoutes.js`
-- **queryLimiter** (5 connections) — `backend/middleware/rateLimiter.js`
-- **express@^5.3.0** (2 connections) — `backend/package.json`
-- **jwt** (1 connections) — `backend/middleware/authMiddleware.js`
-- **express** (1 connections) — `backend/routes/environmentRoutes.js`
-- **express** (1 connections) — `backend/routes/fallRoutes.js`
-- **express** (1 connections) — `backend/routes/index.js`
-- **express** (1 connections) — `backend/routes/locationRoutes.js`
-- **express** (1 connections) — `backend/routes/vitalsRoutes.js`
+- **dependency-review.yml** (4 connections) — `.github/workflows/dependency-review.yml`
+- **dependency-review** (4 connections) — `.github/workflows/dependency-review.yml`
+- **steps** (3 connections) — `.github/workflows/dependency-review.yml`
+- **jobs** (2 connections) — `.github/workflows/dependency-review.yml`
+- **on** (2 connections) — `.github/workflows/dependency-review.yml`
+- **pull_request** (2 connections) — `.github/workflows/dependency-review.yml`
+- **permissions** (2 connections) — `.github/workflows/dependency-review.yml`
+- **name** (1 connections) — `.github/workflows/dependency-review.yml`
+- **runs-on** (1 connections) — `.github/workflows/dependency-review.yml`
+- **name** (1 connections) — `.github/workflows/dependency-review.yml`
+- **contents** (1 connections) — `.github/workflows/dependency-review.yml`
+- **branches** (1 connections) — `.github/workflows/dependency-review.yml`
+- **name** (1 connections) — `.github/workflows/dependency-review.yml`
+- **uses** (1 connections) — `.github/workflows/dependency-review.yml`
 
 ## Relationships
 
-- [Community 25](Community_25) (11 shared connections)
-- [Community 71](Community_71) (5 shared connections)
-- [Community 110](Community_110) (4 shared connections)
-- [Community 54](Community_54) (3 shared connections)
-- [Community 7](Community_7) (2 shared connections)
-- [Community 40](Community_40) (2 shared connections)
-- [Community 39](Community_39) (2 shared connections)
-- [Community 91](Community_91) (1 shared connections)
-- [Community 24](Community_24) (1 shared connections)
-- [Community 63](Community_63) (1 shared connections)
-- [Community 130](Community_130) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `backend/middleware/authMiddleware.js`
-- `backend/middleware/rateLimiter.js`
-- `backend/package.json`
-- `backend/routes/environmentRoutes.js`
-- `backend/routes/fallRoutes.js`
-- `backend/routes/index.js`
-- `backend/routes/locationRoutes.js`
-- `backend/routes/vitalsRoutes.js`
+- `.github/workflows/dependency-review.yml`
 
 ## Audit Trail
 
-- EXTRACTED: 56 (98%)
-- INFERRED: 1 (2%)
+- EXTRACTED: 13 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

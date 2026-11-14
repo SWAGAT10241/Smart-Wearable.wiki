@@ -1,28 +1,36 @@
 # Community 30
 
-> 7 nodes
+> 15 nodes
 
 ## Key Concepts
 
-- **3. The 6 Specialized AI Agent Personas** (7 connections) — `AGENTS.md`
-- **🛡️ Agent 1: Security & Cryptography Specialist** (1 connections) — `AGENTS.md`
-- **☁️ Agent 2: Cloud Backend & Realtime Architect** (1 connections) — `AGENTS.md`
-- **📱 Agent 3: Mobile & Edge Risk Engine Specialist** (1 connections) — `AGENTS.md`
-- **⚡ Agent 4: Hardware & Firmware Engineer** (1 connections) — `AGENTS.md`
-- **🖥️ Agent 5: Rescue Web & Frontend Specialist** (1 connections) — `AGENTS.md`
-- **🧪 Agent 6: QA, Verification & CI/CD Sentinel** (1 connections) — `AGENTS.md`
+- **updates** (6 connections) — `.github/dependabot.yml`
+- **groups** (4 connections) — `.github/dependabot.yml`
+- **dependabot.yml** (2 connections) — `.github/dependabot.yml`
+- **backend-dependencies** (2 connections) — `.github/dependabot.yml`
+- **frontend-dependencies** (2 connections) — `.github/dependabot.yml`
+- **mobile-dependencies** (2 connections) — `.github/dependabot.yml`
+- **schedule** (2 connections) — `.github/dependabot.yml`
+- **patterns** (1 connections) — `.github/dependabot.yml`
+- **patterns** (1 connections) — `.github/dependabot.yml`
+- **patterns** (1 connections) — `.github/dependabot.yml`
+- **interval** (1 connections) — `.github/dependabot.yml`
+- **directory** (1 connections) — `.github/dependabot.yml`
+- **open-pull-requests-limit** (1 connections) — `.github/dependabot.yml`
+- **package-ecosystem** (1 connections) — `.github/dependabot.yml`
+- **version** (1 connections) — `.github/dependabot.yml`
 
 ## Relationships
 
-- [Community 112](Community_112) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `AGENTS.md`
+- `.github/dependabot.yml`
 
 ## Audit Trail
 
-- EXTRACTED: 7 (100%)
+- EXTRACTED: 14 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

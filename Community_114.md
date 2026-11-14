@@ -1,29 +1,23 @@
 # Community 114
 
-> 7 nodes
+> 2 nodes
 
 ## Key Concepts
 
-- **ErrorBoundary** (7 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
-- **ErrorBoundary.jsx** (3 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
-- **.componentDidCatch()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
-- **.constructor()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
-- **.getDerivedStateFromError()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
-- **.handleReset()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
-- **.render()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **SectionCard()** (1 connections) — `frontend/src/components/app/SectionCard.jsx`
+- **SectionCard.jsx** (1 connections) — `frontend/src/components/app/SectionCard.jsx`
 
 ## Relationships
 
-- [Community 8](Community_8) (2 shared connections)
-- [Community 113](Community_113) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `frontend/src/components/common/ErrorBoundary.jsx`
+- `frontend/src/components/app/SectionCard.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 9 (100%)
+- EXTRACTED: 1 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

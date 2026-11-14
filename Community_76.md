@@ -1,32 +1,34 @@
 # Community 76
 
-> 10 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **Day 4 — Risk & Emergency Models** (5 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **3. Data Models Specification** (4 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **day-4-risk-and-emergency-models.md** (2 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **1. Objective and Invariants** (2 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **2. Risk Engine Architecture** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **3.1 `EmergencySession` (`backend/models/EmergencySession.js`)** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **3.2 `RiskAssessment` (`backend/models/RiskAssessment.js`)** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **3.3 `AuditLog` (`backend/models/AuditLog.js`)** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **4. Verification and Acceptance Checklist** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
-- **Key Invariants:** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **fallService.js** (6 connections) — `backend/services/fallService.js`
+- **FallEvent.js** (5 connections) — `backend/models/FallEvent.js`
+- **updateFallStatus()** (2 connections) — `backend/services/fallService.js`
+- **getFalls()** (1 connections) — `backend/services/fallService.js`
+- **getLatestFall()** (1 connections) — `backend/services/fallService.js`
+- **fallEventSchema** (1 connections) — `backend/models/FallEvent.js`
+- **mongoose** (1 connections) — `backend/models/FallEvent.js`
 
 ## Relationships
 
-- [Community 87](Community_87) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 47](Community_47) (1 shared connections)
+- [Community 50](Community_50) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 52](Community_52) (1 shared connections)
 
 ## Source Files
 
-- `docs/architecture/day-4-risk-and-emergency-models.md`
+- `backend/models/FallEvent.js`
+- `backend/services/fallService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 10 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 8 (73%)
+- INFERRED: 3 (27%)
 - AMBIGUOUS: 0 (0%)
 
 ---

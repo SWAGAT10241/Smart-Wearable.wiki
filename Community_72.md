@@ -1,34 +1,32 @@
 # Community 72
 
-> 13 nodes
+> 8 nodes
 
 ## Key Concepts
 
-- **Contributor Covenant Code of Conduct** (8 connections) — `CODE_OF_CONDUCT.md`
-- **Enforcement Guidelines** (5 connections) — `CODE_OF_CONDUCT.md`
-- **CODE_OF_CONDUCT.md** (1 connections) — `CODE_OF_CONDUCT.md`
-- **1. Correction** (1 connections) — `CODE_OF_CONDUCT.md`
-- **2. Warning** (1 connections) — `CODE_OF_CONDUCT.md`
-- **3. Temporary Ban** (1 connections) — `CODE_OF_CONDUCT.md`
-- **4. Permanent Ban** (1 connections) — `CODE_OF_CONDUCT.md`
-- **Attribution** (1 connections) — `CODE_OF_CONDUCT.md`
-- **Enforcement** (1 connections) — `CODE_OF_CONDUCT.md`
-- **Enforcement Responsibilities** (1 connections) — `CODE_OF_CONDUCT.md`
-- **Our Pledge** (1 connections) — `CODE_OF_CONDUCT.md`
-- **Our Standards** (1 connections) — `CODE_OF_CONDUCT.md`
-- **Scope** (1 connections) — `CODE_OF_CONDUCT.md`
+- **.draw_line()** (8 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_lines()** (4 connections) — `hardware/Drivers/ili9341.py`
+- **.draw_polygon()** (3 connections) — `hardware/Drivers/ili9341.py`
+- **.fill_ellipse()** (3 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a line using Bresenham's algorithm. Args: x1, y1 (int): Starting…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw multiple lines. Args: coords ([[int, int],...]): Line coordinate X, Y…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw an n-sided regular polygon. Args: sides (int): Number of polygon sides.…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **Draw a filled ellipse. Args: x0, y0 (int): Coordinates of center point. a…** (1 connections) — `hardware/Drivers/ili9341.py`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Community 22](Community_22) (4 shared connections)
+- [Community 63](Community_63) (2 shared connections)
+- [Community 23](Community_23) (1 shared connections)
+- [Community 82](Community_82) (1 shared connections)
 
 ## Source Files
 
-- `CODE_OF_CONDUCT.md`
+- `hardware/Drivers/ili9341.py`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (100%)
+- EXTRACTED: 15 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

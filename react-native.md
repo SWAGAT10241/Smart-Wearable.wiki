@@ -1,8 +1,8 @@
 # react-native
 
-> God node · 21 connections · `mobile/package.json`
+> God node · 19 connections · `mobile/package.json`
 
-**Community:** [Community 9](Community_9)
+**Community:** [Community 0](Community_0)
 
 ## Connections by Relation
 
@@ -13,25 +13,23 @@
 - mobile/package.json `EXTRACTED`
 
 ### imports_from
-- Icons.js `EXTRACTED`
 - DashboardScreen.js `EXTRACTED`
+- theme.js `EXTRACTED`
 - HistoryScreen.js `EXTRACTED`
 - SettingsScreen.js `EXTRACTED`
-- theme.js `EXTRACTED`
+- AlertsScreen.js `EXTRACTED`
 - LiveMapScreen.js `EXTRACTED`
 - AppHeader.js `EXTRACTED`
-- AlertsScreen.js `EXTRACTED`
 - LoginScreen.js `EXTRACTED`
 - RegisterScreen.js `EXTRACTED`
-- ActivityCard.js `EXTRACTED`
-- FallAlertModal.js `EXTRACTED`
+- SectionCard.js `EXTRACTED`
 - AlertCard.js `EXTRACTED`
 - BottomTabBar.js `EXTRACTED`
-- DeviceCard.js `EXTRACTED`
-- TabIcon.js `EXTRACTED`
-- CompleteProfileScreen.js `EXTRACTED`
-- SectionCard.js `EXTRACTED`
+- ActivityCard.js `EXTRACTED`
+- FallAlertModal.js `EXTRACTED`
 - StatCard.js `EXTRACTED`
+- DeviceCard.js `EXTRACTED`
+- CompleteProfileScreen.js `EXTRACTED`
 
 ---
 

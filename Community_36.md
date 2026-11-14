@@ -1,35 +1,36 @@
 # Community 36
 
-> 11 nodes
+> 14 nodes
 
 ## Key Concepts
 
-- **Security Policy** (12 connections) — `SECURITY.md`
-- **Supported Versions** (2 connections) — `SECURITY.md`
-- **CI/CD Security** (1 connections) — `SECURITY.md`
-- **Out of Scope** (1 connections) — `SECURITY.md`
-- **Reporting a Vulnerability** (1 connections) — `SECURITY.md`
-- **Responsible Disclosure** (1 connections) — `SECURITY.md`
-- **Security Practices** (1 connections) — `SECURITY.md`
-- **Security Response Process** (1 connections) — `SECURITY.md`
-- **Security Scope** (1 connections) — `SECURITY.md`
-- **Security Severity** (1 connections) — `SECURITY.md`
-- **SWAAS — Smart Wearable Assistance & Alert System** (1 connections) — `SECURITY.md`
+- **body** (5 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **attributes** (5 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **feature_request.yml** (4 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **validations** (2 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **description** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **label** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **placeholder** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **value** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **id** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **type** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **description** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **labels** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **name** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
+- **required** (1 connections) — `.github/ISSUE_TEMPLATE/feature_request.yml`
 
 ## Relationships
 
-- [Community 87](Community_87) (1 shared connections)
-- [Community 82](Community_82) (1 shared connections)
-- [Community 78](Community_78) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `SECURITY.md`
+- `.github/ISSUE_TEMPLATE/feature_request.yml`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (92%)
-- INFERRED: 1 (8%)
+- EXTRACTED: 13 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,24 +1,13 @@
 # Community 92
 
-> 15 nodes
+> 4 nodes
 
 ## Key Concepts
 
-- **updates** (6 connections) — `.github/dependabot.yml`
-- **groups** (4 connections) — `.github/dependabot.yml`
-- **dependabot.yml** (2 connections) — `.github/dependabot.yml`
-- **backend-dependencies** (2 connections) — `.github/dependabot.yml`
-- **frontend-dependencies** (2 connections) — `.github/dependabot.yml`
-- **mobile-dependencies** (2 connections) — `.github/dependabot.yml`
-- **schedule** (2 connections) — `.github/dependabot.yml`
-- **patterns** (1 connections) — `.github/dependabot.yml`
-- **patterns** (1 connections) — `.github/dependabot.yml`
-- **patterns** (1 connections) — `.github/dependabot.yml`
-- **interval** (1 connections) — `.github/dependabot.yml`
-- **directory** (1 connections) — `.github/dependabot.yml`
-- **open-pull-requests-limit** (1 connections) — `.github/dependabot.yml`
-- **package-ecosystem** (1 connections) — `.github/dependabot.yml`
-- **version** (1 connections) — `.github/dependabot.yml`
+- **response.js** (3 connections) — `backend/utils/response.js`
+- **sendCreated()** (1 connections) — `backend/utils/response.js`
+- **sendError()** (1 connections) — `backend/utils/response.js`
+- **sendSuccess()** (1 connections) — `backend/utils/response.js`
 
 ## Relationships
 
@@ -26,12 +15,12 @@
 
 ## Source Files
 
-- `.github/dependabot.yml`
+- `backend/utils/response.js`
 
 ## Audit Trail
 
-- EXTRACTED: 14 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 0 (0%)
+- INFERRED: 3 (100%)
 - AMBIGUOUS: 0 (0%)
 
 ---

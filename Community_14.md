@@ -1,47 +1,36 @@
 # Community 14
 
-> 32 nodes
+> 9 nodes
 
 ## Key Concepts
 
-- **codeql.yml** (5 connections) — `.github/workflows/codeql.yml`
-- **analyze** (5 connections) — `.github/workflows/codeql.yml`
-- **on** (5 connections) — `.github/workflows/codeql.yml`
-- **steps** (4 connections) — `.github/workflows/codeql.yml`
-- **permissions** (4 connections) — `.github/workflows/codeql.yml`
-- **with** (4 connections) — `.github/workflows/codeql.yml`
-- **strategy** (3 connections) — `.github/workflows/codeql.yml`
-- **concurrency** (3 connections) — `.github/workflows/codeql.yml`
-- **jobs** (2 connections) — `.github/workflows/codeql.yml`
-- **pull_request** (2 connections) — `.github/workflows/codeql.yml`
-- **push** (2 connections) — `.github/workflows/codeql.yml`
-- **schedule** (2 connections) — `.github/workflows/codeql.yml`
-- **matrix** (2 connections) — `.github/workflows/codeql.yml`
-- **name** (1 connections) — `.github/workflows/codeql.yml`
-- **runs-on** (1 connections) — `.github/workflows/codeql.yml`
-- **cancel-in-progress** (1 connections) — `.github/workflows/codeql.yml`
-- **group** (1 connections) — `.github/workflows/codeql.yml`
-- **language** (1 connections) — `.github/workflows/codeql.yml`
-- **name** (1 connections) — `.github/workflows/codeql.yml`
-- **workflow_dispatch** (1 connections) — `.github/workflows/codeql.yml`
-- **actions** (1 connections) — `.github/workflows/codeql.yml`
-- **contents** (1 connections) — `.github/workflows/codeql.yml`
-- **security-events** (1 connections) — `.github/workflows/codeql.yml`
-- **branches** (1 connections) — `.github/workflows/codeql.yml`
-- **branches** (1 connections) — `.github/workflows/codeql.yml`
-- *... and 7 more nodes in this community*
+- **auth.test.js** (10 connections) — `backend/tests/auth.test.js`
+- **jsonwebtoken** (5 connections) — `backend/package.json`
+- **jsonwebtoken@^9.0.2** (2 connections) — `backend/package.json`
+- **jwt** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserCreate** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserFindById** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserFindByIdAndUpdate** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserFindOne** (1 connections) — `backend/tests/auth.test.js`
+- **request** (1 connections) — `backend/tests/auth.test.js`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Community 7](Community_7) (2 shared connections)
+- [Community 31](Community_31) (1 shared connections)
+- [Community 11](Community_11) (1 shared connections)
+- [Community 15](Community_15) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
 
 ## Source Files
 
-- `.github/workflows/codeql.yml`
+- `backend/package.json`
+- `backend/tests/auth.test.js`
 
 ## Audit Trail
 
-- EXTRACTED: 31 (100%)
+- EXTRACTED: 15 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,10 +1,10 @@
 # Community 5
 
-> 42 nodes
+> 44 nodes
 
 ## Key Concepts
 
-- **mobile/package.json** (21 connections) — `mobile/package.json`
+- **mobile/package.json** (22 connections) — `mobile/package.json`
 - **dependencies** (16 connections) — `mobile/package.json`
 - **scripts** (8 connections) — `mobile/package.json`
 - **expo-secure-store** (3 connections) — `mobile/package.json`
@@ -28,15 +28,12 @@
 - **@react-navigation/bottom-tabs@^6.5.0** (2 connections) — `mobile/package.json`
 - **@react-navigation/native@^6.1.0** (2 connections) — `mobile/package.json`
 - **@react-navigation/native-stack@^6.9.0** (2 connections) — `mobile/package.json`
-- **react** (2 connections) — `mobile/package.json`
-- *... and 17 more nodes in this community*
+- **expo** (2 connections) — `mobile/package.json`
+- *... and 19 more nodes in this community*
 
 ## Relationships
 
-- [Community 16](Community_16) (5 shared connections)
-- [Community 9](Community_9) (2 shared connections)
-- [Community 21](Community_21) (2 shared connections)
-- [Community 116](Community_116) (1 shared connections)
+- [Community 0](Community_0) (12 shared connections)
 
 ## Source Files
 
@@ -44,7 +41,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 64 (100%)
+- EXTRACTED: 67 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

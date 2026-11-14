@@ -1,33 +1,31 @@
 # Community 2
 
-> 11 nodes
+> 10 nodes
 
 ## Key Concepts
 
-- **mongodb** (9 connections) — `docker-compose.yml`
-- **environment** (4 connections) — `docker-compose.yml`
-- **MONGO_INITDB_DATABASE** (1 connections) — `docker-compose.yml`
-- **MONGO_INITDB_ROOT_PASSWORD** (1 connections) — `docker-compose.yml`
-- **MONGO_INITDB_ROOT_USERNAME** (1 connections) — `docker-compose.yml`
-- **container_name** (1 connections) — `docker-compose.yml`
-- **image** (1 connections) — `docker-compose.yml`
-- **networks** (1 connections) — `docker-compose.yml`
-- **ports** (1 connections) — `docker-compose.yml`
-- **restart** (1 connections) — `docker-compose.yml`
-- **volumes** (1 connections) — `docker-compose.yml`
+- **check-syntax.js** (9 connections) — `mobile/scripts/check-syntax.js`
+- **checkDir()** (3 connections) — `mobile/scripts/check-syntax.js`
+- **{ execSync }** (1 connections) — `mobile/scripts/check-syntax.js`
+- **fs** (1 connections) — `mobile/scripts/check-syntax.js`
+- **path** (1 connections) — `mobile/scripts/check-syntax.js`
+- **rootDir** (1 connections) — `mobile/scripts/check-syntax.js`
+- **total** (1 connections) — `mobile/scripts/check-syntax.js`
+- **ref_child_process** (1 connections)
+- **ref_fs** (1 connections)
+- **ref_path** (1 connections)
 
 ## Relationships
 
-- [Community 83](Community_83) (1 shared connections)
-- [Community 88](Community_88) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `docker-compose.yml`
+- `mobile/scripts/check-syntax.js`
 
 ## Audit Trail
 
-- EXTRACTED: 12 (100%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

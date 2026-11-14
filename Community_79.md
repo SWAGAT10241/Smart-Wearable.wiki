@@ -1,33 +1,27 @@
 # Community 79
 
-> 10 nodes
+> 6 nodes
 
 ## Key Concepts
 
-- **.draw_hline()** (7 connections) — `hardware/Drivers/ili9341.py`
-- **.draw_vline()** (7 connections) — `hardware/Drivers/ili9341.py`
-- **.draw_rectangle()** (4 connections) — `hardware/Drivers/ili9341.py`
-- **.fill_circle()** (3 connections) — `hardware/Drivers/ili9341.py`
-- **.fill_polygon()** (3 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a horizontal line. Args: x (int): Starting X position. y (int): Starting Y…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a rectangle. Args: x (int): Starting X position. y (int): Starting Y…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a vertical line. Args: x (int): Starting X position. y (int): Starting Y…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a filled circle. Args: x0 (int): X coordinate of center point. y0 (int): Y…** (1 connections) — `hardware/Drivers/ili9341.py`
-- **Draw a filled n-sided regular polygon. Args: sides (int): Number of polygon…** (1 connections) — `hardware/Drivers/ili9341.py`
+- **allowBuilds** (3 connections) — `frontend/pnpm-workspace.yaml`
+- **frontend/pnpm-workspace.yaml** (2 connections) — `frontend/pnpm-workspace.yaml`
+- **overrides** (2 connections) — `frontend/pnpm-workspace.yaml`
+- **esbuild** (1 connections) — `frontend/pnpm-workspace.yaml`
+- **maplibre-gl** (1 connections) — `frontend/pnpm-workspace.yaml`
+- **source-map-js** (1 connections) — `frontend/pnpm-workspace.yaml`
 
 ## Relationships
 
-- [Community 26](Community_26) (5 shared connections)
-- [Community 27](Community_27) (4 shared connections)
-- [Community 86](Community_86) (2 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
-- `hardware/Drivers/ili9341.py`
+- `frontend/pnpm-workspace.yaml`
 
 ## Audit Trail
 
-- EXTRACTED: 20 (100%)
+- EXTRACTED: 5 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
