@@ -1,17 +1,17 @@
 # Community 8
 
-> 65 nodes
+> 67 nodes
 
 ## Key Concepts
 
 - **rateLimiter.js** (20 connections) — `backend/middleware/rateLimiter.js`
 - **express** (14 connections) — `backend/package.json`
-- **index.js** (13 connections) — `backend/routes/index.js`
-- **authMiddleware.js** (12 connections) — `backend/middleware/authMiddleware.js`
+- **authMiddleware.js** (13 connections) — `backend/middleware/authMiddleware.js`
+- **routes/index.js** (13 connections) — `backend/routes/index.js`
 - **authRoutes.js** (12 connections) — `backend/routes/authRoutes.js`
 - **deviceController.js** (11 connections) — `backend/controllers/deviceController.js`
+- **asyncHandler.js** (10 connections) — `backend/utils/asyncHandler.js`
 - **deviceRoutes.js** (9 connections) — `backend/routes/deviceRoutes.js`
-- **asyncHandler.js** (8 connections) — `backend/utils/asyncHandler.js`
 - **deviceManagementRoutes.js** (7 connections) — `backend/routes/deviceManagementRoutes.js`
 - **deviceRegistrationRoutes.js** (7 connections) — `backend/routes/deviceRegistrationRoutes.js`
 - **environmentRoutes.js** (7 connections) — `backend/routes/environmentRoutes.js`
@@ -29,22 +29,19 @@
 - **telemetryController.js** (4 connections) — `backend/controllers/telemetryController.js`
 - **deviceLimiter** (4 connections) — `backend/middleware/rateLimiter.js`
 - **createLimiter()** (3 connections) — `backend/middleware/rateLimiter.js`
-- *... and 40 more nodes in this community*
+- *... and 42 more nodes in this community*
 
 ## Relationships
 
-- [Community 11](Community_11) (6 shared connections)
-- [Community 7](Community_7) (3 shared connections)
+- [Community 11](Community_11) (8 shared connections)
+- [Community 39](Community_39) (5 shared connections)
+- [Community 7](Community_7) (4 shared connections)
 - [Community 41](Community_41) (3 shared connections)
-- [Community 39](Community_39) (2 shared connections)
-- [Community 31](Community_31) (2 shared connections)
-- [Community 51](Community_51) (1 shared connections)
-- [Community 76](Community_76) (1 shared connections)
-- [Community 52](Community_52) (1 shared connections)
-- [Community 50](Community_50) (1 shared connections)
+- [Community 50](Community_50) (2 shared connections)
+- [Community 28](Community_28) (2 shared connections)
+- [Community 81](Community_81) (1 shared connections)
 - [Community 14](Community_14) (1 shared connections)
-- [Community 28](Community_28) (1 shared connections)
-- [Community 27](Community_27) (1 shared connections)
+- [Community 69](Community_69) (1 shared connections)
 
 ## Source Files
 
@@ -71,7 +68,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 130 (96%)
+- EXTRACTED: 135 (96%)
 - INFERRED: 6 (4%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,54 +1,45 @@
 # Community 27
 
-> 27 nodes
+> 21 nodes
 
 ## Key Concepts
 
-- **simulate-esp32.js** (17 connections) — `backend/simulate-esp32.js`
-- **webSocketTicketService.js** (9 connections) — `backend/services/webSocketTicketService.js`
+- **simulate-esp32.js** (23 connections) — `backend/simulate-esp32.js`
 - **random()** (8 connections) — `backend/simulate-esp32.js`
 - **buildTelemetryPacket()** (7 connections) — `backend/simulate-esp32.js`
 - **generateVitals()** (6 connections) — `backend/simulate-esp32.js`
-- **WebSocketTicket.js** (6 connections) — `backend/models/WebSocketTicket.js`
 - **generateLocation()** (5 connections) — `backend/simulate-esp32.js`
 - **randomInt()** (5 connections) — `backend/simulate-esp32.js`
+- **simulateFall()** (5 connections) — `backend/simulate-esp32.js`
 - **clamp()** (4 connections) — `backend/simulate-esp32.js`
 - **generateEnvironment()** (4 connections) — `backend/simulate-esp32.js`
-- **simulateFall()** (4 connections) — `backend/simulate-esp32.js`
 - **createSignature()** (3 connections) — `backend/simulate-esp32.js`
 - **generateMotion()** (3 connections) — `backend/simulate-esp32.js`
 - **generatePPG()** (3 connections) — `backend/simulate-esp32.js`
+- **sendTelemetry()** (3 connections) — `backend/simulate-esp32.js`
+- **signHeaders()** (3 connections) — `backend/simulate-esp32.js`
 - **simulateLoRa()** (3 connections) — `backend/simulate-esp32.js`
-- **ref_crypto** (3 connections)
-- **sendTelemetry()** (2 connections) — `backend/simulate-esp32.js`
-- **consumeTicket()** (1 connections) — `backend/services/webSocketTicketService.js`
-- **createTicket()** (1 connections) — `backend/services/webSocketTicketService.js`
 - **round()** (1 connections) — `backend/simulate-esp32.js`
-- **mongoose** (1 connections) — `mongoose`
-- **crypto** (1 connections) — `backend/models/WebSocketTicket.js`
-- **mongoose** (1 connections) — `backend/models/WebSocketTicket.js`
-- **webSocketTicketSchema** (1 connections) — `backend/models/WebSocketTicket.js`
-- **crypto** (1 connections) — `backend/services/webSocketTicketService.js`
-- *... and 2 more nodes in this community*
+- **crypto** (1 connections) — `backend/simulate-esp32.js`
+- **fs** (1 connections) — `backend/simulate-esp32.js`
+- **KEY_FILE** (1 connections) — `backend/simulate-esp32.js`
+- **path** (1 connections) — `backend/simulate-esp32.js`
+- **IMPORTANT:** (1 connections) — `backend/simulate-esp32.js`
 
 ## Relationships
 
-- [Community 47](Community_47) (1 shared connections)
-- [Community 11](Community_11) (1 shared connections)
-- [Community 8](Community_8) (1 shared connections)
-- [Community 28](Community_28) (1 shared connections)
+- [Community 83](Community_83) (1 shared connections)
+- [Community 2](Community_2) (1 shared connections)
+- [Community 65](Community_65) (1 shared connections)
 
 ## Source Files
 
-- `backend/models/WebSocketTicket.js`
-- `backend/services/webSocketTicketService.js`
 - `backend/simulate-esp32.js`
-- `mongoose`
 
 ## Audit Trail
 
-- EXTRACTED: 48 (91%)
-- INFERRED: 5 (9%)
+- EXTRACTED: 44 (94%)
+- INFERRED: 3 (6%)
 - AMBIGUOUS: 0 (0%)
 
 ---

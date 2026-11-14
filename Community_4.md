@@ -1,68 +1,58 @@
 # Community 4
 
-> 70 nodes
+> 25 nodes
 
 ## Key Concepts
 
-- **Dashboard.jsx** (41 connections) — `frontend/src/pages/Dashboard.jsx`
-- **Dashboard()** (23 connections) — `frontend/src/pages/Dashboard.jsx`
-- **useDashboardData.js** (15 connections) — `frontend/src/hooks/useDashboardData.js`
-- **StatCard.jsx** (14 connections) — `frontend/src/components/StatCard.jsx`
-- **lucide-react** (13 connections) — `frontend/package.json`
-- **icons.jsx** (11 connections) — `frontend/src/components/icons.jsx`
-- **formatters.js** (11 connections) — `frontend/src/utils/formatters.js`
-- **metrics.js** (11 connections) — `frontend/src/utils/metrics.js`
-- **StatCard()** (9 connections) — `frontend/src/components/StatCard.jsx`
+- **Dashboard.jsx** (27 connections) — `frontend/src/pages/Dashboard.jsx`
+- **Dashboard()** (17 connections) — `frontend/src/pages/Dashboard.jsx`
+- **icons.jsx** (10 connections) — `frontend/src/components/icons.jsx`
 - **LiveMap.jsx** (8 connections) — `frontend/src/components/LiveMap.jsx`
 - **LiveMap()** (7 connections) — `frontend/src/components/LiveMap.jsx`
-- **useLiveData()** (7 connections) — `frontend/src/context/LiveDataContext.jsx`
-- **LiveLocationCard.jsx** (7 connections) — `frontend/src/components/dashboard/LiveLocationCard.jsx`
-- **useDashboardData()** (6 connections) — `frontend/src/hooks/useDashboardData.js`
 - **ActivitySummary.jsx** (6 connections) — `frontend/src/components/ActivitySummary.jsx`
-- **RecentEventsCard.jsx** (6 connections) — `frontend/src/components/dashboard/RecentEventsCard.jsx`
-- **formatTimeAgo()** (5 connections) — `frontend/src/utils/formatters.js`
-- **formatUpdatedText()** (5 connections) — `frontend/src/utils/formatters.js`
-- **DeviceCard.jsx** (5 connections) — `frontend/src/components/devices/DeviceCard.jsx`
 - **ActivitySummary()** (4 connections) — `frontend/src/components/ActivitySummary.jsx`
-- **ProfileMenu()** (4 connections) — `frontend/src/components/app/ProfileMenu.jsx`
 - **LiveLocationCard()** (4 connections) — `frontend/src/components/dashboard/LiveLocationCard.jsx`
-- **getReadingTimestamp()** (4 connections) — `frontend/src/utils/formatters.js`
-- **NotificationBell.jsx** (4 connections) — `frontend/src/components/app/NotificationBell.jsx`
+- **LiveLocationCard.jsx** (4 connections) — `frontend/src/components/dashboard/LiveLocationCard.jsx`
 - **SummaryItem()** (3 connections) — `frontend/src/components/ActivitySummary.jsx`
-- *... and 45 more nodes in this community*
+- **RecentEventsCard()** (3 connections) — `frontend/src/components/dashboard/RecentEventsCard.jsx`
+- **DropletIcon()** (3 connections) — `frontend/src/components/icons.jsx`
+- **HeartIcon()** (3 connections) — `frontend/src/components/icons.jsx`
+- **HumidityIcon()** (3 connections) — `frontend/src/components/icons.jsx`
+- **PressureIcon()** (3 connections) — `frontend/src/components/icons.jsx`
+- **ThermometerIcon()** (3 connections) — `frontend/src/components/icons.jsx`
+- **MiniGraph()** (2 connections) — `frontend/src/components/ActivitySummary.jsx`
+- **createMarkerElement()** (2 connections) — `frontend/src/components/LiveMap.jsx`
+- **useDarkMode()** (2 connections) — `frontend/src/components/LiveMap.jsx`
+- **RecentEventsCard.jsx** (2 connections) — `frontend/src/components/dashboard/RecentEventsCard.jsx`
+- **GPSIcon()** (1 connections) — `frontend/src/components/icons.jsx`
+- **LocationPulseIcon()** (1 connections) — `frontend/src/components/icons.jsx`
+- **WatchIcon()** (1 connections) — `frontend/src/components/icons.jsx`
+- **ACTIVITY_STYLES** (1 connections) — `frontend/src/components/ActivitySummary.jsx`
+- **MAP_STYLES** (1 connections) — `frontend/src/components/LiveMap.jsx`
 
 ## Relationships
 
-- [Community 12](Community_12) (39 shared connections)
-- [Community 0](Community_0) (6 shared connections)
-- [Community 3](Community_3) (3 shared connections)
-- [Community 9](Community_9) (1 shared connections)
+- [Community 42](Community_42) (8 shared connections)
+- [Community 9](Community_9) (6 shared connections)
+- [Community 12](Community_12) (5 shared connections)
+- [Community 53](Community_53) (5 shared connections)
+- [Community 38](Community_38) (2 shared connections)
+- [Community 55](Community_55) (2 shared connections)
+- [Community 3](Community_3) (1 shared connections)
 
 ## Source Files
 
-- `frontend/package.json`
 - `frontend/src/components/ActivitySummary.jsx`
 - `frontend/src/components/LiveMap.jsx`
-- `frontend/src/components/StatCard.jsx`
-- `frontend/src/components/app/NotificationBell.jsx`
-- `frontend/src/components/app/ProfileMenu.jsx`
-- `frontend/src/components/common/ErrorMessage.jsx`
-- `frontend/src/components/common/LoadingSpinner.jsx`
-- `frontend/src/components/dashboard/DashboardHeader.jsx`
 - `frontend/src/components/dashboard/LiveLocationCard.jsx`
 - `frontend/src/components/dashboard/RecentEventsCard.jsx`
-- `frontend/src/components/devices/DeviceCard.jsx`
 - `frontend/src/components/icons.jsx`
-- `frontend/src/context/LiveDataContext.jsx`
-- `frontend/src/hooks/useDashboardData.js`
 - `frontend/src/pages/Dashboard.jsx`
-- `frontend/src/utils/formatters.js`
-- `frontend/src/utils/metrics.js`
 
 ## Audit Trail
 
-- EXTRACTED: 187 (99%)
-- INFERRED: 1 (1%)
+- EXTRACTED: 75 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

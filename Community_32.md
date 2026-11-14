@@ -1,19 +1,27 @@
 # Community 32
 
-> 15 nodes
+> 23 nodes
 
 ## Key Concepts
 
-- **MPU6050** (9 connections) — `hardware/Drivers/mpu6050.py`
+- **MPU6050** (10 connections) — `hardware/Drivers/mpu6050.py`
 - **.read_all()** (5 connections) — `hardware/Drivers/mpu6050.py`
+- **2. Architectural Subsystem Breakdown** (5 connections) — `ARCHITECTURE.md`
 - **.read_accel()** (4 connections) — `hardware/Drivers/mpu6050.py`
 - **.read_temp()** (4 connections) — `hardware/Drivers/mpu6050.py`
+- **System Architecture & Component Topology** (4 connections) — `ARCHITECTURE.md`
 - **.__init__()** (3 connections) — `hardware/Drivers/mpu6050.py`
 - **.read_accel_magnitude()** (3 connections) — `hardware/Drivers/mpu6050.py`
 - **.read_gyro()** (3 connections) — `hardware/Drivers/mpu6050.py`
 - **._init_sensor()** (2 connections) — `hardware/Drivers/mpu6050.py`
 - **._read_word()** (2 connections) — `hardware/Drivers/mpu6050.py`
+- **2.1 Hardware Sensing Tier (`hardware/`)** (2 connections) — `ARCHITECTURE.md`
 - **I2C** (1 connections)
+- **1. High-Level Component Flowchart** (1 connections) — `ARCHITECTURE.md`
+- **2.2 Local-First Mobile Companion (`mobile/`)** (1 connections) — `ARCHITECTURE.md`
+- **2.3 Express & MongoDB Backend (`backend/`)** (1 connections) — `ARCHITECTURE.md`
+- **2.4 Monitoring & Rescue Dashboard (`frontend/`)** (1 connections) — `ARCHITECTURE.md`
+- **3. Related Specifications & Architecture Documentation** (1 connections) — `ARCHITECTURE.md`
 - **Returns (ax, ay, az) in g.** (1 connections) — `hardware/Drivers/mpu6050.py`
 - **Returns (gx, gy, gz) in deg/s.** (1 connections) — `hardware/Drivers/mpu6050.py`
 - **Returns temperature in Celsius.** (1 connections) — `hardware/Drivers/mpu6050.py`
@@ -22,16 +30,18 @@
 
 ## Relationships
 
-- [Community 24](Community_24) (1 shared connections)
+- [Community 59](Community_59) (1 shared connections)
+- [Community 80](Community_80) (1 shared connections)
 
 ## Source Files
 
+- `ARCHITECTURE.md`
 - `hardware/Drivers/mpu6050.py`
 
 ## Audit Trail
 
-- EXTRACTED: 21 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 29 (97%)
+- INFERRED: 1 (3%)
 - AMBIGUOUS: 0 (0%)
 
 ---

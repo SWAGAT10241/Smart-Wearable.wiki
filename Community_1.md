@@ -4,15 +4,15 @@
 
 ## Key Concepts
 
+- **SWAAS / TrailGuard — Unified AI Agent Directives & Architecture** (9 connections) — `AGENTS.md`
 - **4. Mandatory Architectural Invariants (Zero-Tolerance Rules)** (8 connections) — `AGENTS.md`
-- **SWAAS / TrailGuard — Unified AI Agent Directives & Architecture** (8 connections) — `AGENTS.md`
 - **3. The 6 Specialized AI Agent Personas** (7 connections) — `AGENTS.md`
-- **Invariant 1: Local-First Privacy (No Continuous Cloud Telemetry)** (2 connections) — `AGENTS.md`
-- **AGENTS.md** (1 connections) — `AGENTS.md`
+- **2. Naming Conventions & Code Style Standards** (2 connections) — `AGENTS.md`
 - **1. System Mission & 4-Tier Architecture** (1 connections) — `AGENTS.md`
 - **5. Role-Based Access Control (RBAC) Matrix** (1 connections) — `AGENTS.md`
 - **6. Prohibited Anti-Patterns (Anti-Hallucination Directives)** (1 connections) — `AGENTS.md`
 - **7. Knowledge Graph & Architecture Navigation (Graphify)** (1 connections) — `AGENTS.md`
+- **8. User-Mandated Agent Guardrails & Invariants** (1 connections) — `AGENTS.md`
 - **🛡️ Agent 1: Security & Cryptography Specialist** (1 connections) — `AGENTS.md`
 - **☁️ Agent 2: Cloud Backend & Realtime Architect** (1 connections) — `AGENTS.md`
 - **📱 Agent 3: Mobile & Edge Risk Engine Specialist** (1 connections) — `AGENTS.md`
@@ -28,8 +28,9 @@
 
 ## Relationships
 
-- [Community 0](Community_0) (1 shared connections)
-- [Community 12](Community_12) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 62](Community_62) (1 shared connections)
+- [Community 80](Community_80) (1 shared connections)
 
 ## Source Files
 
@@ -37,8 +38,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 21 (95%)
-- INFERRED: 1 (5%)
+- EXTRACTED: 22 (96%)
+- INFERRED: 1 (4%)
 - AMBIGUOUS: 0 (0%)
 
 ---

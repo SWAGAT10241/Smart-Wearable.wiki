@@ -1,31 +1,37 @@
 # useAuth()
 
-> God node · 15 connections · `mobile/src/context/AuthContext.js`
+> God node · 21 connections · `frontend/src/context/AuthContext.jsx`
 
-**Community:** [Community 0](Community_0)
+**Community:** [Community 12](Community_12)
 
 ## Connections by Relation
 
 ### calls
-- SettingsScreen() `EXTRACTED`
-- DashboardScreen() `EXTRACTED`
-- RegisterScreen() `EXTRACTED`
-- AppContent() `EXTRACTED`
-- AppNavigator() `EXTRACTED`
-- LoginScreen() `EXTRACTED`
-- CompleteProfileScreen() `EXTRACTED`
+- Dashboard() `EXTRACTED`
+- Settings() `EXTRACTED`
+- Register() `EXTRACTED`
+- Login() `EXTRACTED`
+- FallAlertModal() `EXTRACTED`
+- CompleteProfile() `EXTRACTED`
+- OAuthSuccess() `EXTRACTED`
+- ProtectedRoute() `EXTRACTED`
+- NotFound() `EXTRACTED`
+- ProfileMenu() `EXTRACTED`
 
 ### contains
-- AuthContext.js `EXTRACTED`
+- AuthContext.jsx `EXTRACTED`
 
 ### imports
-- AppNavigator.js `EXTRACTED`
-- DashboardScreen.js `EXTRACTED`
-- SettingsScreen.js `EXTRACTED`
-- App.js `EXTRACTED`
-- LoginScreen.js `EXTRACTED`
-- RegisterScreen.js `EXTRACTED`
-- CompleteProfileScreen.js `EXTRACTED`
+- Dashboard.jsx `EXTRACTED`
+- Settings.jsx `EXTRACTED`
+- Register.jsx `EXTRACTED`
+- Login.jsx `EXTRACTED`
+- CompleteProfile.jsx `EXTRACTED`
+- FallAlertModal.jsx `EXTRACTED`
+- NotFound.jsx `EXTRACTED`
+- OAuthSuccess.jsx `EXTRACTED`
+- ProfileMenu.jsx `EXTRACTED`
+- ProtectedRoute.jsx `EXTRACTED`
 
 ---
 

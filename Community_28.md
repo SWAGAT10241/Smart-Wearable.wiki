@@ -1,42 +1,55 @@
 # Community 28
 
-> 12 nodes
+> 17 nodes
 
 ## Key Concepts
 
-- **User.js** (9 connections) — `backend/models/User.js`
-- **passport** (5 connections) — `backend/package.json`
-- **passport.js** (4 connections) — `backend/config/passport.js`
-- **bcrypt** (3 connections) — `backend/package.json`
-- **passport-google-oauth20** (3 connections) — `backend/package.json`
-- **bcrypt@^6.0.0** (2 connections) — `backend/package.json`
-- **passport@^0.7.0** (2 connections) — `backend/package.json`
-- **passport-google-oauth20@^2.0.0** (2 connections) — `backend/package.json`
-- **passport** (1 connections) — `backend/config/passport.js`
+- **User.js** (17 connections) — `backend/models/User.js`
+- **webSocketTicketService.js** (14 connections) — `backend/services/webSocketTicketService.js`
+- **WebSocketTicket.js** (8 connections) — `backend/models/WebSocketTicket.js`
+- **concurrencyGuard.test.js** (7 connections) — `backend/tests/concurrencyGuard.test.js`
+- **webSocketTicketService.test.js** (5 connections) — `backend/tests/webSocketTicketService.test.js`
+- **consumeTicket()** (3 connections) — `backend/services/webSocketTicketService.js`
+- **createTicket()** (2 connections) — `backend/services/webSocketTicketService.js`
+- **mongoose** (1 connections) — `mongoose`
 - **bcrypt** (1 connections) — `backend/models/User.js`
 - **mongoose** (1 connections) — `backend/models/User.js`
 - **userSchema** (1 connections) — `backend/models/User.js`
+- **crypto** (1 connections) — `backend/models/WebSocketTicket.js`
+- **mongoose** (1 connections) — `backend/models/WebSocketTicket.js`
+- **webSocketTicketSchema** (1 connections) — `backend/models/WebSocketTicket.js`
+- **crypto** (1 connections) — `backend/services/webSocketTicketService.js`
+- **mongoose** (1 connections) — `backend/tests/concurrencyGuard.test.js`
+- **mongoose** (1 connections) — `backend/tests/webSocketTicketService.test.js`
 
 ## Relationships
 
-- [Community 7](Community_7) (6 shared connections)
-- [Community 47](Community_47) (1 shared connections)
+- [Community 47](Community_47) (4 shared connections)
+- [Community 7](Community_7) (2 shared connections)
+- [Community 31](Community_31) (2 shared connections)
+- [Community 8](Community_8) (2 shared connections)
+- [Community 50](Community_50) (2 shared connections)
+- [Community 83](Community_83) (2 shared connections)
+- [Community 54](Community_54) (1 shared connections)
+- [Community 29](Community_29) (1 shared connections)
 - [Community 41](Community_41) (1 shared connections)
-- [Community 50](Community_50) (1 shared connections)
-- [Community 27](Community_27) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 69](Community_69) (1 shared connections)
 - [Community 11](Community_11) (1 shared connections)
-- [Community 8](Community_8) (1 shared connections)
 
 ## Source Files
 
-- `backend/config/passport.js`
 - `backend/models/User.js`
-- `backend/package.json`
+- `backend/models/WebSocketTicket.js`
+- `backend/services/webSocketTicketService.js`
+- `backend/tests/concurrencyGuard.test.js`
+- `backend/tests/webSocketTicketService.test.js`
+- `mongoose`
 
 ## Audit Trail
 
-- EXTRACTED: 23 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 41 (93%)
+- INFERRED: 3 (7%)
 - AMBIGUOUS: 0 (0%)
 
 ---

@@ -1,0 +1,37 @@
+# Community 58
+
+> 11 nodes
+
+## Key Concepts
+
+- **Day 4 — Risk & Emergency Models** (5 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **3. Data Models Specification** (4 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **status()** (2 connections) — `backend/tests/injectionGuard.test.js`
+- **day-4-risk-and-emergency-models.md** (2 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **1. Objective and Invariants** (2 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **3.1 `EmergencySession` (`backend/models/EmergencySession.js`)** (2 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **2. Risk Engine Architecture** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **3.2 `RiskAssessment` (`backend/models/RiskAssessment.js`)** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **3.3 `AuditLog` (`backend/models/AuditLog.js`)** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **4. Verification and Acceptance Checklist** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+- **Key Invariants:** (1 connections) — `docs/architecture/day-4-risk-and-emergency-models.md`
+
+## Relationships
+
+- [Community 78](Community_78) (1 shared connections)
+- [Community 80](Community_80) (1 shared connections)
+
+## Source Files
+
+- `backend/tests/injectionGuard.test.js`
+- `docs/architecture/day-4-risk-and-emergency-models.md`
+
+## Audit Trail
+
+- EXTRACTED: 11 (92%)
+- INFERRED: 1 (8%)
+- AMBIGUOUS: 0 (0%)
+
+---
+
+*Part of the graphify knowledge wiki. See [index](index) to navigate.*

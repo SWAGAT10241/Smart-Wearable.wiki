@@ -1,19 +1,12 @@
 # Community 26
 
-> 19 nodes
+> 11 nodes
 
 ## Key Concepts
 
 - **Security Policy** (12 connections) — `SECURITY.md`
-- **What Should Be Reported** (7 connections) — `SECURITY.md`
-- **SECURITY.md** (1 connections) — `SECURITY.md`
-- **Authentication** (1 connections) — `SECURITY.md`
-- **Authorization** (1 connections) — `SECURITY.md`
+- **Supported Versions** (2 connections) — `SECURITY.md`
 - **CI/CD Security** (1 connections) — `SECURITY.md`
-- **Data Security** (1 connections) — `SECURITY.md`
-- **Device Security** (1 connections) — `SECURITY.md`
-- **Emergency and Safety Workflows** (1 connections) — `SECURITY.md`
-- **Infrastructure and CI/CD** (1 connections) — `SECURITY.md`
 - **Out of Scope** (1 connections) — `SECURITY.md`
 - **Reporting a Vulnerability** (1 connections) — `SECURITY.md`
 - **Responsible Disclosure** (1 connections) — `SECURITY.md`
@@ -21,12 +14,13 @@
 - **Security Response Process** (1 connections) — `SECURITY.md`
 - **Security Scope** (1 connections) — `SECURITY.md`
 - **Security Severity** (1 connections) — `SECURITY.md`
-- **Supported Versions** (1 connections) — `SECURITY.md`
 - **SWAAS — Smart Wearable Assistance & Alert System** (1 connections) — `SECURITY.md`
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Community 80](Community_80) (1 shared connections)
+- [Community 98](Community_98) (1 shared connections)
+- [Community 56](Community_56) (1 shared connections)
 
 ## Source Files
 
@@ -34,8 +28,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 18 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 12 (92%)
+- INFERRED: 1 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

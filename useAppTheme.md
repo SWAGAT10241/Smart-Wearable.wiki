@@ -1,45 +1,49 @@
 # useAppTheme()
 
-> God node · 29 connections · `mobile/src/theme/theme.js`
+> God node · 33 connections · `mobile/src/theme/theme.js`
 
-**Community:** [Community 0](Community_0)
+**Community:** [Community 38](Community_38)
 
 ## Connections by Relation
 
 ### calls
-- AppHeader() `EXTRACTED`
 - SettingsScreen() `EXTRACTED`
-- DashboardScreen() `EXTRACTED`
 - HistoryScreen() `EXTRACTED`
-- SectionCard() `EXTRACTED`
+- AppHeader() `EXTRACTED`
+- DashboardScreen() `EXTRACTED`
 - RegisterScreen() `EXTRACTED`
 - AlertCard() `EXTRACTED`
-- AlertsScreen() `EXTRACTED`
+- SectionCard() `EXTRACTED`
 - LiveMapScreen() `EXTRACTED`
 - LoginScreen() `EXTRACTED`
-- BottomTabBar() `EXTRACTED`
-- StatCard() `EXTRACTED`
 - ActivityCard() `EXTRACTED`
+- AlertsScreen() `EXTRACTED`
+- BottomTabBar() `EXTRACTED`
 - DeviceCard() `EXTRACTED`
+- FallAlertModal() `EXTRACTED`
+- StatCard() `EXTRACTED`
+- CompleteProfileScreen() `EXTRACTED`
 
 ### contains
 - theme.js `EXTRACTED`
 
 ### imports
-- DashboardScreen.js `EXTRACTED`
 - HistoryScreen.js `EXTRACTED`
 - SettingsScreen.js `EXTRACTED`
-- AlertsScreen.js `EXTRACTED`
+- DashboardScreen.js `EXTRACTED`
 - LiveMapScreen.js `EXTRACTED`
-- AppHeader.js `EXTRACTED`
+- AlertsScreen.js `EXTRACTED`
 - LoginScreen.js `EXTRACTED`
 - RegisterScreen.js `EXTRACTED`
-- SectionCard.js `EXTRACTED`
-- AlertCard.js `EXTRACTED`
-- BottomTabBar.js `EXTRACTED`
 - ActivityCard.js `EXTRACTED`
-- StatCard.js `EXTRACTED`
+- FallAlertModal.js `EXTRACTED`
+- AlertCard.js `EXTRACTED`
+- AppHeader.js `EXTRACTED`
+- BottomTabBar.js `EXTRACTED`
+- CompleteProfileScreen.js `EXTRACTED`
 - DeviceCard.js `EXTRACTED`
+- SectionCard.js `EXTRACTED`
+- StatCard.js `EXTRACTED`
 
 ---
 

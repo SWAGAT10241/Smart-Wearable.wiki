@@ -1,6 +1,6 @@
 # Community 5
 
-> 44 nodes
+> 45 nodes
 
 ## Key Concepts
 
@@ -29,11 +29,13 @@
 - **@react-navigation/native@^6.1.0** (2 connections) — `mobile/package.json`
 - **@react-navigation/native-stack@^6.9.0** (2 connections) — `mobile/package.json`
 - **expo** (2 connections) — `mobile/package.json`
-- *... and 19 more nodes in this community*
+- *... and 20 more nodes in this community*
 
 ## Relationships
 
-- [Community 0](Community_0) (12 shared connections)
+- [Community 104](Community_104) (5 shared connections)
+- [Community 38](Community_38) (3 shared connections)
+- [Community 0](Community_0) (2 shared connections)
 
 ## Source Files
 
