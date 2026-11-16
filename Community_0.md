@@ -4,9 +4,9 @@
 
 ## Key Concepts
 
-- **AuthContext.js** (20 connections) — `mobile/src/context/AuthContext.js`
-- **LiveDataContext.js** (18 connections) — `mobile/src/context/LiveDataContext.js`
+- **AuthContext.js** (19 connections) — `mobile/src/context/AuthContext.js`
 - **mobile/src/lib/apiClient.js** (18 connections) — `mobile/src/lib/apiClient.js`
+- **LiveDataContext.js** (17 connections) — `mobile/src/context/LiveDataContext.js`
 - **DeviceContext.js** (15 connections) — `mobile/src/context/DeviceContext.js`
 - **App.js** (14 connections) — `mobile/App.js`
 - **AuthProvider()** (11 connections) — `mobile/src/context/AuthContext.js`
@@ -33,9 +33,9 @@
 
 ## Relationships
 
-- [Community 38](Community_38) (19 shared connections)
+- [Community 38](Community_38) (14 shared connections)
+- [Community 62](Community_62) (12 shared connections)
 - [Community 104](Community_104) (11 shared connections)
-- [Community 62](Community_62) (9 shared connections)
 - [Community 5](Community_5) (2 shared connections)
 - [Community 12](Community_12) (1 shared connections)
 - [Community 15](Community_15) (1 shared connections)
@@ -54,7 +54,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 124 (97%)
+- EXTRACTED: 122 (97%)
 - INFERRED: 4 (3%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,29 +1,30 @@
 # Community 78
 
-> 6 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **sanitizeObject()** (5 connections) — `backend/middleware/injectionGuard.js`
-- **injectionGuard.test.js** (5 connections) — `backend/tests/injectionGuard.test.js`
-- **injectionGuard.js** (4 connections) — `backend/middleware/injectionGuard.js`
-- **injectionGuard()** (3 connections) — `backend/middleware/injectionGuard.js`
-- **json()** (1 connections) — `backend/tests/injectionGuard.test.js`
-- **FORBIDDEN_OPERATORS** (1 connections) — `backend/middleware/injectionGuard.js`
+- **ErrorBoundary** (7 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **ErrorBoundary.jsx** (3 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.componentDidCatch()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.constructor()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.getDerivedStateFromError()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.handleReset()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
+- **.render()** (1 connections) — `frontend/src/components/common/ErrorBoundary.jsx`
 
 ## Relationships
 
-- [Community 58](Community_58) (1 shared connections)
+- [Community 115](Community_115) (2 shared connections)
+- [Community 38](Community_38) (1 shared connections)
 
 ## Source Files
 
-- `backend/middleware/injectionGuard.js`
-- `backend/tests/injectionGuard.test.js`
+- `frontend/src/components/common/ErrorBoundary.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 8 (80%)
-- INFERRED: 2 (20%)
+- EXTRACTED: 9 (100%)
+- INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 
 ---

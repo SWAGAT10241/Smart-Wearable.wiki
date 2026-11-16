@@ -22,7 +22,7 @@
 - [Community 52](Community_52) (2 shared connections)
 - [Community 2](Community_2) (1 shared connections)
 - [Community 65](Community_65) (1 shared connections)
-- [Community 39](Community_39) (1 shared connections)
+- [Community 89](Community_89) (1 shared connections)
 - [Community 27](Community_27) (1 shared connections)
 - [Community 57](Community_57) (1 shared connections)
 - [Community 51](Community_51) (1 shared connections)

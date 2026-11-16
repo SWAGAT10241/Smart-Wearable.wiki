@@ -1,29 +1,33 @@
 # Community 98
 
-> 7 nodes
+> 9 nodes
 
 ## Key Concepts
 
-- **What Should Be Reported** (7 connections) — `SECURITY.md`
-- **Authentication** (1 connections) — `SECURITY.md`
-- **Authorization** (1 connections) — `SECURITY.md`
-- **Data Security** (1 connections) — `SECURITY.md`
-- **Device Security** (1 connections) — `SECURITY.md`
-- **Emergency and Safety Workflows** (1 connections) — `SECURITY.md`
-- **Infrastructure and CI/CD** (1 connections) — `SECURITY.md`
+- **2. 4-Tier Strategic Roadmap Matrix** (5 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **SWAAS / TrailGuard — Strategic Repository Roadmap & Future Milestone Architecture** (5 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **4. Architectural Guardrails (Zero-Tolerance Invariants)** (2 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **📱 Tier 2: Mobile Companion Tier (Top Priority — Local-First Invariant 1)** (2 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **1. Executive Summary & Vision** (1 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **3. Recommended Sprint Execution Plan** (1 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **⚡ Tier 1: Hardware & Firmware Tier (ESP32-S3 & LoRa)** (1 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **🌐 Tier 3: Polyglot Cloud Backend & Scaled Real-Time Infrastructure** (1 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
+- **🖥️ Tier 4: Rescue Web & Monitoring Dashboard** (1 connections) — `STRATEGIC_REPOSITORY_ROADMAP.md`
 
 ## Relationships
 
-- [Community 26](Community_26) (1 shared connections)
+- [Community 56](Community_56) (1 shared connections)
+- [Community 80](Community_80) (1 shared connections)
+- [Community 62](Community_62) (1 shared connections)
 
 ## Source Files
 
-- `SECURITY.md`
+- `STRATEGIC_REPOSITORY_ROADMAP.md`
 
 ## Audit Trail
 
-- EXTRACTED: 7 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 9 (82%)
+- INFERRED: 2 (18%)
 - AMBIGUOUS: 0 (0%)
 
 ---

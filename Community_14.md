@@ -4,32 +4,34 @@
 
 ## Key Concepts
 
-- **supertest** (7 connections) — `backend/package.json`
-- **overrides** (4 connections) — `backend/package.json`
-- **devDependencies** (3 connections) — `backend/package.json`
-- **jest@^30.5.2** (2 connections) — `backend/package.json`
-- **supertest@^7.3.1** (2 connections) — `backend/package.json`
-- **jest** (2 connections) — `backend/package.json`
-- **ip-address** (1 connections) — `backend/package.json`
-- **minimatch** (1 connections) — `backend/package.json`
-- **qs** (1 connections) — `backend/package.json`
+- **auth.test.js** (10 connections) — `backend/tests/auth.test.js`
+- **jsonwebtoken** (8 connections) — `backend/package.json`
+- **jsonwebtoken@^9.0.2** (2 connections) — `backend/package.json`
+- **jwt** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserCreate** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserFindById** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserFindByIdAndUpdate** (1 connections) — `backend/tests/auth.test.js`
+- **mockUserFindOne** (1 connections) — `backend/tests/auth.test.js`
+- **request** (1 connections) — `backend/tests/auth.test.js`
 
 ## Relationships
 
-- [Community 7](Community_7) (4 shared connections)
+- [Community 11](Community_11) (3 shared connections)
+- [Community 7](Community_7) (2 shared connections)
 - [Community 81](Community_81) (1 shared connections)
-- [Community 57](Community_57) (1 shared connections)
-- [Community 51](Community_51) (1 shared connections)
+- [Community 136](Community_136) (1 shared connections)
 - [Community 8](Community_8) (1 shared connections)
-- [Community 19](Community_19) (1 shared connections)
+- [Community 41](Community_41) (1 shared connections)
+- [Community 51](Community_51) (1 shared connections)
 
 ## Source Files
 
 - `backend/package.json`
+- `backend/tests/auth.test.js`
 
 ## Audit Trail
 
-- EXTRACTED: 16 (100%)
+- EXTRACTED: 18 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

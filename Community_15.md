@@ -1,6 +1,6 @@
 # Community 15
 
-> 82 nodes
+> 81 nodes
 
 ## Key Concepts
 
@@ -29,18 +29,17 @@
 - **serializeAuthorizationReceipt()** (6 connections) — `frontend/src/lib/devicePairing.js`
 - **reject()** (6 connections) — `frontend/src/lib/telemetryProtocol.js`
 - **telemetryBleClient.test.js** (6 connections) — `frontend/test/telemetryBleClient.test.js`
-- *... and 57 more nodes in this community*
+- *... and 56 more nodes in this community*
 
 ## Relationships
 
-- [Community 55](Community_55) (11 shared connections)
-- [Community 12](Community_12) (6 shared connections)
-- [Community 115](Community_115) (5 shared connections)
+- [Community 55](Community_55) (8 shared connections)
+- [Community 115](Community_115) (7 shared connections)
+- [Community 53](Community_53) (6 shared connections)
+- [Community 42](Community_42) (4 shared connections)
 - [Community 3](Community_3) (3 shared connections)
 - [Community 38](Community_38) (3 shared connections)
-- [Community 42](Community_42) (2 shared connections)
-- [Community 9](Community_9) (2 shared connections)
-- [Community 64](Community_64) (1 shared connections)
+- [Community 12](Community_12) (3 shared connections)
 - [Community 0](Community_0) (1 shared connections)
 
 ## Source Files
@@ -55,7 +54,6 @@
 - `frontend/src/lib/devicePairing.js`
 - `frontend/src/lib/telemetryBleClient.js`
 - `frontend/src/lib/telemetryProtocol.js`
-- `frontend/test/App.test.jsx`
 - `frontend/test/bleConnection.test.js`
 - `frontend/test/devicePairing.test.js`
 - `frontend/test/telemetryBleClient.test.js`

@@ -1,42 +1,54 @@
 # Community 53
 
-> 9 nodes
+> 18 nodes
 
 ## Key Concepts
 
-- **react-icons** (18 connections) — `frontend/package.json`
-- **ProfileMenu.jsx** (7 connections) — `frontend/src/components/app/ProfileMenu.jsx`
-- **DashboardHeader.jsx** (6 connections) — `frontend/src/components/dashboard/DashboardHeader.jsx`
-- **DashboardHeader()** (5 connections) — `frontend/src/components/dashboard/DashboardHeader.jsx`
-- **ProfileMenu()** (4 connections) — `frontend/src/components/app/ProfileMenu.jsx`
-- **NotificationBell.jsx** (4 connections) — `frontend/src/components/app/NotificationBell.jsx`
-- **NotificationBell()** (3 connections) — `frontend/src/components/app/NotificationBell.jsx`
-- **OfflineBanner.jsx** (3 connections) — `frontend/src/components/common/OfflineBanner.jsx`
-- **OfflineBanner()** (1 connections) — `frontend/src/components/common/OfflineBanner.jsx`
+- **Settings.jsx** (27 connections) — `frontend/src/pages/Settings.jsx`
+- **Settings()** (12 connections) — `frontend/src/pages/Settings.jsx`
+- **CompleteProfile.jsx** (12 connections) — `frontend/src/pages/CompleteProfile.jsx`
+- **Button()** (10 connections) — `frontend/src/components/auth/Button.jsx`
+- **FallAlertModal.jsx** (10 connections) — `frontend/src/components/FallAlertModal.jsx`
+- **Field()** (9 connections) — `frontend/src/components/auth/Field.jsx`
+- **Field.jsx** (8 connections) — `frontend/src/components/auth/Field.jsx`
+- **useLiveData()** (7 connections) — `frontend/src/context/LiveDataContext.jsx`
+- **Button.jsx** (7 connections) — `frontend/src/components/auth/Button.jsx`
+- **DeviceCard.jsx** (7 connections) — `frontend/src/components/devices/DeviceCard.jsx`
+- **PhoneField()** (6 connections) — `frontend/src/components/auth/PhoneField.jsx`
+- **CompleteProfile()** (6 connections) — `frontend/src/pages/CompleteProfile.jsx`
+- **DeviceCard()** (5 connections) — `frontend/src/components/devices/DeviceCard.jsx`
+- **FallAlertModal()** (5 connections) — `frontend/src/components/FallAlertModal.jsx`
+- **PhoneField.jsx** (5 connections) — `frontend/src/components/auth/PhoneField.jsx`
+- **InfoRow()** (2 connections) — `frontend/src/components/common/InfoRow.jsx`
+- **InfoRow.jsx** (2 connections) — `frontend/src/components/common/InfoRow.jsx`
+- **handleStatus()** (1 connections) — `frontend/src/components/FallAlertModal.jsx`
 
 ## Relationships
 
-- [Community 12](Community_12) (5 shared connections)
-- [Community 4](Community_4) (5 shared connections)
-- [Community 42](Community_42) (4 shared connections)
-- [Community 38](Community_38) (3 shared connections)
-- [Community 115](Community_115) (3 shared connections)
-- [Community 3](Community_3) (2 shared connections)
-- [Community 55](Community_55) (1 shared connections)
-- [Community 9](Community_9) (1 shared connections)
-- [Community 64](Community_64) (1 shared connections)
+- [Community 115](Community_115) (26 shared connections)
+- [Community 15](Community_15) (6 shared connections)
+- [Community 42](Community_42) (6 shared connections)
+- [Community 55](Community_55) (5 shared connections)
+- [Community 38](Community_38) (5 shared connections)
+- [Community 12](Community_12) (3 shared connections)
+- [Community 4](Community_4) (1 shared connections)
+- [Community 3](Community_3) (1 shared connections)
 
 ## Source Files
 
-- `frontend/package.json`
-- `frontend/src/components/app/NotificationBell.jsx`
-- `frontend/src/components/app/ProfileMenu.jsx`
-- `frontend/src/components/common/OfflineBanner.jsx`
-- `frontend/src/components/dashboard/DashboardHeader.jsx`
+- `frontend/src/components/FallAlertModal.jsx`
+- `frontend/src/components/auth/Button.jsx`
+- `frontend/src/components/auth/Field.jsx`
+- `frontend/src/components/auth/PhoneField.jsx`
+- `frontend/src/components/common/InfoRow.jsx`
+- `frontend/src/components/devices/DeviceCard.jsx`
+- `frontend/src/context/LiveDataContext.jsx`
+- `frontend/src/pages/CompleteProfile.jsx`
+- `frontend/src/pages/Settings.jsx`
 
 ## Audit Trail
 
-- EXTRACTED: 38 (100%)
+- EXTRACTED: 97 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

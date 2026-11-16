@@ -4,42 +4,42 @@
 
 ## Key Concepts
 
-- **auth.test.js** (10 connections) — `backend/tests/auth.test.js`
-- **socketManager.test.js** (10 connections) — `backend/tests/socketManager.test.js`
-- **jsonwebtoken** (8 connections) — `backend/package.json`
-- **jsonwebtoken@^9.0.2** (2 connections) — `backend/package.json`
-- **jwt** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserCreate** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserFindById** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserFindByIdAndUpdate** (1 connections) — `backend/tests/auth.test.js`
-- **mockUserFindOne** (1 connections) — `backend/tests/auth.test.js`
-- **request** (1 connections) — `backend/tests/auth.test.js`
-- **EventEmitter** (1 connections) — `backend/tests/socketManager.test.js`
-- **jwt** (1 connections) — `backend/tests/socketManager.test.js`
-- **{ PassThrough }** (1 connections) — `backend/tests/socketManager.test.js`
-- **ref_events** (1 connections)
-- **ref_stream** (1 connections)
+- **app.js** (26 connections) — `backend/app.js`
+- **errorHandler.js** (2 connections) — `backend/middleware/errorHandler.js`
+- **notFoundHandler.js** (2 connections) — `backend/middleware/notFoundHandler.js`
+- **origin()** (1 connections) — `backend/app.js`
+- **errorHandler()** (1 connections) — `backend/middleware/errorHandler.js`
+- **notFoundHandler()** (1 connections) — `backend/middleware/notFoundHandler.js`
+- **cors** (1 connections) — `backend/app.js`
+- **express** (1 connections) — `backend/app.js`
+- **helmet** (1 connections) — `backend/app.js`
+- **passport** (1 connections) — `backend/app.js`
+- **users_swagatsouravdhar_web_development_trailguard_backend_middleware_ratelimiter_apilimiter** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_middleware_ratelimiter_authlimiter** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_realtime_socketmanager_broadcast** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_realtime_socketmanager_clients** (1 connections)
+- **users_swagatsouravdhar_web_development_trailguard_backend_routes_index_createapirouter** (1 connections)
 
 ## Relationships
 
-- [Community 11](Community_11) (5 shared connections)
-- [Community 7](Community_7) (2 shared connections)
+- [Community 11](Community_11) (4 shared connections)
+- [Community 7](Community_7) (3 shared connections)
+- [Community 8](Community_8) (2 shared connections)
+- [Community 122](Community_122) (1 shared connections)
 - [Community 14](Community_14) (1 shared connections)
-- [Community 28](Community_28) (1 shared connections)
-- [Community 47](Community_47) (1 shared connections)
-- [Community 8](Community_8) (1 shared connections)
-- [Community 41](Community_41) (1 shared connections)
+- [Community 57](Community_57) (1 shared connections)
 - [Community 51](Community_51) (1 shared connections)
+- [Community 19](Community_19) (1 shared connections)
 
 ## Source Files
 
-- `backend/package.json`
-- `backend/tests/auth.test.js`
-- `backend/tests/socketManager.test.js`
+- `backend/app.js`
+- `backend/middleware/errorHandler.js`
+- `backend/middleware/notFoundHandler.js`
 
 ## Audit Trail
 
-- EXTRACTED: 27 (100%)
+- EXTRACTED: 28 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

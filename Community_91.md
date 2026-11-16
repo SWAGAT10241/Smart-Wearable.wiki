@@ -1,14 +1,22 @@
 # Community 91
 
-> 5 nodes
+> 13 nodes
 
 ## Key Concepts
 
-- **scripts** (5 connections) — `backend/package.json`
+- **scripts** (13 connections) — `backend/package.json`
 - **dev** (1 connections) — `backend/package.json`
+- **generate-device-authority-keys** (1 connections) — `backend/package.json`
+- **pm2:logs** (1 connections) — `backend/package.json`
+- **pm2:restart** (1 connections) — `backend/package.json`
+- **pm2:start** (1 connections) — `backend/package.json`
+- **pm2:stop** (1 connections) — `backend/package.json`
+- **provision-device** (1 connections) — `backend/package.json`
 - **simulate** (1 connections) — `backend/package.json`
 - **start** (1 connections) — `backend/package.json`
 - **test** (1 connections) — `backend/package.json`
+- **test:load** (1 connections) — `backend/package.json`
+- **test:max** (1 connections) — `backend/package.json`
 
 ## Relationships
 
@@ -20,7 +28,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 5 (100%)
+- EXTRACTED: 13 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -1,36 +1,31 @@
 # Community 64
 
-> 9 nodes
+> 10 nodes
 
 ## Key Concepts
 
-- **Landing.jsx** (9 connections) — `frontend/src/pages/Landing.jsx`
-- **ThemeContext.jsx** (8 connections) — `frontend/src/context/ThemeContext.jsx`
-- **Landing.test.jsx** (7 connections) — `frontend/test/Landing.test.jsx`
-- **useTheme()** (5 connections) — `frontend/src/context/ThemeContext.jsx`
-- **Landing()** (5 connections) — `frontend/src/pages/Landing.jsx`
-- **ThemeProvider()** (4 connections) — `frontend/src/context/ThemeContext.jsx`
-- **SpatialHardwareViewer()** (2 connections) — `frontend/src/pages/Landing.jsx`
-- **VibrantDynamicBackground()** (2 connections) — `frontend/src/pages/Landing.jsx`
-- **ThemeContext** (1 connections) — `frontend/src/context/ThemeContext.jsx`
+- **🌐 SWAAS / TrailGuard — 4-Language Polyglot Architecture Plan** (6 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **2. The 4-Language Division of Responsibilities** (5 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **1. Executive Summary & Vision** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **🦀 1. Rust: Cryptographic Verification & Binary Unpacking** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **🦫 2. Go (Golang): Real-Time Network & Ingestion Gateway** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **3. Inter-Service Communication Contracts** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **🟩 3. Node.js (Express 5 / TypeScript): Application Orchestration Hub** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **4. Preservation of Core Safety Invariants** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **🐍 4. Python (FastAPI / PyTorch): AI & Biometric Anomaly Detection** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
+- **5. Phased Implementation Roadmap** (1 connections) — `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
 
 ## Relationships
 
-- [Community 12](Community_12) (6 shared connections)
-- [Community 115](Community_115) (3 shared connections)
-- [Community 38](Community_38) (2 shared connections)
-- [Community 53](Community_53) (1 shared connections)
-- [Community 15](Community_15) (1 shared connections)
+- [Community 80](Community_80) (1 shared connections)
 
 ## Source Files
 
-- `frontend/src/context/ThemeContext.jsx`
-- `frontend/src/pages/Landing.jsx`
-- `frontend/test/Landing.test.jsx`
+- `docs/POLYGLOT_ARCHITECTURE_PLAN.md`
 
 ## Audit Trail
 
-- EXTRACTED: 28 (100%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

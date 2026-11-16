@@ -1,12 +1,11 @@
 # Community 29
 
-> 48 nodes
+> 41 nodes
 
 ## Key Concepts
 
 - **13. Day 3 exit criteria and concrete architectural answers** (21 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **deviceAuthMiddleware.js** (9 connections) — `backend/middleware/deviceAuthMiddleware.js`
-- **Day 7 — Integration Testing, Architecture Compliance Review & Phase 1 Sign-Off** (8 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
 - **deviceAuth.test.js** (7 connections) — `backend/tests/deviceAuth.test.js`
 - **deviceAuthMiddleware()** (5 connections) — `backend/middleware/deviceAuthMiddleware.js`
 - **authorizeRole.js** (5 connections) — `backend/middleware/authorizeRole.js`
@@ -19,7 +18,6 @@
 - **sha256()** (2 connections) — `backend/middleware/deviceAuthMiddleware.js`
 - **12. How are API requests authorized?** (2 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
 - **9. How are revoked devices/users blocked?** (2 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
-- **3. Mandatory Architectural Invariant Compliance Review** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
 - **4. Legacy TrailGuard → SWAAS Migration Verification** (2 connections) — `docs/architecture/day-7-integration-testing-and-documentation.md`
 - **timingSafeStringEqual()** (1 connections) — `backend/middleware/deviceAuthMiddleware.js`
 - **createRequest()** (1 connections) — `backend/tests/deviceAuth.test.js`
@@ -29,7 +27,9 @@
 - **deviceAuthNonceSchema** (1 connections) — `backend/models/DeviceAuthNonce.js`
 - **mongoose** (1 connections) — `backend/models/DeviceAuthNonce.js`
 - **crypto** (1 connections) — `backend/tests/deviceAuth.test.js`
-- *... and 23 more nodes in this community*
+- **10. How is horizontal privilege escalation prevented?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- **11. How are API requests authenticated?** (1 connections) — `docs/architecture/day-3-device-and-api-architecture.md`
+- *... and 16 more nodes in this community*
 
 ## Relationships
 
@@ -38,7 +38,6 @@
 - [Community 28](Community_28) (1 shared connections)
 - [Community 47](Community_47) (1 shared connections)
 - [Community 33](Community_33) (1 shared connections)
-- [Community 39](Community_39) (1 shared connections)
 - [Community 54](Community_54) (1 shared connections)
 
 ## Source Files
@@ -53,8 +52,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 56 (92%)
-- INFERRED: 5 (8%)
+- EXTRACTED: 49 (92%)
+- INFERRED: 4 (8%)
 - AMBIGUOUS: 0 (0%)
 
 ---

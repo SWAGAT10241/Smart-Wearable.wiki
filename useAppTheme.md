@@ -7,16 +7,16 @@
 ## Connections by Relation
 
 ### calls
-- SettingsScreen() `EXTRACTED`
-- HistoryScreen() `EXTRACTED`
-- AppHeader() `EXTRACTED`
 - DashboardScreen() `EXTRACTED`
+- HistoryScreen() `EXTRACTED`
+- SettingsScreen() `EXTRACTED`
+- AppHeader() `EXTRACTED`
 - RegisterScreen() `EXTRACTED`
-- AlertCard() `EXTRACTED`
-- SectionCard() `EXTRACTED`
 - LiveMapScreen() `EXTRACTED`
 - LoginScreen() `EXTRACTED`
 - ActivityCard() `EXTRACTED`
+- AlertCard() `EXTRACTED`
+- SectionCard() `EXTRACTED`
 - AlertsScreen() `EXTRACTED`
 - BottomTabBar() `EXTRACTED`
 - DeviceCard() `EXTRACTED`
@@ -28,20 +28,20 @@
 - theme.js `EXTRACTED`
 
 ### imports
+- DashboardScreen.js `EXTRACTED`
 - HistoryScreen.js `EXTRACTED`
 - SettingsScreen.js `EXTRACTED`
-- DashboardScreen.js `EXTRACTED`
 - LiveMapScreen.js `EXTRACTED`
 - AlertsScreen.js `EXTRACTED`
 - LoginScreen.js `EXTRACTED`
 - RegisterScreen.js `EXTRACTED`
+- AppHeader.js `EXTRACTED`
 - ActivityCard.js `EXTRACTED`
 - FallAlertModal.js `EXTRACTED`
 - AlertCard.js `EXTRACTED`
-- AppHeader.js `EXTRACTED`
 - BottomTabBar.js `EXTRACTED`
-- CompleteProfileScreen.js `EXTRACTED`
 - DeviceCard.js `EXTRACTED`
+- CompleteProfileScreen.js `EXTRACTED`
 - SectionCard.js `EXTRACTED`
 - StatCard.js `EXTRACTED`
 
