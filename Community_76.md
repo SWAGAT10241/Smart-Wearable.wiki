@@ -4,26 +4,31 @@
 
 ## Key Concepts
 
-- **logger.js** (7 connections) — `backend/utils/logger.js`
-- **sanitizeValue()** (5 connections) — `backend/utils/logger.js`
-- **formatLog()** (3 connections) — `backend/utils/logger.js`
-- **sanitizeString()** (3 connections) — `backend/utils/logger.js`
-- **logger** (1 connections) — `backend/utils/logger.js`
-- **SENSITIVE_KEYS** (1 connections) — `backend/utils/logger.js`
-- **SENSITIVE_PATTERNS** (1 connections) — `backend/utils/logger.js`
+- **fallService.js** (6 connections) — `backend/services/fallService.js`
+- **FallEvent.js** (5 connections) — `backend/models/FallEvent.js`
+- **updateFallStatus()** (2 connections) — `backend/services/fallService.js`
+- **getFalls()** (1 connections) — `backend/services/fallService.js`
+- **getLatestFall()** (1 connections) — `backend/services/fallService.js`
+- **fallEventSchema** (1 connections) — `backend/models/FallEvent.js`
+- **mongoose** (1 connections) — `backend/models/FallEvent.js`
 
 ## Relationships
 
-- [Community 126](Community_126) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 47](Community_47) (1 shared connections)
+- [Community 50](Community_50) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 52](Community_52) (1 shared connections)
 
 ## Source Files
 
-- `backend/utils/logger.js`
+- `backend/models/FallEvent.js`
+- `backend/services/fallService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 11 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 8 (73%)
+- INFERRED: 3 (27%)
 - AMBIGUOUS: 0 (0%)
 
 ---
