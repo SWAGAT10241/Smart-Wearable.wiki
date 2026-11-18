@@ -1,11 +1,13 @@
 # Community 108
 
-> 2 nodes
+> 4 nodes
 
 ## Key Concepts
 
-- **logger.js** (1 connections) — `backend/utils/logger.js`
-- **logger** (1 connections) — `backend/utils/logger.js`
+- **GitHub Copilot & Codex Instructions — TrailGuard / SWAAS** (3 connections) — `.github/copilot-instructions.md`
+- **copilot-instructions.md** (1 connections) — `.github/copilot-instructions.md`
+- **Core Principles** (1 connections) — `.github/copilot-instructions.md`
+- **Verification Checklist** (1 connections) — `.github/copilot-instructions.md`
 
 ## Relationships
 
@@ -13,11 +15,11 @@
 
 ## Source Files
 
-- `backend/utils/logger.js`
+- `.github/copilot-instructions.md`
 
 ## Audit Trail
 
-- EXTRACTED: 1 (100%)
+- EXTRACTED: 3 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -6,7 +6,7 @@
 
 - **🖥️ TrailGuard Rescue Web Dashboard** (6 connections) — `frontend/README.md`
 - **🚀 Getting Started** (4 connections) — `frontend/README.md`
-- **frontend/README.md** (1 connections) — `frontend/README.md`
+- **frontend/README.md** (2 connections) — `frontend/README.md`
 - **1. Install Dependencies** (1 connections) — `frontend/README.md`
 - **2. Start Development Server** (1 connections) — `frontend/README.md`
 - **3. Build for Production** (1 connections) — `frontend/README.md`
@@ -17,7 +17,7 @@
 
 ## Relationships
 
-- No strong cross-community connections detected
+- [Community 80](Community_80) (1 shared connections)
 
 ## Source Files
 
@@ -25,7 +25,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 9 (100%)
+- EXTRACTED: 10 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

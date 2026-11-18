@@ -1,41 +1,48 @@
 # Community 31
 
-> 11 nodes
+> 14 nodes
 
 ## Key Concepts
 
-- **server.js** (9 connections) — `backend/server.js`
-- **backend/config/env.js** (7 connections) — `backend/config/env.js`
-- **app** (4 connections) — `backend/app.js`
-- **db.js** (4 connections) — `backend/config/db.js`
-- **connectDB()** (1 connections) — `backend/config/db.js`
+- **Device.js** (11 connections) — `backend/models/Device.js`
+- **seeds/index.js** (8 connections) — `backend/database/seeds/index.js`
+- **db.js** (5 connections) — `backend/config/db.js`
+- **runSeeds()** (4 connections) — `backend/database/seeds/index.js`
+- **devices.seed.js** (4 connections) — `backend/database/seeds/devices.seed.js`
+- **users.seed.js** (4 connections) — `backend/database/seeds/users.seed.js`
+- **seedDevices()** (3 connections) — `backend/database/seeds/devices.seed.js`
+- **seedUsers()** (3 connections) — `backend/database/seeds/users.seed.js`
+- **connectDB()** (2 connections) — `backend/config/db.js`
 - **mongoose** (1 connections) — `backend/config/db.js`
-- **clientUrls** (1 connections) — `backend/config/env.js`
-- **config** (1 connections) — `backend/config/env.js`
-- **http** (1 connections) — `backend/server.js`
-- **server** (1 connections) — `backend/server.js`
-- **ref_http** (1 connections)
+- **mongoose** (1 connections) — `backend/database/seeds/index.js`
+- **SEED_USERS** (1 connections) — `backend/database/seeds/users.seed.js`
+- **deviceSchema** (1 connections) — `backend/models/Device.js`
+- **mongoose** (1 connections) — `backend/models/Device.js`
 
 ## Relationships
 
-- [Community 11](Community_11) (5 shared connections)
-- [Community 8](Community_8) (2 shared connections)
-- [Community 14](Community_14) (1 shared connections)
-- [Community 19](Community_19) (1 shared connections)
-- [Community 47](Community_47) (1 shared connections)
-- [Community 41](Community_41) (1 shared connections)
+- [Community 47](Community_47) (3 shared connections)
+- [Community 28](Community_28) (2 shared connections)
+- [Community 29](Community_29) (2 shared connections)
+- [Community 11](Community_11) (1 shared connections)
+- [Community 52](Community_52) (1 shared connections)
+- [Community 56](Community_56) (1 shared connections)
+- [Community 39](Community_39) (1 shared connections)
+- [Community 89](Community_89) (1 shared connections)
+- [Community 126](Community_126) (1 shared connections)
 
 ## Source Files
 
-- `backend/app.js`
 - `backend/config/db.js`
-- `backend/config/env.js`
-- `backend/server.js`
+- `backend/database/seeds/devices.seed.js`
+- `backend/database/seeds/index.js`
+- `backend/database/seeds/users.seed.js`
+- `backend/models/Device.js`
 
 ## Audit Trail
 
-- EXTRACTED: 21 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 28 (90%)
+- INFERRED: 3 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---
