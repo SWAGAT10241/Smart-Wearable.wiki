@@ -4,12 +4,12 @@
 
 ## Key Concepts
 
-- **🛡️ TrailGuard / SWAAS** (9 connections) — `README.md`
+- **🛡️ TrailGuard / SWAAS** (8 connections) — `README.md`
 - **🚀 Quickstart (Run Full Stack)** (5 connections) — `README.md`
+- **README.md** (1 connections) — `README.md`
 - **1. Clone & Install Dependencies** (1 connections) — `README.md`
 - **2. Configure Environment Files** (1 connections) — `README.md`
 - **3. Start the Subsystems** (1 connections) — `README.md`
-- **🚀 Active Roadmap & Architectural Proposals** (1 connections) — `README.md`
 - **⚡ Core Capabilities** (1 connections) — `README.md`
 - **📖 In-Depth Documentation** (1 connections) — `README.md`
 - **📄 License & Safety Notice** (1 connections) — `README.md`
@@ -20,7 +20,7 @@
 
 ## Relationships
 
-- [Community 80](Community_80) (1 shared connections)
+- No strong cross-community connections detected
 
 ## Source Files
 
@@ -28,7 +28,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 13 (100%)
+- EXTRACTED: 12 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

@@ -32,7 +32,7 @@
 - [Community 63](Community_63) (5 shared connections)
 - [Community 72](Community_72) (4 shared connections)
 - [Community 82](Community_82) (3 shared connections)
-- [Community 67](Community_67) (1 shared connections)
+- [Community 24](Community_24) (1 shared connections)
 
 ## Source Files
 

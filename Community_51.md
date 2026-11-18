@@ -1,55 +1,34 @@
 # Community 51
 
-> 27 nodes
+> 7 nodes
 
 ## Key Concepts
 
-- **phase1Integration.test.js** (34 connections) — `backend/tests/phase1Integration.test.js`
-- **makeQueryChain()** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **makeUserQuery()** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **crypto** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **jwt** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockAuditCreate** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockAuditFind** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockBroadcastEmergencyEvent** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockDeviceCreate** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockDeviceFind** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockDeviceFindOne** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockDeviceFindOneAndUpdate** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockEmergencyCreate** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockEmergencyFind** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockEmergencyFindOne** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockEnvironmentFind** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockFallFind** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockLocationFind** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockSendToUser** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockTicketCreate** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockTicketFindOneAndDelete** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockUserCreate** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockUserFindById** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockUserFindOne** (1 connections) — `backend/tests/phase1Integration.test.js`
-- **mockVitalsFind** (1 connections) — `backend/tests/phase1Integration.test.js`
-- *... and 2 more nodes in this community*
+- **environmentService.js** (6 connections) — `backend/services/environmentService.js`
+- **EnvironmentReading.js** (5 connections) — `backend/models/EnvironmentReading.js`
+- **getEnvironmentHistory()** (2 connections) — `backend/services/environmentService.js`
+- **getEnvironmentStats()** (2 connections) — `backend/services/environmentService.js`
+- **getLatestEnvironment()** (2 connections) — `backend/services/environmentService.js`
+- **environmentReadingSchema** (1 connections) — `backend/models/EnvironmentReading.js`
+- **mongoose** (1 connections) — `backend/models/EnvironmentReading.js`
 
 ## Relationships
 
-- [Community 11](Community_11) (1 shared connections)
-- [Community 81](Community_81) (1 shared connections)
-- [Community 89](Community_89) (1 shared connections)
-- [Community 28](Community_28) (1 shared connections)
-- [Community 136](Community_136) (1 shared connections)
-- [Community 83](Community_83) (1 shared connections)
+- [Community 39](Community_39) (3 shared connections)
 - [Community 47](Community_47) (1 shared connections)
-- [Community 14](Community_14) (1 shared connections)
+- [Community 50](Community_50) (1 shared connections)
+- [Community 8](Community_8) (1 shared connections)
+- [Community 52](Community_52) (1 shared connections)
 
 ## Source Files
 
-- `backend/tests/phase1Integration.test.js`
+- `backend/models/EnvironmentReading.js`
+- `backend/services/environmentService.js`
 
 ## Audit Trail
 
-- EXTRACTED: 34 (100%)
-- INFERRED: 0 (0%)
+- EXTRACTED: 10 (77%)
+- INFERRED: 3 (23%)
 - AMBIGUOUS: 0 (0%)
 
 ---
