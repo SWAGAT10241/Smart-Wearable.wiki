@@ -5,7 +5,7 @@
 ## Key Concepts
 
 - **auth.test.js** (10 connections) — `backend/tests/auth.test.js`
-- **jsonwebtoken** (5 connections) — `backend/package.json`
+- **jsonwebtoken** (8 connections) — `backend/package.json`
 - **jsonwebtoken@^9.0.2** (2 connections) — `backend/package.json`
 - **jwt** (1 connections) — `backend/tests/auth.test.js`
 - **mockUserCreate** (1 connections) — `backend/tests/auth.test.js`
@@ -16,12 +16,13 @@
 
 ## Relationships
 
+- [Community 11](Community_11) (3 shared connections)
 - [Community 7](Community_7) (2 shared connections)
-- [Community 31](Community_31) (1 shared connections)
-- [Community 11](Community_11) (1 shared connections)
-- [Community 15](Community_15) (1 shared connections)
+- [Community 81](Community_81) (1 shared connections)
+- [Community 136](Community_136) (1 shared connections)
 - [Community 8](Community_8) (1 shared connections)
 - [Community 41](Community_41) (1 shared connections)
+- [Community 51](Community_51) (1 shared connections)
 
 ## Source Files
 
@@ -30,7 +31,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 15 (100%)
+- EXTRACTED: 18 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

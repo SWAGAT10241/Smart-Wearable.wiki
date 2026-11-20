@@ -20,7 +20,7 @@
 
 ## Relationships
 
-- [Community 24](Community_24) (1 shared connections)
+- [Community 67](Community_67) (1 shared connections)
 
 ## Source Files
 
